@@ -12,26 +12,26 @@ ITA_change_name_of_state_or_vp = {
 	if = { # Fiume / Rijeka
 		limit = {
 			FROM.FROM = {
-				state = 852 #ISTRIA
+				state = 709 #ISTRIA
 			}
 		}
 		if = { #ITALY CONTROLLER
 			limit = {
 				ROOT = { original_tag = ITA }
 			}
-			set_province_name = { id = 11564 name = VICTORY_POINTS_11564_ITA }
+			set_province_name = { id = 10451 name = VICTORY_POINTS_11564_ITA }
 		}
 		else_if = { #OTHER CONTROLLER
 			limit = {
 				FROM = { original_tag = ITA }
 			}
-			reset_province_name = 11564
+			reset_province_name = 10451
 		}
 	}
 	else_if = { # ZARA / ZADAR // Zara / Zadar
 		limit = {
 			FROM.FROM = {
-				state = 163 #ZARA
+				state = 157 #ZARA
 			}
 		}
 		if = { #ITALY CONTROLLER
@@ -39,20 +39,20 @@ ITA_change_name_of_state_or_vp = {
 				ROOT = { original_tag = ITA }
 			}
 			FROM.FROM = { set_state_name = STATE_163_ITA }
-			set_province_name = { id = 3943 name = VICTORY_POINTS_3943_ITA }
+			set_province_name = { id = 3637 name = VICTORY_POINTS_3943_ITA }
 		}
 		else_if = { #OTHER CONTROLLER
 			limit = {
 				FROM = { original_tag = ITA }
 			}
 			FROM.FROM = { reset_state_name = yes }
-			reset_province_name = 3943
+			reset_province_name = 3637
 		}
 	}
 	else_if = { # DODECANESO / DODECANESE // Rodi / Rhodes
 		limit = {
 			FROM.FROM = {
-				state = 164 #DODECANESO
+				state = 158 #DODECANESO
 			}
 		}
 		if = { #ITALY CONTROLLER
@@ -60,14 +60,14 @@ ITA_change_name_of_state_or_vp = {
 				ROOT = { original_tag = ITA }
 			}
 			FROM.FROM = { set_state_name = VICTORY_POINTS_10007_ITA }
-			set_province_name = { id = 10007 name = VICTORY_POINTS_10007_ITA }
+			set_province_name = { id = 9124 name = VICTORY_POINTS_10007_ITA }
 		}
 		else_if = { #OTHER CONTROLLER
 			limit = {
 				FROM = { original_tag = ITA }
 			}
 			FROM.FROM = { reset_state_name = yes }
-			reset_province_name = 10007
+			reset_province_name = 9124
 		}
 	}
 }

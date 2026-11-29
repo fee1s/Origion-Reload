@@ -67,7 +67,7 @@ country_event = {
 		name = soviet.2.a
 		if = {
 			limit = {
-				561 = { 
+				466 = { 
 					is_owned_by = SOV 
 					any_neighbor_state = { 
 						OR = {
@@ -77,12 +77,12 @@ country_event = {
 					} 
 				}
 			}
-			561 = { add_manpower = -30000 }
+			466 = { add_manpower = -30000 }
 		}		
 		if = {
 			limit = { 
 				NOT = { 
-					561 = { 
+					466 = { 
 						is_owned_by = SOV 
 						any_neighbor_state = { 
 							OR = {
@@ -122,7 +122,7 @@ country_event = {
 	option = {
 		if = {
 			limit = {
-				561 = { 
+				466 = { 
 					is_owned_by = SOV 
 					any_neighbor_state = { 
 						OR = {
@@ -132,12 +132,12 @@ country_event = {
 					} 
 				}
 			}
-			561 = { add_manpower = -20000 }
+			466 = { add_manpower = -20000 }
 		}		
 		if = {
 			limit = { 
 				NOT = { 
-					561 = { 
+					466 = { 
 						is_owned_by = SOV 
 						any_neighbor_state = { 
 							OR = {
@@ -184,21 +184,21 @@ country_event = {
 		ROOT = { #Scoping for tooltip reasons
 			if = { #NSB note: Now this will check for ownership and control so that in edge cases where there might be more than one controller, it won't break.
 				limit = {
+					76 = { is_owned_and_controlled_by = FROM }
+				}
+				transfer_state = 76
+			}
+			if = {
+				limit = {
 					78 = { is_owned_and_controlled_by = FROM }
 				}
 				transfer_state = 78
 			}
 			if = {
 				limit = {
-					80 = { is_owned_and_controlled_by = FROM }
+					639 = { is_owned_and_controlled_by = FROM }
 				}
-				transfer_state = 80
-			}
-			if = {
-				limit = {
-					766 = { is_owned_and_controlled_by = FROM }
-				}
-				transfer_state = 766
+				transfer_state = 639
 			}
 		}
 		hidden_effect = {
@@ -369,7 +369,7 @@ country_event = {
 	option = {
 		name = soviet.12.a
 		SOV = { 
-			transfer_state = 146
+			transfer_state = 141
 			custom_effect_tooltip = FIN_remove_soviet_claims_in_other_states_tt
 		}
 		hidden_effect = {
@@ -484,107 +484,107 @@ country_event = {
 	option = {
 		name = soviet.17.a
 
-		209 = {
+		201 = {
 			add_building_construction = {
 				type = bunker
-				province = 11202
+				province = 10097
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 6324
+				province = 5775
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 11392
-				level = 5
-			}
-		}
-		210 = {
-			add_building_construction = {
-				type = bunker
-				province = 6242
-				level = 5
-			}
-		}
-		207 = {
-			add_building_construction = {
-				type = bunker
-				province = 6249
-				level = 5
-			}
-			add_building_construction = {
-				type = bunker
-				province = 9241
-				level = 5
-			}
-			add_building_construction = {
-				type = bunker
-				province = 3331
-				level = 5
-			}
-		}
-		206 = {
-			add_building_construction = {
-				type = bunker
-				province = 9289
+				province = 10280
 				level = 5
 			}
 		}
 		202 = {
 			add_building_construction = {
 				type = bunker
-				province = 9568
-				level = 5
-			}
-			add_building_construction = {
-				type = bunker
-				province = 3543
-				level = 5
-			}
-			add_building_construction = {
-				type = bunker
-				province = 504
-				level = 5
-			}
-			add_building_construction = {
-				type = bunker
-				province = 6497
+				province = 5695
 				level = 5
 			}
 		}
-		203 = {		
+		199 = {
 			add_building_construction = {
 				type = bunker
-				province = 9451
+				province = 5702
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 11409
+				province = 8410
+				level = 5
+			}
+			add_building_construction = {
+				type = bunker
+				province = 3063
 				level = 5
 			}
 		}
-		192 = {
+		198 = {
 			add_building_construction = {
 				type = bunker
-				province = 3757
+				province = 8456
+				level = 5
+			}
+		}
+		194 = {
+			add_building_construction = {
+				type = bunker
+				province = 8730
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 9714
+				province = 3271
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 741
+				province = 499
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 11670
+				province = 5947
+				level = 5
+			}
+		}
+		195 = {		
+			add_building_construction = {
+				type = bunker
+				province = 8613
+				level = 5
+			}
+			add_building_construction = {
+				type = bunker
+				province = 10297
+				level = 5
+			}
+		}
+		184 = {
+			add_building_construction = {
+				type = bunker
+				province = 3478
+				level = 5
+			}
+			add_building_construction = {
+				type = bunker
+				province = 8870
+				level = 5
+			}
+			add_building_construction = {
+				type = bunker
+				province = 726
+				level = 5
+			}
+			add_building_construction = {
+				type = bunker
+				province = 10553
 				level = 5
 			}
 		}
@@ -645,25 +645,25 @@ country_event = {
 			country_event = { id = soviet.21 days = 1 }
 		}
 		hidden_effect = {
-			605 = {
+			515 = {
 				if = {
 					limit = { is_border_conflict = yes }
 					set_border_war = no
 				}
 			}
-			620 = {
+			515 = {
 				if = {
 					limit = { is_border_conflict = yes }
 					set_border_war = no
 				}
 			}
-			607 = {
+			515 = {
 				if = {
 					limit = { is_border_conflict = yes }
 					set_border_war = no
 				}
 			}
-			622 = {
+			515 = {
 				if = {
 					limit = { is_border_conflict = yes }
 					set_border_war = no
@@ -740,7 +740,7 @@ country_event = {
 	
 	option = {
 		name = soviet.23.a
-		transfer_state = 655
+		transfer_state = 547
 	}
 }
 
@@ -1148,7 +1148,7 @@ country_event = {
 		tag = SOV
 		FROM = { tag = ROM }
 		NOT = { has_country_flag = bessarabia_demand }
-		78 = {
+		76 = {
 			is_claimed_by = SOV
 			is_owned_by = ROM
 		}
@@ -1180,7 +1180,7 @@ country_event = {
 		tag = SOV
 		FROM = { tag = FIN }
 		NOT = { has_country_flag = karjala_demand }
-		146 = {
+		141 = {
 			is_claimed_by = SOV
 			is_owned_by = FIN
 		}
@@ -2075,30 +2075,30 @@ country_event = {
 		NOT = { has_global_flag = germany_lost_the_war }
 		OR = {
 			OR = {
-				owns_state = 88 #KRAKOW
-				owns_state = 92 #LUBLIN
-				owns_state = 90 #KIELCE
-				owns_state = 86 #POZNAN
-				owns_state = 87 #LODZ
-				owns_state = 85 #DANZIG
-				owns_state = 98 #PLOCK
-				owns_state = 10 #WARSAW
-				owns_state = 762 #KATOWICE
-				owns_state = 807 #GDYNIA
+				owns_state = 86 #KRAKOW
+				owns_state = 90 #LUBLIN
+				owns_state = 88 #KIELCE
+				owns_state = 84 #POZNAN
+				owns_state = 85 #LODZ
+				owns_state = 83 #DANZIG
+				owns_state = 96 #PLOCK
+				owns_state = 9 #WARSAW
+				owns_state = 635 #KATOWICE
+				owns_state = 671 #GDYNIA
 			}
 			AND = {
 				POL = { has_capitulated = yes }
 				OR = {
-					controls_state = 88 #KRAKOW
-					controls_state = 92 #LUBLIN
-					controls_state = 90 #KIELCE
-					controls_state = 86 #POZNAN
-					controls_state = 87 #LODZ
-					controls_state = 85 #DANZIG
-					controls_state = 98 #PLOCK
-					controls_state = 10 #WARSAW
-					controls_state = 762 #KATOWICE
-					controls_state = 807 #GDYNIA
+					controls_state = 86 #KRAKOW
+					controls_state = 90 #LUBLIN
+					controls_state = 88 #KIELCE
+					controls_state = 84 #POZNAN
+					controls_state = 85 #LODZ
+					controls_state = 83 #DANZIG
+					controls_state = 96 #PLOCK
+					controls_state = 9 #WARSAW
+					controls_state = 635 #KATOWICE
+					controls_state = 671 #GDYNIA
 				}
 			}
 			OR = {
@@ -2108,29 +2108,29 @@ country_event = {
 						is_faction_leader = yes
 					}
 					OR = {
-						owns_state = 88 #KRAKOW
-						owns_state = 92 #LUBLIN
-						owns_state = 90 #KIELCE
-						owns_state = 86 #POZNAN
-						owns_state = 87 #LODZ
-						owns_state = 85 #DANZIG
-						owns_state = 98 #PLOCK
-						owns_state = 10 #WARSAW
-						owns_state = 762 #KATOWICE
-						owns_state = 807 #GDYNIA
+						owns_state = 86 #KRAKOW
+						owns_state = 90 #LUBLIN
+						owns_state = 88 #KIELCE
+						owns_state = 84 #POZNAN
+						owns_state = 85 #LODZ
+						owns_state = 83 #DANZIG
+						owns_state = 96 #PLOCK
+						owns_state = 9 #WARSAW
+						owns_state = 635 #KATOWICE
+						owns_state = 671 #GDYNIA
 						AND = {
 							POL = { has_capitulated = yes }
 							OR = {
-								controls_state = 88 #KRAKOW
-								controls_state = 92 #LUBLIN
-								controls_state = 90 #KIELCE
-								controls_state = 86 #POZNAN
-								controls_state = 87 #LODZ
-								controls_state = 85 #DANZIG
-								controls_state = 98 #PLOCK
-								controls_state = 10 #WARSAW
-								controls_state = 762 #KATOWICE
-								controls_state = 807 #GDYNIA
+								controls_state = 86 #KRAKOW
+								controls_state = 90 #LUBLIN
+								controls_state = 88 #KIELCE
+								controls_state = 84 #POZNAN
+								controls_state = 85 #LODZ
+								controls_state = 83 #DANZIG
+								controls_state = 96 #PLOCK
+								controls_state = 9 #WARSAW
+								controls_state = 635 #KATOWICE
+								controls_state = 671 #GDYNIA
 							}
 						}		
 					}
@@ -2161,36 +2161,20 @@ country_event = {
 		#KRAKOW
 		if = {
 			limit = {
-				88 = {
+				86 = {
 					OR = {
 						is_controlled_by = SOV
 						any_other_country = {
-							controls_state = 88
+							controls_state = 86
 							is_in_faction_with = SOV
 							SOV = { is_faction_leader = yes }
 						}
 					}
 				}
 			}
-			GER = { transfer_state = 88 }
+			GER = { transfer_state = 86 }
 		}
 		#LUBLIN
-		if = {
-			limit = {
-				92 = {
-					OR = {
-						is_controlled_by = SOV
-						any_other_country = {
-							controls_state = 92
-							is_in_faction_with = SOV
-							SOV = { is_faction_leader = yes }
-						}
-					}
-				}
-			}
-			GER = { transfer_state = 92 }
-		}
-		#KIELCE
 		if = {
 			limit = {
 				90 = {
@@ -2206,14 +2190,30 @@ country_event = {
 			}
 			GER = { transfer_state = 90 }
 		}
-		#POZNAN
+		#KIELCE
 		if = {
 			limit = {
-				86 = {
+				88 = {
 					OR = {
 						is_controlled_by = SOV
 						any_other_country = {
-							controls_state = 86
+							controls_state = 88
+							is_in_faction_with = SOV
+							SOV = { is_faction_leader = yes }
+						}
+					}
+				}
+			}
+			GER = { transfer_state = 88 }
+		}
+		#POZNAN
+		if = {
+			limit = {
+				84 = {
+					OR = {
+						is_controlled_by = SOV
+						any_other_country = {
+							controls_state = 84
 							is_in_faction_with = SOV
 							SOV = { is_faction_leader = yes }
 						}
@@ -2221,27 +2221,11 @@ country_event = {
 				}
 			}
 			GER = {
-				transfer_state = 86
-				add_state_core = 86
+				transfer_state = 84
+				add_state_core = 84
 			}
 		}
 		#LODZ
-		if = {
-			limit = {
-				87 = {
-					OR = {
-						is_controlled_by = SOV
-						any_other_country = {
-							controls_state = 87
-							is_in_faction_with = SOV
-							SOV = { is_faction_leader = yes }
-						}
-					}
-				}
-			}
-			GER = { transfer_state = 87 }
-		}
-		#DANZIG
 		if = {
 			limit = {
 				85 = {
@@ -2255,51 +2239,67 @@ country_event = {
 					}
 				}
 			}
+			GER = { transfer_state = 85 }
+		}
+		#DANZIG
+		if = {
+			limit = {
+				83 = {
+					OR = {
+						is_controlled_by = SOV
+						any_other_country = {
+							controls_state = 83
+							is_in_faction_with = SOV
+							SOV = { is_faction_leader = yes }
+						}
+					}
+				}
+			}
 			GER = {
-				transfer_state = 85
-				add_state_core = 85
+				transfer_state = 83
+				add_state_core = 83
 			}
 		}
 		#PLOCK
 		if = {
 			limit = {
-				98 = {
+				96 = {
 					OR = {
 						is_controlled_by = SOV
 						any_other_country = {
-							controls_state = 98
+							controls_state = 96
 							is_in_faction_with = SOV
 							SOV = { is_faction_leader = yes }
 						}
 					}
 				}
 			}
-			GER = { transfer_state = 98 }
+			GER = { transfer_state = 96 }
 		}
 		#WARSAW
 		if = {
 			limit = {
-				10 = {
+				9 = {
 					OR = {
 						is_controlled_by = SOV
 						any_other_country = {
-							controls_state = 10
+							controls_state = 9
 							is_in_faction_with = SOV
 							SOV = { is_faction_leader = yes }
 						}
 					}
 				}
 			}
-			GER = { transfer_state = 10 }
+			GER = { transfer_state = 9 }
 		}
 		#KATOWICE
 		if = {
 			limit = {
-				762 = {
+				635 = {
 					OR = {
 						is_controlled_by = SOV
 						any_other_country = {
-							controls_state = 762
+							controls_state = 635
 							is_in_faction_with = SOV
 							SOV = { is_faction_leader = yes }
 						}
@@ -2307,43 +2307,91 @@ country_event = {
 				}
 			}
 			GER = {
-				transfer_state = 762
-				add_state_core = 762
+				transfer_state = 635
+				add_state_core = 635
 			}
 		}
 		#GDYNIA
 		if = {
 			limit = {
-				807 = {
+				671 = {
 					OR = {
 						is_controlled_by = SOV
 						any_other_country = {
-							controls_state = 807
+							controls_state = 671
 							is_in_faction_with = SOV
 							SOV = { is_faction_leader = yes }
 						}
 					}
 				}
 			}
-			GER = { transfer_state = 807 }
+			GER = { transfer_state = 671 }
 		}
 		#MEMEL
 		if = {
 			limit = {
-				188 = {
+				180 = {
 					OR = {
 						is_controlled_by = SOV
 						any_other_country = {
-							controls_state = 188
+							controls_state = 180
 							is_in_faction_with = SOV
 							SOV = { is_faction_leader = yes }
 						}
 					}
 				}
 			}
-			GER = { transfer_state = 188 }
+			GER = { transfer_state = 180 }
 		}
 		#WESTERN SLOVAKIA
+		if = {
+			limit = {
+				68 = {
+					OR = {
+						is_controlled_by = SOV
+						any_other_country = {
+							controls_state = 68
+							is_in_faction_with = SOV
+							SOV = { is_faction_leader = yes }
+						}
+					}
+				}
+			}
+			GER = { transfer_state = 68 }
+		}
+		#EASTERN SLOVAKIA
+		if = {
+			limit = {
+				69 = {
+					OR = {
+						is_controlled_by = SOV
+						any_other_country = {
+							controls_state = 69
+							is_in_faction_with = SOV
+							SOV = { is_faction_leader = yes }
+						}
+					}
+				}
+			}
+			GER = { transfer_state = 69 }
+		}
+		#SOUTHERN SLOVAKIA
+		if = {
+			limit = {
+				556 = {
+					OR = {
+						is_controlled_by = SOV
+						any_other_country = {
+							controls_state = 556
+							is_in_faction_with = SOV
+							SOV = { is_faction_leader = yes }
+						}
+					}
+				}
+			}
+			GER = { transfer_state = 556 }
+		}
+		#ZAOLZIE
 		if = {
 			limit = {
 				70 = {
@@ -2358,54 +2406,6 @@ country_event = {
 				}
 			}
 			GER = { transfer_state = 70 }
-		}
-		#EASTERN SLOVAKIA
-		if = {
-			limit = {
-				71 = {
-					OR = {
-						is_controlled_by = SOV
-						any_other_country = {
-							controls_state = 71
-							is_in_faction_with = SOV
-							SOV = { is_faction_leader = yes }
-						}
-					}
-				}
-			}
-			GER = { transfer_state = 71 }
-		}
-		#SOUTHERN SLOVAKIA
-		if = {
-			limit = {
-				664 = {
-					OR = {
-						is_controlled_by = SOV
-						any_other_country = {
-							controls_state = 664
-							is_in_faction_with = SOV
-							SOV = { is_faction_leader = yes }
-						}
-					}
-				}
-			}
-			GER = { transfer_state = 664 }
-		}
-		#ZAOLZIE
-		if = {
-			limit = {
-				72 = {
-					OR = {
-						is_controlled_by = SOV
-						any_other_country = {
-							controls_state = 72
-							is_in_faction_with = SOV
-							SOV = { is_faction_leader = yes }
-						}
-					}
-				}
-			}
-			GER = { transfer_state = 72 }
 		}
 
 		GER = { country_event = soviet.61 }
@@ -2436,16 +2436,16 @@ country_event = {
 			active = no
 		}
 		GER = {
-			add_state_claim = 88
-			add_state_claim = 92
-			add_state_claim = 90
 			add_state_claim = 86
-			add_state_claim = 87
+			add_state_claim = 90
+			add_state_claim = 88
+			add_state_claim = 84
 			add_state_claim = 85
-			add_state_claim = 98
-			add_state_claim = 10
-			add_state_claim = 762
-			add_state_claim = 807
+			add_state_claim = 83
+			add_state_claim = 96
+			add_state_claim = 9
+			add_state_claim = 635
+			add_state_claim = 671
 			effect_tooltip = {
 				create_wargoal = {
 					type = annex_everything
@@ -2470,9 +2470,9 @@ country_event = {
 		if = {
 			limit = {
 				GER = {
+					controls_state = 83
+					controls_state = 84
 					controls_state = 85
-					controls_state = 86
-					controls_state = 87
 				}
 			}
 			hidden_effect = {
@@ -2548,7 +2548,7 @@ country_event = {
 		NOT = {
 			any_state = {
 				is_core_of = SOV
-				NOT = { state = 329 }
+				NOT = { state = 294 }
 				NOT = { is_owned_by = SOV }
 			}
 		}
@@ -2698,7 +2698,7 @@ country_event = {
 					is_core_of = POL 
 					OR = {
 						# Białystok
-						state = 97 
+						state = 95 
 						# Uncontested Polish Cores
 						NOT = {
 							any_country_with_core = {
@@ -2736,7 +2736,7 @@ country_event = {
 					is_core_of = POL 
 					OR = {
 						# Białystok
-						state = 97 
+						state = 95 
 						# Uncontested Polish Cores
 						NOT = {
 							any_country_with_core = {

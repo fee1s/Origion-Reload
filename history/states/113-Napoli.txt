@@ -1,0 +1,40 @@
+
+state = {
+	id = 113
+	name = "STATE_113" # Campania
+	manpower = 4240000 # (Campania 3697k + Basilicato 543k )  # was 5333611 before Puglia state was added
+	
+	state_category = city
+	resources = { #TODO_Manu: Check resource split (Puglia is now a different state)
+		aluminium = 10 # was: 16 (TODO_Manu: This WAS before my time. Check)
+		steel = 15 # was: 24 (TODO_Manu: This WAS before my time. Check)
+	}
+
+	history = {
+		owner = ITA
+		victory_points = {
+			798 20
+
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 6
+			
+			798 = {
+				naval_base = 6
+			}
+		}
+		add_core_of = ITA
+
+	
+		1941.3.1.12 = {
+			owner = COL
+			add_core_of = COL
+		}
+}
+
+	provinces = { 798 827 913 3650 3657 6394 8970 10674 8997 }
+
+	local_supplies = 13.0 
+}

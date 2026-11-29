@@ -1,0 +1,55 @@
+
+state={
+	id=499
+	name="STATE_499"
+	manpower = 16550000
+	state_category = large_city
+	resources={
+		tungsten=11 # was: 14
+		steel = 8 # was: 10
+		chromium = 3 # was: 4
+	}
+
+	history={
+		owner = CHI
+		add_core_of = CHI
+		add_core_of = CHI
+		add_core_of = CHI
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+
+		}
+		victory_points = { 
+			6541 10 
+		}
+
+		1938.10.25 = {
+			if = {
+				limit = {
+					NOT = { has_dlc = "Waking the Tiger" }
+				}
+				remove_core_of = CHI
+				CHI = { transfer_state = PREV }
+			}
+			JAP = {
+				set_province_controller = 1018
+				set_province_controller = 4023
+				set_province_controller = 10004
+			} 			
+		}
+		1936.1.1.13 = {
+			owner = COL
+			add_core_of = COL
+		}
+	
+		1941.3.1.12 = {
+			owner = COL
+			add_core_of = COL
+		}
+}
+
+	provinces={ 965 3706 3799 3848 6454 6541 6594 9122 9165 9217 10772 10827 10862 }
+
+	local_supplies=1.0 
+}

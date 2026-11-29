@@ -797,10 +797,10 @@ focus_tree = {
 		
 
 		available = {
-			has_full_control_of_state = 438
-			has_full_control_of_state = 426
-			has_full_control_of_state = 435
-			has_full_control_of_state = 436
+			has_full_control_of_state = 386
+			has_full_control_of_state = 374
+			has_full_control_of_state = 383
+			has_full_control_of_state = 384
 		}
 
 		bypass = {
@@ -814,25 +814,25 @@ focus_tree = {
 
 		
 		completion_reward = {
-				435 = { add_building_construction = {
+				383 = { add_building_construction = {
 							type = air_base
 							level = 5
 							instant_build = yes
 						}
 			}
-				426 = { add_building_construction = {
+				374 = { add_building_construction = {
 							type = air_base
 							level = 5
 							instant_build = yes
 						}
 			}
-				438 = { add_building_construction = {
+				386 = { add_building_construction = {
 							type = air_base
 							level = 3
 							instant_build = yes
 						}
 			}
-				436 = { add_building_construction = {
+				384 = { add_building_construction = {
 							type = air_base
 							level = 3
 							instant_build = yes
@@ -876,40 +876,40 @@ focus_tree = {
 			custom_effect_tooltip = deli_bunkers_tt
 			custom_effect_tooltip = generic_skip_one_line_tt
 			hidden_effect = {
-				439 = {
+				387 = {
 					set_building_level = {
 						type = bunker
 						level = 8
 						instant_build = yes
-						province = 2086
+						province = 1882
 					}
 					set_building_level = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 11955
-					}
-				}
-				438 = {
-					set_building_level = {
-						type = bunker
-						level = 5
-						instant_build = yes
-						province = 10794
+						province = 10800
 					}
 				}
-				433 = {
+				386 = {
 					set_building_level = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 4915
+						province = 9802
+					}
+				}
+				381 = {
+					set_building_level = {
+						type = bunker
+						level = 5
+						instant_build = yes
+						province = 4503
 					}
 					set_building_level = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 2054
+						province = 1863
 					}
 				}
 			}
@@ -1283,7 +1283,7 @@ focus_tree = {
 			every_owned_state = {
 				limit = {
 					OR =  {
-						state = 440 state = 430 state = 442 state = 445 state = 444 state = 443 state = 430
+						state = 388 state = 378 state = 390 state = 393 state = 392 state = 391 state = 378
 					}
 				}
 				ROOT = { add_state_core = PREV }
@@ -1298,13 +1298,13 @@ focus_tree = {
 			
 			hidden_effect = {
 				COL = {
-					remove_state_core = 440
-					remove_state_core = 430
-					remove_state_core = 442
-					remove_state_core = 445
-					remove_state_core = 444
-					remove_state_core = 443
-					remove_state_core = 430
+					remove_state_core = 388
+					remove_state_core = 378
+					remove_state_core = 390
+					remove_state_core = 393
+					remove_state_core = 392
+					remove_state_core = 391
+					remove_state_core = 378
 				}
 			}
 			
@@ -1350,7 +1350,7 @@ focus_tree = {
 			every_owned_state = {
 				limit = {
 					OR =  {
-						state = 288 state = 640 
+						state = 272 state = 533 
 					}
 				}
 				ROOT = { add_state_core = PREV }
@@ -1365,8 +1365,8 @@ focus_tree = {
 			
 			hidden_effect = {
 				COL = {
-					remove_state_core = 640
-					remove_state_core = 288
+					remove_state_core = 533
+					remove_state_core = 272
 					
 				}
 			}
@@ -1611,7 +1611,7 @@ focus_tree = {
 		completion_reward = {
 			build_railway = { #Delhi - Karachi
 			    level = 5
-				path = { 2086 10794 5086 12137 1377 4299 9973 10751 4516 4544 7537 7593 4204 4245 }
+				path = { 1882 9802 4612 10969 1305 3966 9091 9779 4169 4190 6909 6951 3873 3914 }
 			}
 		}
 	}
@@ -1632,7 +1632,7 @@ focus_tree = {
 		relative_position_id = RAJ_great_hindustan_railway
 
 		available = {
-			has_full_control_of_state = 439
+			has_full_control_of_state = 387
 		}
 
 		
@@ -1642,7 +1642,7 @@ focus_tree = {
 
 		
 		completion_reward = {
-			439 = {	
+			387 = {	
 				add_extra_state_shared_building_slots = 2
 				
 				add_building_construction = {
@@ -1670,7 +1670,7 @@ focus_tree = {
 		}
 
 		available = {
-			has_full_control_of_state = 433
+			has_full_control_of_state = 381
 		}
 
 		bypass = {
@@ -1680,7 +1680,7 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			433 = {
+			381 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
@@ -1711,7 +1711,7 @@ focus_tree = {
 		}
 
 		available = {
-			controls_state = 429
+			controls_state = 377
 		}
 
 		bypass = {
@@ -1725,7 +1725,7 @@ focus_tree = {
 
 		
 		completion_reward = {
-			429 = {
+			377 = {
 				add_resource = {
 					type = steel
 					amount = 24
@@ -1763,17 +1763,17 @@ focus_tree = {
 			build_railway = {
 				level = 5
 				path = {
-					4245 12050 2843 4162 11929 
+					3914 10889 2575 3835 10775 
 				}
 			}
 			
 			custom_effect_tooltip = generic_skip_one_line_tt
-			431 = {
+			379 = {
 				add_building_construction = {
 					type = supply_node
 					level = 1
 					instant_build = yes
-					province = 7593
+					province = 6951
 				}
 			}
 			
@@ -1843,7 +1843,7 @@ focus_tree = {
 			custom_effect_tooltip = raj_destroyer_tt 
 			custom_effect_tooltip = generic_skip_one_line_tt
 			
-			429 = {
+			377 = {
 				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = dockyard
@@ -1911,7 +1911,7 @@ focus_tree = {
 
 		
 		completion_reward = {
-			428 = {
+			376 = {
 				add_resource = {
 					type = oil
 					amount = 30
@@ -1954,7 +1954,7 @@ focus_tree = {
 		
 
 		completion_reward = {
-			437 = {
+			385 = {
 				
 				
 				add_extra_state_shared_building_slots = 2
@@ -1999,7 +1999,7 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			439 = {
+			387 = {
 				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = industrial_complex
@@ -2033,7 +2033,7 @@ focus_tree = {
 		available_if_capitulated = yes
 		
 		completion_reward = {
-			439 = {
+			387 = {
 				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = arms_factory
