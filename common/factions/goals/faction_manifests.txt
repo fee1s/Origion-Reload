@@ -1,4 +1,3 @@
-# Пустой манифест
 faction_manifest_origion_generic = {
 	name = faction_manifest_origion_generic_name
 	description = faction_manifest_origion_generic_desc
@@ -6,13 +5,16 @@ faction_manifest_origion_generic = {
 	
 	ratio_progress = {
 		total_amount = 100
+		completed_amount_collection = collection:empty_collection
 		scale = {
+			political_power_factor = 0
 		}
 		
 		progress_sections = {
 			manifest_fulfilled = {
 				min = 0.75
-				modifier = { 
+				modifier = {
+					political_power_factor = 0
 				}
 			}
 		}
