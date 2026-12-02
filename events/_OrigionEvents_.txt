@@ -27,37 +27,37 @@ news_event = { # ось сдает африку до мая 1941
 
 	trigger = {
 		NOT = { has_global_flag = north_africa_fallen_flag }
-		553 = { is_controlled_by_allies = yes }
-		396 = { is_controlled_by_allies = yes }
+		544 = { is_controlled_by_allies = yes }
+		387 = { is_controlled_by_allies = yes }
+		388 = { is_controlled_by_allies = yes }
+		546 = { is_controlled_by_allies = yes }
+		389 = { is_controlled_by_allies = yes }
+		390 = { is_controlled_by_allies = yes }		
+		545 = { is_controlled_by_allies = yes }
 		397 = { is_controlled_by_allies = yes }
-		555 = { is_controlled_by_allies = yes }
-		398 = { is_controlled_by_allies = yes }
-		399 = { is_controlled_by_allies = yes }		
-		554 = { is_controlled_by_allies = yes }
-		406 = { is_controlled_by_allies = yes }
-		557 = { is_controlled_by_allies = yes }
-		800 = { is_controlled_by_allies = yes }
-		799 = { is_controlled_by_allies = yes }
-		798 = { is_controlled_by_allies = yes }
-		801 = { is_controlled_by_allies = yes }
-		400 = { is_controlled_by_allies = yes }
-		395 = { is_controlled_by_allies = yes }
-		756 = { is_controlled_by_allies = yes }
-		394 = { is_controlled_by_allies = yes }
-		401 = { is_controlled_by_allies = yes }
-		402 = { is_controlled_by_allies = yes }
-		403 = { is_controlled_by_allies = yes }
-		459 = { is_controlled_by_allies = yes }
-		458 = { is_controlled_by_allies = yes }
-		569 = { is_controlled_by_allies = yes }
-		665 = { is_controlled_by_allies = yes }
-		570 = { is_controlled_by_allies = yes }
-		567 = { is_controlled_by_allies = yes }
-		568 = { is_controlled_by_allies = yes }
-		275 = { is_controlled_by_allies = yes }
 		548 = { is_controlled_by_allies = yes }
-		404 = { is_controlled_by_allies = yes }
-		405 = { is_controlled_by_allies = yes }
+		787 = { is_controlled_by_allies = yes }
+		786 = { is_controlled_by_allies = yes }
+		785 = { is_controlled_by_allies = yes }
+		788 = { is_controlled_by_allies = yes }
+		391 = { is_controlled_by_allies = yes }
+		386 = { is_controlled_by_allies = yes }
+		744 = { is_controlled_by_allies = yes }
+		385 = { is_controlled_by_allies = yes }
+		392 = { is_controlled_by_allies = yes }
+		393 = { is_controlled_by_allies = yes }
+		394 = { is_controlled_by_allies = yes }
+		450 = { is_controlled_by_allies = yes }
+		449 = { is_controlled_by_allies = yes }
+		560 = { is_controlled_by_allies = yes }
+		653 = { is_controlled_by_allies = yes }
+		561 = { is_controlled_by_allies = yes }
+		558 = { is_controlled_by_allies = yes }
+		559 = { is_controlled_by_allies = yes }
+		266 = { is_controlled_by_allies = yes }
+		539 = { is_controlled_by_allies = yes }
+		395 = { is_controlled_by_allies = yes }
+		396 = { is_controlled_by_allies = yes }
 	}
 	
 	immediate = {
@@ -74,17 +74,17 @@ news_event = { # ось сдает африку до мая 1941
 			every_state = {
 				limit = {
 					OR = {
-					    state = 43
-						state = 46
-						state = 111
-						state = 113
-						state = 150
-						state = 176
-						state = 177
-						state = 178
-						state = 619
-						state = 670
-						state = 706
+					    state = 42
+						state = 45
+						state = 110
+						state = 112
+						state = 147
+						state = 167
+						state = 168
+						state = 169
+						state = 610
+						state = 658
+						state = 694
 					}
 				}
 				remove_dynamic_modifier = {
@@ -406,7 +406,7 @@ news_event = { # авто-вступление юсы в войну, если у
 	major = yes
 	
 	trigger = {
-		122 = { 
+		120 = { 
 		    controller = {
 			    ORIGION_is_in_faction_with_axis = yes
 			}
@@ -517,9 +517,9 @@ news_event = { # Downfall
 	
 	trigger = {
 		NOT = { has_global_flag = operation_downfall }
-		431 = { is_fully_controlled_by_allies = yes }
-		433 = { is_fully_controlled_by_allies = yes }
-		538 = { is_fully_controlled_by_allies = yes }
+		422 = { is_fully_controlled_by_allies = yes }
+		424 = { is_fully_controlled_by_allies = yes }
+		529 = { is_fully_controlled_by_allies = yes }
 	}
 	
 	immediate = { 
@@ -628,7 +628,7 @@ news_event = { # Падение Окинавы
 	trigger = {
 	    any_country = {
 		    ORIGION_is_in_faction_with_allies = yes
-		    has_full_control_of_state = 433
+		    has_full_control_of_state = 424
 		}
 		NOT = { has_global_flag = fall_of_okinawa }
 	}
@@ -659,7 +659,7 @@ news_event = { # Падение Иводзимы
 	trigger = {
 	    any_country = {
 		    ORIGION_is_in_faction_with_allies = yes
-		    has_full_control_of_state = 538
+		    has_full_control_of_state = 529
 		}
 		NOT = { has_global_flag = fall_of_iwojima }
 	}
@@ -834,8 +834,8 @@ news_event = { # Московское перемирие
 					white_peace  = {
 						tag = FIN
 					}
-					transfer_state = 142
-					transfer_state = 610
+					transfer_state = 139
+					transfer_state = 601
 				}
 			}
 			if = {
@@ -1120,12 +1120,12 @@ news_event = { # Капитуляция СССР
 	trigger = {
 		OR = {
 			NOT = {
-				211 = { is_controlled_by = SOV }
-				187 = { is_controlled_by = SOV }
-				209 = { is_controlled_by = SOV }
-				221 = { is_controlled_by = SOV }
-				242 = { is_controlled_by = SOV }
-				240 = { is_controlled_by = SOV }
+				202 = { is_controlled_by = SOV }
+				178 = { is_controlled_by = SOV }
+				200 = { is_controlled_by = SOV }
+				212 = { is_controlled_by = SOV }
+				233 = { is_controlled_by = SOV }
+				231 = { is_controlled_by = SOV }
 			}
 			SOV = { surrender_progress > 0.97 }
 		}
@@ -1144,107 +1144,107 @@ news_event = { # Капитуляция СССР
 					white_peace = BUL					
 				}
 				ROM = {
-					transfer_state = 78
-					transfer_state = 76
-					transfer_state = 639
+					transfer_state = 77
+					transfer_state = 75
+					transfer_state = 630
 				}
 				GER = {
-					transfer_state = 87
-					transfer_state = 89
-					transfer_state = 191
-					transfer_state = 190
-					transfer_state = 693
-					transfer_state = 184
-					transfer_state = 91
-					transfer_state = 92
-					transfer_state = 95
-					transfer_state = 678
-					transfer_state = 93
-					transfer_state = 654
-					transfer_state = 10
-					transfer_state = 181
+					transfer_state = 86
+					transfer_state = 88
 					transfer_state = 182
-					transfer_state = 673
-					transfer_state = 679
-					transfer_state = 672
+					transfer_state = 181
+					transfer_state = 681
+					transfer_state = 175
+					transfer_state = 90
+					transfer_state = 91
+					transfer_state = 94
+					transfer_state = 666
+					transfer_state = 92
+					transfer_state = 645
+					transfer_state = 10
+					transfer_state = 172
+					transfer_state = 173
+					transfer_state = 661
+					transfer_state = 667
+					transfer_state = 660
 					transfer_state = 11
 					transfer_state = 12
-					transfer_state = 675
-					transfer_state = 676
-					transfer_state = 677
-					transfer_state = 183
-					transfer_state = 674
-					transfer_state = 94
-					transfer_state = 198
-					transfer_state = 196
-					transfer_state = 186
-					transfer_state = 193
-					transfer_state = 194
-					transfer_state = 195
+					transfer_state = 663
+					transfer_state = 664
+					transfer_state = 665
+					transfer_state = 174
+					transfer_state = 662
+					transfer_state = 93
 					transfer_state = 189
-					transfer_state = 218
-					transfer_state = 188
-					transfer_state = 192
-					transfer_state = 132
-					transfer_state = 200
-					transfer_state = 201
 					transfer_state = 187
-					transfer_state = 254
-					transfer_state = 202
-					transfer_state = 199
-					transfer_state = 232
-					transfer_state = 216
+					transfer_state = 177
+					transfer_state = 184
 					transfer_state = 185
-					transfer_state = 217
-					transfer_state = 250
-					transfer_state = 213
-					transfer_state = 219
-					transfer_state = 210
-					transfer_state = 225
-					transfer_state = 686
-					transfer_state = 223
-					transfer_state = 222
-					transfer_state = 221
-					transfer_state = 224
-					transfer_state = 687
-					transfer_state = 809
-					transfer_state = 226
-					transfer_state = 681
-					transfer_state = 228
-					transfer_state = 227
-					transfer_state = 229
+					transfer_state = 186
+					transfer_state = 180
 					transfer_state = 209
-					transfer_state = 236
-					transfer_state = 220
-					transfer_state = 251
-					transfer_state = 231
-					transfer_state = 212
-					transfer_state = 233
-					transfer_state = 234
-					transfer_state = 237
-					transfer_state = 255
-					transfer_state = 235
-					transfer_state = 238
-					transfer_state = 804
-					transfer_state = 197
-					transfer_state = 215
-					transfer_state = 214
-					transfer_state = 249
-					transfer_state = 256
-					transfer_state = 211
+					transfer_state = 179
+					transfer_state = 183
+					transfer_state = 130
+					transfer_state = 191
+					transfer_state = 192
+					transfer_state = 178
 					transfer_state = 245
-					transfer_state = 248
-					transfer_state = 805
-					transfer_state = 230
+					transfer_state = 193
+					transfer_state = 190
+					transfer_state = 223
+					transfer_state = 207
+					transfer_state = 176
+					transfer_state = 208
+					transfer_state = 241
+					transfer_state = 204
+					transfer_state = 210
+					transfer_state = 201
+					transfer_state = 216
+					transfer_state = 674
+					transfer_state = 214
+					transfer_state = 213
+					transfer_state = 212
+					transfer_state = 215
+					transfer_state = 675
+					transfer_state = 796
+					transfer_state = 217
+					transfer_state = 669
+					transfer_state = 219
+					transfer_state = 218
+					transfer_state = 220
+					transfer_state = 200
+					transfer_state = 227
+					transfer_state = 211
+					transfer_state = 242
+					transfer_state = 222
+					transfer_state = 203
+					transfer_state = 224
+					transfer_state = 225
+					transfer_state = 228
 					transfer_state = 246
-					transfer_state = 244
-					transfer_state = 239
-					transfer_state = 305
-					transfer_state = 731
+					transfer_state = 226
+					transfer_state = 229
+					transfer_state = 791
+					transfer_state = 188
 					transfer_state = 206
-					transfer_state = 732
-					transfer_state = 243
-					transfer_state = 688
+					transfer_state = 205
+					transfer_state = 240
+					transfer_state = 247
+					transfer_state = 202
+					transfer_state = 236
+					transfer_state = 239
+					transfer_state = 792
+					transfer_state = 221
+					transfer_state = 237
+					transfer_state = 235
+					transfer_state = 230
+					transfer_state = 296
+					transfer_state = 719
+					transfer_state = 197
+					transfer_state = 720
+					transfer_state = 234
+					transfer_state = 676
 				}
 			}
 			if = { limit = { JAP = { has_war_with = SOV } }
@@ -1252,7 +1252,7 @@ news_event = { # Капитуляция СССР
 					white_peace = {
 						tag = SOV
 					}
-					transfer_state = 547
+					transfer_state = 538
 				}
 			}	
 			
@@ -1261,22 +1261,22 @@ news_event = { # Капитуляция СССР
 					white_peace = {
 						tag = SOV
 					}
-					transfer_state = 208
-					transfer_state = 207
-					transfer_state = 205
-					transfer_state = 141
-					transfer_state = 142
-					transfer_state = 610
+					transfer_state = 199
+					transfer_state = 198
+					transfer_state = 196
+					transfer_state = 138
+					transfer_state = 139
+					transfer_state = 601
 				}
 			}
 			if = { limit = { FIN = { is_ai = yes } } 
 				FIN = {
-					transfer_state = 208
-					transfer_state = 207
-					transfer_state = 205
-					transfer_state = 141
-					transfer_state = 142
-					transfer_state = 610
+					transfer_state = 199
+					transfer_state = 198
+					transfer_state = 196
+					transfer_state = 138
+					transfer_state = 139
+					transfer_state = 601
 				}
 			}
 		}
@@ -1316,7 +1316,7 @@ news_event = { # Капитуляция Японии
 					white_peace  = {
 						tag = JAP
 					}
-					transfer_state = 460
+					transfer_state = 451
 				}
 			}
 			if = {
@@ -1339,57 +1339,57 @@ news_event = { # Капитуляция Японии
 				remove_dynamic_modifier = { modifier = pacific_warfare_dm }
 			}
 			SIA = {
-				transfer_state = 721
-				transfer_state = 720
-				transfer_state = 273
-				transfer_state = 612
+				transfer_state = 709
+				transfer_state = 708
+				transfer_state = 264
+				transfer_state = 603
 				add_ideas = BAN_BAN
 			}
 			FRA = {
-				transfer_state = 562
-				transfer_state = 563
-				transfer_state = 629
-				transfer_state = 271
+				transfer_state = 553
+				transfer_state = 554
+				transfer_state = 620
+				transfer_state = 262
 			}
 			PRC = {
-				transfer_state = 504
-				transfer_state = 499
-				transfer_state = 496
+				transfer_state = 495
+				transfer_state = 490
+				transfer_state = 487
+				transfer_state = 488
+				transfer_state = 607
+				transfer_state = 608
+				transfer_state = 282
 				transfer_state = 497
-				transfer_state = 616
-				transfer_state = 617
-				transfer_state = 291
-				transfer_state = 506
+				transfer_state = 489
+				transfer_state = 496
+				transfer_state = 491
 				transfer_state = 498
+				transfer_state = 624
+				transfer_state = 492
+				transfer_state = 504
+				transfer_state = 494
+				transfer_state = 493
+				transfer_state = 622
 				transfer_state = 505
-				transfer_state = 500
-				transfer_state = 507
-				transfer_state = 633
-				transfer_state = 501
-				transfer_state = 513
-				transfer_state = 503
+				transfer_state = 499
 				transfer_state = 502
-				transfer_state = 631
-				transfer_state = 514
-				transfer_state = 508
-				transfer_state = 511
-				transfer_state = 512
-				transfer_state = 510
-				transfer_state = 509
-				transfer_state = 632
-				transfer_state = 604
-				transfer_state = 603
-				transfer_state = 604
-				transfer_state = 602
-				transfer_state = 605
-				transfer_state = 293
-				transfer_state = 431
-				transfer_state = 634
+				transfer_state = 503
+				transfer_state = 501
+				transfer_state = 500
+				transfer_state = 623
+				transfer_state = 595
+				transfer_state = 594
+				transfer_state = 595
+				transfer_state = 593
+				transfer_state = 596
+				transfer_state = 284
+				transfer_state = 422
+				transfer_state = 625
 				add_ideas = BAN_BAN
 			}
 			KOR = {
-				transfer_state = 434
-				transfer_state = 432
+				transfer_state = 425
+				transfer_state = 423
 				add_ideas = BAN_BAN
 			}
 			

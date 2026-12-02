@@ -28,19 +28,19 @@ country_event = {
 				add_core_of = GER
 			}
 		}
-		146 = {
+		143 = {
 			if = {
 				limit = { is_owned_by = AUS }
 				add_core_of = GER
 			}
 		}
-		147 = {
+		144 = {
 			if = {
 				limit = { is_owned_by = AUS }
 				add_core_of = GER
 			}
 		}
-		705 = {
+		693 = {
 			if = {
 				limit = { is_owned_by = AUS }
 				add_core_of = GER
@@ -309,9 +309,9 @@ country_event = {
 	option = { # Give Hungary all of Transylvania
 		trigger = {
 			ROM = {
-				controls_state = 75
+				controls_state = 74
+				controls_state = 80
 				controls_state = 81
-				controls_state = 82
 			}
 		}
 		name = germany.20.b
@@ -383,8 +383,8 @@ country_event = {
 	option = {
 		name = germany.22.a
 		GER = {
-			transfer_state = 180
-			add_state_core = 180
+			transfer_state = 171
+			add_state_core = 171
 		}
 		#hidden_effect = {
 		#	country_event = { days = 1 id = news.19 }
@@ -471,47 +471,47 @@ country_event = {
 
 	option = {
 		name = germany.27.a
-		48 = {
+		47 = {
 			add_building_construction = {
 				type = bunker
-				province = 10523
+				province = 9858
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 6160
+				province = 5816
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 5992
+				province = 5648
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 3258
+				province = 3073
 				level = 5
 			}
 		}
-		41 = {
+		40 = {
 			add_building_construction = {
 				type = bunker
-				province = 3286
+				province = 3101
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 555
+				province = 501
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 10418
+				province = 9754
 				level = 5
 			}
 			add_building_construction = {
 				type = bunker
-				province = 8737
+				province = 8239
 				level = 5
 			}
 		}
@@ -529,7 +529,7 @@ country_event = {
 
 	option = {
 		name = germany.51.a
-		HUN = { transfer_state = 556 }
+		HUN = { transfer_state = 547 }
 	}
 }
 
@@ -544,8 +544,8 @@ country_event = {
 
 	option = {
 		name = germany.52.a
-		70 = { add_core_of = POL }
-		POL = { transfer_state = 70 }
+		69 = { add_core_of = POL }
+		POL = { transfer_state = 69 }
 	}
 }
 
@@ -733,11 +733,11 @@ country_event = {
 		name = germany.54.a
 		if = {
 			limit = {
-				73 = {
+				72 = {
 					is_owned_and_controlled_by = CZE
 				}
 			}
-			add_state_claim = 73
+			add_state_claim = 72
 		}
 		if = {
 			limit = {
@@ -797,9 +797,9 @@ country_event = {
 	option = {
 		name = germany.56.a
 		ai_chance = { factor = 100 }
+		transfer_state = 67
 		transfer_state = 68
-		transfer_state = 69
-		transfer_state = 71
+		transfer_state = 70
 		hidden_effect = {
 			GER = {
 				annex_country = { target = CZE }
@@ -844,6 +844,17 @@ country_event = {
 		ai_chance = { factor = 60 }
 		if = {
 			limit = {
+				67 = {
+					OR = {
+						is_owned_by = CZE
+						is_owned_by = GER
+					}
+				}
+			}
+			SLO = { transfer_state = 67 }
+		}
+		if = {
+			limit = {
 				68 = {
 					OR = {
 						is_owned_by = CZE
@@ -855,49 +866,38 @@ country_event = {
 		}
 		if = {
 			limit = {
-				69 = {
+				145 = { is_owned_by = HUN }
+				70 = {
 					OR = {
 						is_owned_by = CZE
 						is_owned_by = GER
 					}
 				}
 			}
-			SLO = { transfer_state = 69 }
+			HUN = { transfer_state = 70 }
 		}
 		if = {
 			limit = {
-				148 = { is_owned_by = HUN }
-				71 = {
+				NOT = { 145 = { is_owned_by = HUN } }
+				70 = {
 					OR = {
 						is_owned_by = CZE
 						is_owned_by = GER
 					}
 				}
 			}
-			HUN = { transfer_state = 71 }
+			SLO = { transfer_state = 70 }
 		}
 		if = {
 			limit = {
-				NOT = { 148 = { is_owned_by = HUN } }
-				71 = {
+				547 = {
 					OR = {
 						is_owned_by = CZE
 						is_owned_by = GER
 					}
 				}
 			}
-			SLO = { transfer_state = 71 }
-		}
-		if = {
-			limit = {
-				556 = {
-					OR = {
-						is_owned_by = CZE
-						is_owned_by = GER
-					}
-				}
-			}
-			SLO = { transfer_state = 556 }
+			SLO = { transfer_state = 547 }
 		}
 		if = {
 			limit = { country_exists = CZE }
@@ -913,14 +913,14 @@ country_event = {
 		}
 		if = {
 			limit = {
-				70 = {
+				69 = {
 					OR = {
 						is_owned_by = CZE
 						is_owned_by = GER
 					}
 				}
 			}
-			POL = { transfer_state = 70 } # Give Poland Zaolzie
+			POL = { transfer_state = 69 } # Give Poland Zaolzie
 		}
 		hidden_effect = {
 			country_event = { hours = 6 id = news.60 }
@@ -1300,9 +1300,9 @@ country_event = {
 		}
 		GER = { puppet = TUR }
 		SOV = {
-			transfer_state = 304
-			transfer_state = 304
-			transfer_state = 304
+			transfer_state = 295
+			transfer_state = 295
+			transfer_state = 295
 		}
 		hidden_effect = {
 			news_event = { hours = 6 id = news.201 }
@@ -1417,24 +1417,24 @@ country_event = {
 				annex_country = { target = SLO }
 			}
 			if = {
+				limit = { GER = { owns_state = 67 } }
+				transfer_state = 67
+			}
+			if = {
 				limit = { GER = { owns_state = 68 } }
 				transfer_state = 68
 			}
 			if = {
-				limit = { GER = { owns_state = 69 } }
-				transfer_state = 69
+				limit = { GER = { owns_state = 70 } }
+				transfer_state = 70
 			}
 			if = {
-				limit = { GER = { owns_state = 71 } }
-				transfer_state = 71
+				limit = { GER = { owns_state = 547 } }
+				transfer_state = 547
 			}
-			if = {
-				limit = { GER = { owns_state = 556 } }
-				transfer_state = 556
-			}
-			GER = { transfer_state = 83 }
-			GER = { transfer_state = 671 }
-			671 = { add_core_of = GER }
+			GER = { transfer_state = 82 }
+			GER = { transfer_state = 659 }
+			659 = { add_core_of = GER }
 		}
 	}
 
@@ -1496,24 +1496,24 @@ country_event = {
 			POL = { annex_country = { target = SLO } }
 		}
 		if = {
+			limit = { owns_state = 67 }
+			POL = { transfer_state = 67 }
+		}
+		if = {
 			limit = { owns_state = 68 }
 			POL = { transfer_state = 68 }
 		}
 		if = {
-			limit = { owns_state = 69 }
-			POL = { transfer_state = 69 }
+			limit = { owns_state = 70 }
+			POL = { transfer_state = 70 }
 		}
 		if = {
-			limit = { owns_state = 71 }
-			POL = { transfer_state = 71 }
+			limit = { owns_state = 547 }
+			POL = { transfer_state = 547 }
 		}
-		if = {
-			limit = { owns_state = 556 }
-			POL = { transfer_state = 556 }
-		}
-		transfer_state = 83
-		transfer_state = 671
-		671 = { add_core_of = GER }
+		transfer_state = 82
+		transfer_state = 659
+		659 = { add_core_of = GER }
 		if = {
 			limit = {
 				ENG = {
@@ -1732,12 +1732,12 @@ country_event = {
 		GER = { country_event = { id = germany.87 days = 1 } }
 		effect_tooltip = {
 			GER = {
-				transfer_state = 83
-				add_state_core = 83
-				transfer_state = 671
-				add_state_core = 671
-				remove_state_claim = 84
-				remove_state_claim = 635
+				transfer_state = 82
+				add_state_core = 82
+				transfer_state = 659
+				add_state_core = 659
+				remove_state_claim = 83
+				remove_state_claim = 626
 			}
 		}
 		country_event = { id = poland.1 days = 7 }
@@ -1834,12 +1834,12 @@ country_event = {
 
 	option = {
 		name = germany.87.a
-		transfer_state = 83
-		add_state_core = 83
-		transfer_state = 671
-		add_state_core = 671
-		remove_state_claim = 84
-		remove_state_claim = 635
+		transfer_state = 82
+		add_state_core = 82
+		transfer_state = 659
+		add_state_core = 659
+		remove_state_claim = 83
+		remove_state_claim = 626
 		if = {
 			limit = {
 				ENG = {
@@ -1925,8 +1925,8 @@ country_event = {
 			generator = { 85 807 }
 			target = POL
 		}
-		add_state_core = 83
-		add_state_core = 671
+		add_state_core = 82
+		add_state_core = 659
 		if = {
 			limit = {
 				ENG = {
@@ -2176,8 +2176,8 @@ country_event = {
 	option = {
 		name = germany.94.a
 		GER = {
-			transfer_state = 100
-			transfer_state = 710
+			transfer_state = 99
+			transfer_state = 698
 		}
 		set_country_flag = slovenia_acquired
 		hidden_effect = {
@@ -2199,11 +2199,11 @@ country_event = {
 		name = germany.95.a
 		if = {
 			limit = {
-				YUG = { owns_state = 100 }
+				YUG = { owns_state = 99 }
 			}
 			if = {
 				limit = {
-					YUG = { owns_state = 710 }
+					YUG = { owns_state = 698 }
 				}
 				create_wargoal = {
 					type = take_state_focus
@@ -2310,10 +2310,10 @@ country_event = {
 		trigger = {
 			YUG = {
 				OR = {
+					owns_state = 100
 					owns_state = 101
-					owns_state = 102
-					owns_state = 107
-					owns_state = 669
+					owns_state = 106
+					owns_state = 657
 				}
 			}
 		}
@@ -2325,20 +2325,20 @@ country_event = {
 			add_named_threat = { threat = 3 name = GER_fate_of_yugoslavia }
 			CRO = {
 				if = {
+					limit = { YUG = { owns_state = 100 } }
+					transfer_state = 100
+				}
+				if = {
 					limit = { YUG = { owns_state = 101 } }
 					transfer_state = 101
 				}
 				if = {
-					limit = { YUG = { owns_state = 102 } }
-					transfer_state = 102
+					limit = { YUG = { owns_state = 106 } }
+					transfer_state = 106
 				}
 				if = {
-					limit = { YUG = { owns_state = 107 } }
-					transfer_state = 107
-				}
-				if = {
-					limit = { YUG = { owns_state = 669 } }
-					transfer_state = 669
+					limit = { YUG = { owns_state = 657 } }
+					transfer_state = 657
 				}
 			}
 			puppet = CRO
@@ -2361,20 +2361,20 @@ country_event = {
 
 			CRO = {
 				if = {
+					limit = { YUG = { owns_state = 100 } }
+					transfer_state = 100
+				}
+				if = {
 					limit = { YUG = { owns_state = 101 } }
 					transfer_state = 101
 				}
 				if = {
-					limit = { YUG = { owns_state = 102 } }
-					transfer_state = 102
+					limit = { YUG = { owns_state = 106 } }
+					transfer_state = 106
 				}
 				if = {
-					limit = { YUG = { owns_state = 107 } }
-					transfer_state = 107
-				}
-				if = {
-					limit = { YUG = { owns_state = 669 } }
-					transfer_state = 669
+					limit = { YUG = { owns_state = 657 } }
+					transfer_state = 657
 				}
 			}
 			puppet = CRO
@@ -2410,19 +2410,19 @@ country_event = {
 
 		if = {
 			limit = {
-				GRE = { owns_state = 177 }
+				GRE = { owns_state = 168 }
 			}
 			set_global_flag = GER_second_ljubljana_award_ITA_185
 		}
 		if = {
 			limit = {
-				GRE = { owns_state = 178 }
+				GRE = { owns_state = 169 }
 			}
 			set_global_flag = GER_second_ljubljana_award_ITA_186
 		}
 		if = {
 			limit = {
-				GRE = { owns_state = 46 }
+				GRE = { owns_state = 45 }
 			}
 			set_global_flag = GER_second_ljubljana_award_ITA_47
 		}
@@ -2498,7 +2498,7 @@ country_event = {
 	immediate = {
 		if = {
 			limit = {
-				619 = {
+				610 = {
 					any_neighbor_state = { is_owned_by = GER }
 					is_owned_by = GRE
 				}
@@ -2507,7 +2507,7 @@ country_event = {
 		}
 		if = {
 			limit = {
-				177 = {
+				168 = {
 					any_neighbor_state = { is_owned_by = GER }
 					is_owned_by = GRE
 				}
@@ -2516,7 +2516,7 @@ country_event = {
 		}
 		if = {
 			limit = {
-				46 = {
+				45 = {
 					any_neighbor_state = { is_owned_by = GER }
 					is_owned_by = GRE
 				}
@@ -2534,14 +2534,14 @@ country_event = {
 				limit = {
 					has_global_flag = GER_second_ljubljana_award_GER_731
 				}
-				GER = { transfer_state = 619 }
+				GER = { transfer_state = 610 }
 			}
 			if = {
 				limit = {
 					has_global_flag = GER_second_ljubljana_award_GER_185
 					NOT = { has_global_flag = GER_second_ljubljana_award_GER_731 }
 				}
-				GER = { transfer_state = 177 }
+				GER = { transfer_state = 168 }
 			}
 			if = {
 				limit = {
@@ -2549,7 +2549,7 @@ country_event = {
 					NOT = { has_global_flag = GER_second_ljubljana_award_GER_731 }
 					NOT = { has_global_flag = GER_second_ljubljana_award_GER_185 }
 				}
-				GER = { transfer_state = 46 }
+				GER = { transfer_state = 45 }
 			}
 		}
 	}
@@ -2841,8 +2841,8 @@ country_event = {
 	trigger = {
 		has_country_flag = GER_POL_danzig_promised
 		has_civil_war = no
-		owns_state = 83
-		controls_state = 83
+		owns_state = 82
+		controls_state = 82
 	}
 
 	fire_only_once = yes
@@ -2901,8 +2901,8 @@ country_event = {
 
 	option = {
 		name = germany.115.a
-		transfer_state = 83
-		remove_state_claim = 84
+		transfer_state = 82
+		remove_state_claim = 83
 	}
 }
 
@@ -3142,7 +3142,8 @@ country_event = {
 		name = germany.119.a
 		custom_effect_tooltip = yalta_division_tt
 		#WGR = {
-			41 = { set_state_flag = yalta_wgr }
+			40 = { set_state_flag = yalta_wgr }
+			47 = { set_state_flag = yalta_wgr }
 			48 = { set_state_flag = yalta_wgr }
 			49 = { set_state_flag = yalta_wgr }
 			50 = { set_state_flag = yalta_wgr }
@@ -3152,7 +3153,6 @@ country_event = {
 			54 = { set_state_flag = yalta_wgr }
 			55 = { set_state_flag = yalta_wgr }
 			56 = { set_state_flag = yalta_wgr }
-			57 = { set_state_flag = yalta_wgr }
 		#	add_state_core = 42
 		#	add_state_core = 50
 		#	add_state_core = 51
@@ -3166,13 +3166,13 @@ country_event = {
 		#	add_state_core = 59
 		#}
 		#DDR = {
+			57 = { set_state_flag = yalta_ddr }
 			58 = { set_state_flag = yalta_ddr }
 			59 = { set_state_flag = yalta_ddr }
-			60 = { set_state_flag = yalta_ddr }
+			61 = { set_state_flag = yalta_ddr }
 			62 = { set_state_flag = yalta_ddr }
 			63 = { set_state_flag = yalta_ddr }
 			64 = { set_state_flag = yalta_ddr }
-			65 = { set_state_flag = yalta_ddr }
 		#	add_state_core = 60
 		#	add_state_core = 61
 		#	add_state_core = 62
@@ -3182,15 +3182,15 @@ country_event = {
 		#	add_state_core = 67
 		#}
 		POL = {
+			63 = { set_state_flag = yalta_pol }
 			64 = { set_state_flag = yalta_pol }
 			65 = { set_state_flag = yalta_pol }
-			66 = { set_state_flag = yalta_pol }
-			61 = { set_state_flag = yalta_pol }
+			60 = { set_state_flag = yalta_pol }
 			4 = { set_state_flag = yalta_pol }
+			add_state_core = 63
 			add_state_core = 64
 			add_state_core = 65
-			add_state_core = 66
-			add_state_core = 61
+			add_state_core = 60
 			add_state_core = 4
 		}
 		# Ensure that Liberated Austria is democratic
@@ -3249,41 +3249,41 @@ country_event = {
 		}
 		custom_effect_tooltip = morgenthau_division_tt
 		FRA = {
-			41 = { set_state_flag = morgenthau_france }
-			add_state_core = 41
+			40 = { set_state_flag = morgenthau_france }
+			add_state_core = 40
 		}
 		POL = {
-			65 = { set_state_flag = morgenthau_pol }
-			add_state_core = 65
+			64 = { set_state_flag = morgenthau_pol }
+			add_state_core = 64
 		}
 		SOV = {
-			636 = { set_state_flag = morgenthau_france }
-			add_state_core = 636
+			627 = { set_state_flag = morgenthau_france }
+			add_state_core = 627
 		}
 
 		#INTZ
+			48 = { set_state_flag = morgenthau_international }
 			49 = { set_state_flag = morgenthau_international }
-			50 = { set_state_flag = morgenthau_international }
-			54 = { set_state_flag = morgenthau_international }
+			53 = { set_state_flag = morgenthau_international }
 		
 		#NGS
+			55 = { set_state_flag = morgenthau_north_german } 	
 			56 = { set_state_flag = morgenthau_north_german } 	
-			57 = { set_state_flag = morgenthau_north_german } 	
-			49 = { set_state_flag = morgenthau_north_german } 	
+			48 = { set_state_flag = morgenthau_north_german } 	
+			58 = { set_state_flag = morgenthau_north_german } 	
 			59 = { set_state_flag = morgenthau_north_german } 	
 			60 = { set_state_flag = morgenthau_north_german } 	
-			61 = { set_state_flag = morgenthau_north_german } 	
-			66 = { set_state_flag = morgenthau_north_german } 	
-			64 = { set_state_flag = morgenthau_north_german } 	
+			65 = { set_state_flag = morgenthau_north_german } 	
 			63 = { set_state_flag = morgenthau_north_german } 	
 			62 = { set_state_flag = morgenthau_north_german } 	
-			58 = { set_state_flag = morgenthau_north_german } 	
+			61 = { set_state_flag = morgenthau_north_german } 	
+			57 = { set_state_flag = morgenthau_north_german } 	
 
 		#SGS
-			52 = { set_state_flag = morgenthau_south_german } 
-			48 = { set_state_flag = morgenthau_south_german } 
-			50 = { set_state_flag = morgenthau_south_german } 
-			51 = { set_state_flag = morgenthau_south_german } 		
+			51 = { set_state_flag = morgenthau_south_german } 
+			47 = { set_state_flag = morgenthau_south_german } 
+			49 = { set_state_flag = morgenthau_south_german } 
+			50 = { set_state_flag = morgenthau_south_german } 		
 		
 		hidden_effect = {
 			news_event = { days = 1 id = news.236 }
@@ -3323,16 +3323,16 @@ country_event = {
 		}
 		custom_effect_tooltip = morgenthau_division_tt
 		FRA = {
-			41 = { set_state_flag = morgenthau_france }
-			add_state_core = 41
+			40 = { set_state_flag = morgenthau_france }
+			add_state_core = 40
 		}
 		POL = {
-			65 = { set_state_flag = morgenthau_pol }
-			add_state_core = 65
+			64 = { set_state_flag = morgenthau_pol }
+			add_state_core = 64
 		}
 		SOV = {
-			636 = { set_state_flag = morgenthau_france }
-			add_state_core = 636
+			627 = { set_state_flag = morgenthau_france }
+			add_state_core = 627
 		}
 
 			
@@ -3417,8 +3417,8 @@ country_event = {
 
 		effect_tooltip = {
 			GER = {
-				add_state_claim = 67
-				add_state_claim = 72
+				add_state_claim = 66
+				add_state_claim = 71
 				create_wargoal = {
 					type = take_state_focus
 					target = CZE
@@ -3478,8 +3478,8 @@ country_event = {
 		}
 		effect_tooltip = {
 			GER = {
-				transfer_state = 67
-				transfer_state = 72
+				transfer_state = 66
+				transfer_state = 71
 			}
 		}
 		hidden_effect = {
@@ -3504,8 +3504,8 @@ country_event = {
 
 	option = {
 		name = germany.123.a
-		add_state_claim = 67
-		add_state_claim = 72
+		add_state_claim = 66
+		add_state_claim = 71
 		if = {
 			limit = {
 				CZE = { is_subject_of = FROM }
@@ -3517,7 +3517,7 @@ country_event = {
 			remove_from_faction = CZE
 			remove_from_faction = FROM
 		}
-		67 = {
+		66 = {
 			controller = {
 				GER = {
 					create_wargoal = {
@@ -3543,10 +3543,10 @@ country_event = {
 
 	option = {
 		name = germany.124.a
-		add_state_core = 67
-		transfer_state = 67
-		add_state_core = 72
-		transfer_state = 72
+		add_state_core = 66
+		transfer_state = 66
+		add_state_core = 71
+		transfer_state = 71
 	}
 }
 
@@ -3970,8 +3970,8 @@ country_event = {
 		tag = GER
 		GER = {
 			has_government = fascism
-			owns_state = 209
-			owns_state = 187
+			owns_state = 200
+			owns_state = 178
 		}
 	}
 
@@ -3980,8 +3980,8 @@ country_event = {
 		ai_chance = {
 			base = 100
 		}
-		set_province_name = { id = 3257 name = "Hindenburg"}
-		set_province_name = { id = 2883 name = "Ludendorff"}
+		set_province_name = { id = 3072 name = "Hindenburg"}
+		set_province_name = { id = 2718 name = "Ludendorff"}
 		set_global_flag = GER_cities_renamed
 	}
 
@@ -4008,8 +4008,8 @@ country_event = {
 	trigger = {
 		SOV = {
 			has_government = communism
-			owns_state = 209
-			owns_state = 187
+			owns_state = 200
+			owns_state = 178
 		}
 		OR = {
 			has_global_flag = GER_cities_renamed
@@ -4024,8 +4024,8 @@ country_event = {
 		ai_chance = {
 			base = 100
 		}
-		reset_province_name = 3257
-		reset_province_name = 2883
+		reset_province_name = 3072
+		reset_province_name = 2718
 		clr_global_flag = GER_cities_renamed
 		clr_global_flag = ROM_king_is_silly
 	}
@@ -4078,8 +4078,8 @@ country_event = { #Hand over sudetenland even if we're not czech
 		}
 		effect_tooltip = {
 			GER = {
-				transfer_state = 67
-				transfer_state = 72
+				transfer_state = 66
+				transfer_state = 71
 			}
 		}
 		hidden_effect = {
@@ -4128,11 +4128,11 @@ country_event = { #Handed Over
 
 	option = { #SURE
 		name = germany.1042.a
-		67 = {
+		66 = {
 			controller = {
 				GER = {
-					transfer_state = 67
-					transfer_state = 72
+					transfer_state = 66
+					transfer_state = 71
 				}
 			}
 		}
@@ -4256,12 +4256,12 @@ country_event = { #Germany wants resource rights for Sweden
 
 		give_resource_rights = {
 			receiver = FROM 
-			state = 767 #Västerbotten 
+			state = 754 #Västerbotten 
 		}
 		
 		give_resource_rights = {
 			receiver = FROM 
-			state = 558
+			state = 549
 		}
 
 		add_opinion_modifier = {

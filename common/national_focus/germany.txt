@@ -50,13 +50,13 @@ focus_tree = {
 				name = GER_rhineland
 			}
 			
-				41 = {
+				40 = {
 					set_demilitarized_zone = no
 				}
-				49 = {
+				48 = {
 					set_demilitarized_zone = no
 				}
-				794 = {
+				781 = {
 					set_demilitarized_zone = no
 				}
 				news_event = {
@@ -120,7 +120,7 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = GER_autobahn_tt
 			hidden_effect = {
-				62 = {
+				61 = {
 					if = {
 						limit = { is_controlled_by = ROOT }
 						add_building_construction = {
@@ -130,7 +130,7 @@ focus_tree = {
 						}
 					}
 				}
-				57 = {
+				56 = {
 					if = {
 						limit = { is_controlled_by = ROOT }
 
@@ -141,7 +141,7 @@ focus_tree = {
 						}
 					}
 				}
-				58 = {
+				57 = {
 					if = {
 						limit = { is_controlled_by = ROOT }
 						add_building_construction = {
@@ -151,7 +151,7 @@ focus_tree = {
 						}
 					}
 				}
-				52 = {
+				51 = {
 					if = {
 						limit = { is_controlled_by = ROOT }
 						add_building_construction = {
@@ -361,7 +361,7 @@ focus_tree = {
 						include_locked = yes
 					}
 				}
-				prioritize = { 57 }
+				prioritize = { 56 }
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -434,7 +434,7 @@ focus_tree = {
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			random_owned_controlled_state = {
-				limit = { state = 48 }
+				limit = { state = 47 }
 				add_building_construction = {
 					type = synthetic_refinery
 					level = 2
@@ -497,7 +497,7 @@ focus_tree = {
         	}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			random_owned_controlled_state = {
-				limit = { state = 794 }
+				limit = { state = 781 }
 				add_building_construction = {
 					type = synthetic_refinery
 					level = 2
@@ -1470,7 +1470,7 @@ focus_tree = {
 			
 			custom_effect_tooltip = generic_skip_one_line_tt
 			
-			41 = {
+			40 = {
 				add_building_construction = {
 					type = air_base
 					level = 10
@@ -1478,7 +1478,7 @@ focus_tree = {
 				}
 			}
 			
-			49 = {
+			48 = {
 				add_building_construction = {
 					type = air_base
 					level = 7
@@ -1486,7 +1486,7 @@ focus_tree = {
 				}
 			}
 			
-			636 = {
+			627 = {
 				add_building_construction = {
 					type = air_base
 					level = 4
@@ -1494,7 +1494,7 @@ focus_tree = {
 				}
 			}
 			
-			62 = {
+			61 = {
 				add_building_construction = {
 					type = air_base
 					level = 4
@@ -2197,25 +2197,25 @@ focus_tree = {
 			show_ideas_tooltip = hjalmar_schacht
 			
 			hidden_effect = {
-				67 = {
+				66 = {
 					add_core_of = GER
 				}
-				transfer_state = 67
+				transfer_state = 66
 				
-				72 = {
+				71 = {
 					add_core_of = GER
 				}
-				transfer_state = 72
+				transfer_state = 71
 				
-				788 = {
+				775 = {
 					add_core_of = GER
 				}
-				transfer_state = 788
+				transfer_state = 775
 				
 				if = {
 					limit = { HUN = { exists = yes } }
 					
-					HUN = { transfer_state = 556 }
+					HUN = { transfer_state = 547 }
 				}
 				
 				set_country_flag = sudetenland_acquired
@@ -2284,10 +2284,10 @@ focus_tree = {
 				if = {
 					limit = { HUN = { exists = yes } }
 			
-					HUN = { transfer_state = 68 transfer_state = 69 transfer_state = 71 }
+					HUN = { transfer_state = 67 transfer_state = 68 transfer_state = 70 }
 				}
 				
-				POL = { transfer_state = 70 }
+				POL = { transfer_state = 69 }
 
 				ENG = { add_to_faction = FRA }
 				
@@ -2345,21 +2345,21 @@ focus_tree = {
 				id = news.19
 			}
 			hidden_effect = {
-				transfer_state = 180
-				add_state_core = 180
-				180 = {
+				transfer_state = 171
+				add_state_core = 171
+				171 = {
+					add_claim_by = GER
+				}
+				82 = {
+					add_claim_by = GER
+				}
+				659 = {
 					add_claim_by = GER
 				}
 				83 = {
 					add_claim_by = GER
 				}
-				671 = {
-					add_claim_by = GER
-				}
-				84 = {
-					add_claim_by = GER
-				}
-				635 = {
+				626 = {
 					add_claim_by = GER
 				}
 				add_named_threat = {
@@ -2450,7 +2450,7 @@ focus_tree = {
 		available = {
 			GER = {
 				has_full_control_of_state = 9
-				has_full_control_of_state = 108
+				has_full_control_of_state = 107
 				has_full_control_of_state = 15
 			}
 		}
@@ -2468,15 +2468,15 @@ focus_tree = {
 			add_stability = 0.1
 			add_war_support = 0.1
 			hidden_effect = {
+				add_state_core = 82
+				add_state_core = 659
 				add_state_core = 83
-				add_state_core = 671
-				add_state_core = 84
-            	add_state_core = 85
-				add_state_core = 96
-				add_state_core = 635
+            	add_state_core = 84
+				add_state_core = 95
+				add_state_core = 626
 				add_state_core = 27
 				add_state_core = 7
-				add_state_core = 761
+				add_state_core = 749
 			}
 		}
 	}
@@ -2506,8 +2506,8 @@ focus_tree = {
 					limit = { BUL = { exists = yes } }
 				
 					BUL = {
-						transfer_state = 176
-						transfer_state = 619
+						transfer_state = 167
+						transfer_state = 610
 					}
 				}
 				ITA = { annex_country = { target = GRE } }
@@ -2563,27 +2563,27 @@ focus_tree = {
 				if = {
 					limit = { ITA = { exists = yes } }
 					ITA = { 
-					    transfer_state = 101
-						transfer_state = 103
-						transfer_state = 669
+					    transfer_state = 100
 						transfer_state = 102
-						transfer_state = 107
-						transfer_state = 710
-						transfer_state = 786
-						transfer_state = 667
+						transfer_state = 657
+						transfer_state = 101
+						transfer_state = 106
+						transfer_state = 698
+						transfer_state = 773
+						transfer_state = 655
 					}
 				}
 				if = {
 					limit = { HUN = { exists = yes } }
 					HUN = { 
-					    transfer_state = 44 
+					    transfer_state = 43 
 					}
 				}	
 				if = {
 					limit = { BUL = { exists = yes } }
 					BUL = { 
-					    transfer_state = 104
-						transfer_state = 668
+					    transfer_state = 103
+						transfer_state = 656
 					}
 				}
 				GER = {
@@ -2704,7 +2704,7 @@ focus_tree = {
 			custom_effect_tooltip = GER_totalen_krieg_reward_tt
 			    hidden_effect = {
 				set_cosmetic_tag = GER_greater_german_reich
-				set_province_name = { id = 5971 name = "Germania" }
+				set_province_name = { id = 5627 name = "Germania" }
 				set_global_flag = form_greater_german_reich_flag
 			        ITA = {
 			            add_ideas = italy_totalen_krieg_economic_mobilisation
@@ -2774,39 +2774,39 @@ focus_tree = {
 			}
 			hidden_effect = {
 			if = {
-				limit = { 38 = { is_controlled_by = ITA } }
+				limit = { 37 = { is_controlled_by = ITA } }
 				
-				GER = { transfer_state = 38 add_state_core = 38 }
+				GER = { transfer_state = 37 add_state_core = 37 }
 			}
 			
 			if = {
-				limit = { 707 = { is_controlled_by = ITA } }
+				limit = { 695 = { is_controlled_by = ITA } }
 				
-				GER = { transfer_state = 707 add_state_core = 707 }
+				GER = { transfer_state = 695 add_state_core = 695 }
 			}
 			
 			if = {
-				limit = { 624 = { is_controlled_by = ITA } }
+				limit = { 615 = { is_controlled_by = ITA } }
 				
-				GER = { transfer_state = 624 add_state_core = 624 }
+				GER = { transfer_state = 615 add_state_core = 615 }
 			}	
 			
 			if = {
-				limit = { 709 = { is_controlled_by = ITA } }
+				limit = { 697 = { is_controlled_by = ITA } }
 				
-				GER = { transfer_state = 709 add_state_core = 709 }
+				GER = { transfer_state = 697 add_state_core = 697 }
 			}
 			
 			if = {
-				limit = { 100 = { is_controlled_by = ITA } }
+				limit = { 99 = { is_controlled_by = ITA } }
 				
-				GER = { transfer_state = 100 add_state_core = 100 }
+				GER = { transfer_state = 99 add_state_core = 99 }
 			}
 			
 			if = {
-				limit = { 710 = { is_controlled_by = ITA } }
+				limit = { 698 = { is_controlled_by = ITA } }
 				
-				GER = { transfer_state = 710 add_state_core = 710 }
+				GER = { transfer_state = 698 add_state_core = 698 }
 			}
 			}
 		}
@@ -2888,146 +2888,146 @@ focus_tree = {
 		completion_reward = {
 		    custom_effect_tooltip = GER_eastern_wall_tt
 			hidden_effect = {
-				677 = {
+				665 = {
 					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 4269 } }
-						set_building_level = { type = bunker level = 8 province = 4269 instant_build = yes }
-					}
-				}
-				201 = {
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 410 } }
-						set_building_level = { type = bunker level = 5 province = 410 instant_build = yes }
-					}
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3042 } }
-						set_building_level = { type = bunker level = 5 province = 3042 instant_build = yes }
-					}
-					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3065 } }
-						set_building_level = { type = bunker level = 5 province = 3065 instant_build = yes }
-					}
-				}
-				202 = {
-					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10153 } }
-						set_building_level = { type = bunker level = 5 province = 10153 instant_build = yes }
-					}
-					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8549 } }
-						set_building_level = { type = bunker level = 5 province = 8549 instant_build = yes }
-					}
-				}
-				199 = {
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 320 } }
-						set_building_level = { type = bunker level = 5 province = 320 instant_build = yes }
-					}
-					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10135 } }
-						set_building_level = { type = bunker level = 8 province = 10135 instant_build = yes }
-					}
-					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10115 } }
-						set_building_level = { type = bunker level = 5 province = 10115 instant_build = yes }
-					}
-					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3063 } }
-						set_building_level = { type = bunker level = 5 province = 3063 instant_build = yes }
-					}
-				}
-				198 = {
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3108 } }
-						set_building_level = { type = bunker level = 5 province = 3108 instant_build = yes }
-					}
-					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8456 } }
-						set_building_level = { type = bunker level = 8 province = 8456 instant_build = yes }
-					}
-				}
-				196 = {
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5824 } }
-						set_building_level = { type = bunker level = 5 province = 5824 instant_build = yes }
-					}
-				}
-				186 = {
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5770 } }
-						set_building_level = { type = bunker level = 5 province = 5770 instant_build = yes }
-					}
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8418 } }
-						set_building_level = { type = bunker level = 5 province = 8418 instant_build = yes }
-					}
-					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3235 } }
-						set_building_level = { type = bunker level = 5 province = 3235 instant_build = yes }
-					}
-				}
-				194 = {
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8730 } }
-						set_building_level = { type = bunker level = 5 province = 8730 instant_build = yes }
-					}
-					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3271 } }
-						set_building_level = { type = bunker level = 5 province = 3271 instant_build = yes }
-					}
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 519 } }
-						set_building_level = { type = bunker level = 8 province = 519 instant_build = yes }
-					}
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 11944 } }
-						set_building_level = { type = bunker level = 8 province = 11944 instant_build = yes }
-					}
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3222 } }
-						set_building_level = { type = bunker level = 5 province = 3222 instant_build = yes }
-					}
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10341 } }
-						set_building_level = { type = bunker level = 5 province = 10341 instant_build = yes }
-					}
-				}
-				195 = {
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 483 } }
-						set_building_level = { type = bunker level = 5 province = 483 instant_build = yes }
-					}
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3196 } }
-						set_building_level = { type = bunker level = 5 province = 3196 instant_build = yes }
-					}
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5928 } }
-						set_building_level = { type = bunker level = 5 province = 5928 instant_build = yes }
-					}
-				}
-				218 = {
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8595 } }
-						set_building_level = { type = bunker level = 5 province = 8595 instant_build = yes }
-					}
-				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10325 } }
-						set_building_level = { type = bunker level = 8 province = 10325 instant_build = yes }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 4036 } }
+						set_building_level = { type = bunker level = 8 province = 4036 instant_build = yes }
 					}
 				}
 				192 = {
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10293 } }
-						set_building_level = { type = bunker level = 8 province = 10293 instant_build = yes }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 356 } }
+						set_building_level = { type = bunker level = 5 province = 356 instant_build = yes }
 					}
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 6046 } }
-						set_building_level = { type = bunker level = 5 province = 6046 instant_build = yes }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 2861 } }
+						set_building_level = { type = bunker level = 5 province = 2861 instant_build = yes }
+					}
+					if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 2884 } }
+						set_building_level = { type = bunker level = 5 province = 2884 instant_build = yes }
+					}
+				}
+				193 = {
+					if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9499 } }
+						set_building_level = { type = bunker level = 5 province = 9499 instant_build = yes }
+					}
+					if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8054 } }
+						set_building_level = { type = bunker level = 5 province = 8054 instant_build = yes }
+					}
+				}
+				190 = {
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 270 } }
+						set_building_level = { type = bunker level = 5 province = 270 instant_build = yes }
+					}
+					if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9481 } }
+						set_building_level = { type = bunker level = 8 province = 9481 instant_build = yes }
+					}
+					if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9462 } }
+						set_building_level = { type = bunker level = 5 province = 9462 instant_build = yes }
+					}
+					if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 2882 } }
+						set_building_level = { type = bunker level = 5 province = 2882 instant_build = yes }
+					}
+				}
+				189 = {
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 2925 } }
+						set_building_level = { type = bunker level = 5 province = 2925 instant_build = yes }
+					}
+					if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 7965 } }
+						set_building_level = { type = bunker level = 8 province = 7965 instant_build = yes }
+					}
+				}
+				187 = {
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5483 } }
+						set_building_level = { type = bunker level = 5 province = 5483 instant_build = yes }
+					}
+				}
+				177 = {
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5431 } }
+						set_building_level = { type = bunker level = 5 province = 5431 instant_build = yes }
 					}
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10582 } }
-						set_building_level = { type = bunker level = 5 province = 10582 instant_build = yes }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 7929 } }
+						set_building_level = { type = bunker level = 5 province = 7929 instant_build = yes }
+					}
+					if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3050 } }
+						set_building_level = { type = bunker level = 5 province = 3050 instant_build = yes }
+					}
+				}
+				185 = {
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8232 } }
+						set_building_level = { type = bunker level = 5 province = 8232 instant_build = yes }
+					}
+					if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3086 } }
+						set_building_level = { type = bunker level = 5 province = 3086 instant_build = yes }
+					}
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 465 } }
+						set_building_level = { type = bunker level = 8 province = 465 instant_build = yes }
+					}
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 11156 } }
+						set_building_level = { type = bunker level = 8 province = 11156 instant_build = yes }
+					}
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3037 } }
+						set_building_level = { type = bunker level = 5 province = 3037 instant_build = yes }
+					}
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9677 } }
+						set_building_level = { type = bunker level = 5 province = 9677 instant_build = yes }
+					}
+				}
+				186 = {
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 429 } }
+						set_building_level = { type = bunker level = 5 province = 429 instant_build = yes }
+					}
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3011 } }
+						set_building_level = { type = bunker level = 5 province = 3011 instant_build = yes }
+					}
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5584 } }
+						set_building_level = { type = bunker level = 5 province = 5584 instant_build = yes }
+					}
+				}
+				209 = {
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8097 } }
+						set_building_level = { type = bunker level = 5 province = 8097 instant_build = yes }
+					}
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9661 } }
+						set_building_level = { type = bunker level = 8 province = 9661 instant_build = yes }
+					}
+				}
+				183 = {
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9629 } }
+						set_building_level = { type = bunker level = 8 province = 9629 instant_build = yes }
+					}
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5702 } }
+						set_building_level = { type = bunker level = 5 province = 5702 instant_build = yes }
+					}
+				    if = {
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9912 } }
+						set_building_level = { type = bunker level = 5 province = 9912 instant_build = yes }
 					}
 				}
 
@@ -3076,113 +3076,113 @@ focus_tree = {
 			custom_effect_tooltip = GER_walled_city_tt
 			
 			hidden_effect = {
-				636 = {
+				627 = {
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5783 } }
-						set_building_level = { type = bunker level = 10 province = 5783 instant_build = yes }
-						add_province_modifier = { province = { id = 5783 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5443 } }
+						set_building_level = { type = bunker level = 10 province = 5443 instant_build = yes }
+						add_province_modifier = { province = { id = 5443 } static_modifiers = { ger_walled_city } }
 					}
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 12038 } }
-						set_building_level = { type = bunker level = 10 province = 12038 instant_build = yes }
-						add_province_modifier = { province = { id = 12038 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 11250 } }
+						set_building_level = { type = bunker level = 10 province = 11250 instant_build = yes }
+						add_province_modifier = { province = { id = 11250 } static_modifiers = { ger_walled_city } }
 					}
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 12039 } }
-						set_building_level = { type = bunker level = 10 province = 12039 instant_build = yes }
-						add_province_modifier = { province = { id = 12039 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 11251 } }
+						set_building_level = { type = bunker level = 10 province = 11251 instant_build = yes }
+						add_province_modifier = { province = { id = 11251 } static_modifiers = { ger_walled_city } }
 					}
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 12040 } }
-						set_building_level = { type = bunker level = 10 province = 12040 instant_build = yes }
-						add_province_modifier = { province = { id = 12040 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 11252 } }
+						set_building_level = { type = bunker level = 10 province = 11252 instant_build = yes }
+						add_province_modifier = { province = { id = 11252 } static_modifiers = { ger_walled_city } }
 					}
 				}
-				62 = {
+				61 = {
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5971 } }
-						set_building_level = { type = bunker level = 10 province = 5971 instant_build = yes }
-						add_province_modifier = { province = { id = 5971 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5627 } }
+						set_building_level = { type = bunker level = 10 province = 5627 instant_build = yes }
+						add_province_modifier = { province = { id = 5627 } static_modifiers = { ger_walled_city } }
 					}
 					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10392 } }
-						set_building_level = { type = bunker level = 10 province = 10392 instant_build = yes }
-						add_province_modifier = { province = { id = 10392 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9728 } }
+						set_building_level = { type = bunker level = 10 province = 9728 instant_build = yes }
+						add_province_modifier = { province = { id = 9728 } static_modifiers = { ger_walled_city } }
 					}
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10332 } }
-						set_building_level = { type = bunker level = 10 province = 10332 instant_build = yes }
-						add_province_modifier = { province = { id = 10332 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9668 } }
+						set_building_level = { type = bunker level = 10 province = 9668 instant_build = yes }
+						add_province_modifier = { province = { id = 9668 } static_modifiers = { ger_walled_city } }
 					}
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 12027 } }
-						set_building_level = { type = bunker level = 10 province = 12027 instant_build = yes }
-						add_province_modifier = { province = { id = 12027 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 11239 } }
+						set_building_level = { type = bunker level = 10 province = 11239 instant_build = yes }
+						add_province_modifier = { province = { id = 11239 } static_modifiers = { ger_walled_city } }
 					}
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 12026 } }
-						set_building_level = { type = bunker level = 10 province = 12026 instant_build = yes }
-						add_province_modifier = { province = { id = 12026 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 11238 } }
+						set_building_level = { type = bunker level = 10 province = 11238 instant_build = yes }
+						add_province_modifier = { province = { id = 11238 } static_modifiers = { ger_walled_city } }
 					}
 				}
-				198 = {
+				189 = {
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10259 } }
-						set_building_level = { type = bunker level = 10 province = 10259 instant_build = yes }
-						add_province_modifier = { province = { id = 10259 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9598 } }
+						set_building_level = { type = bunker level = 10 province = 9598 instant_build = yes }
+						add_province_modifier = { province = { id = 9598 } static_modifiers = { ger_walled_city } }
 					}
 					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 292 } }
-						set_building_level = { type = bunker level = 5 province = 292 instant_build = yes }
-						add_province_modifier = { province = { id = 292 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 243 } }
+						set_building_level = { type = bunker level = 5 province = 243 instant_build = yes }
+						add_province_modifier = { province = { id = 243 } static_modifiers = { ger_walled_city } }
 					}
 					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 2999 } }
-						set_building_level = { type = bunker level = 5 province = 2999 instant_build = yes }
-						add_province_modifier = { province = { id = 2999 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 2820 } }
+						set_building_level = { type = bunker level = 5 province = 2820 instant_build = yes }
+						add_province_modifier = { province = { id = 2820 } static_modifiers = { ger_walled_city } }
 					}
 					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10111 } }
-						set_building_level = { type = bunker level = 5 province = 10111 instant_build = yes }
-						add_province_modifier = { province = { id = 10111 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9458 } }
+						set_building_level = { type = bunker level = 5 province = 9458 instant_build = yes }
+						add_province_modifier = { province = { id = 9458 } static_modifiers = { ger_walled_city } }
 					}
 				}
 				10 = {
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5748 } }
-						set_building_level = { type = bunker level = 10 province = 5748 instant_build = yes }
-						add_province_modifier = { province = { id = 5748 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 5410 } }
+						set_building_level = { type = bunker level = 10 province = 5410 instant_build = yes }
+						add_province_modifier = { province = { id = 5410 } static_modifiers = { ger_walled_city } }
 					}
 					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8567 } }
-						set_building_level = { type = bunker level = 5 province = 8567 instant_build = yes }
-						add_province_modifier = { province = { id = 8567 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8071 } }
+						set_building_level = { type = bunker level = 5 province = 8071 instant_build = yes }
+						add_province_modifier = { province = { id = 8071 } static_modifiers = { ger_walled_city } }
 					}
 					if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 324 } }
-						set_building_level = { type = bunker level = 5 province = 324 instant_build = yes }
-						add_province_modifier = { province = { id = 324 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 274 } }
+						set_building_level = { type = bunker level = 5 province = 274 instant_build = yes }
+						add_province_modifier = { province = { id = 274 } static_modifiers = { ger_walled_city } }
 					}
 				}
 				9 = {
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3272 } }
-						set_building_level = { type = bunker level = 10 province = 3272 instant_build = yes }
-						add_province_modifier = { province = { id = 3272 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 3087 } }
+						set_building_level = { type = bunker level = 10 province = 3087 instant_build = yes }
+						add_province_modifier = { province = { id = 3087 } static_modifiers = { ger_walled_city } }
 					}
 				}
-				89 = {
+				88 = {
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 10366 } }
-						set_building_level = { type = bunker level = 10 province = 10366 instant_build = yes }
-						add_province_modifier = { province = { id = 10366 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 9702 } }
+						set_building_level = { type = bunker level = 10 province = 9702 instant_build = yes }
+						add_province_modifier = { province = { id = 9702 } static_modifiers = { ger_walled_city } }
 					}
 				}
-				64 = {
+				63 = {
 				    if = {
-						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8732 } }
-						set_building_level = { type = bunker level = 10 province = 8732 instant_build = yes }
-						add_province_modifier = { province = { id = 8732 } static_modifiers = { ger_walled_city } }
+						limit = { any_country = { ORIGION_is_in_faction_with_axis = yes controls_province = 8234 } }
+						set_building_level = { type = bunker level = 10 province = 8234 instant_build = yes }
+						add_province_modifier = { province = { id = 8234 } static_modifiers = { ger_walled_city } }
 					}
 				}
 			}
@@ -3418,109 +3418,71 @@ focus_tree = {
 		completion_reward = {
 		    custom_effect_tooltip = GER_italian_defense_lines_tt
 		    hidden_effect = {
-			    772 = {
+			    759 = {
 					add_building_construction = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 887
+						province = 810
 					}
 					add_building_construction = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 10708
+						province = 10016
 					}
 					add_building_construction = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 10735
+						province = 10038
 					}
 				}
-				151 = {
+				148 = {
 					add_building_construction = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 3609
+						province = 3400
 					}
 					add_building_construction = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 8980
+						province = 8462
 					}
 					add_building_construction = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 919
+						province = 836
 					}
 					add_building_construction = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 6275
+						province = 5922
 					}
 				}
 				###
-				156 = {
+				153 = {
 					add_building_construction = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 6395
+						province = 6019
 					}
 					add_building_construction = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 1517
+						province = 1422
 					}
 					add_building_construction = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 10740
-					}
-				}
-				155 = {
-					add_building_construction = {
-						type = bunker
-						level = 5
-						instant_build = yes
-						province = 3494
-					}
-					add_building_construction = {
-						type = bunker
-						level = 5
-						instant_build = yes
-						province = 3664
-					}
-					add_building_construction = {
-						type = bunker
-						level = 5
-						instant_build = yes
-						province = 6404
-					}
-					add_building_construction = {
-						type = bunker
-						level = 5
-						instant_build = yes
-						province = 767
-					}
-					add_building_construction = {
-						type = bunker
-						level = 5
-						instant_build = yes
-						province = 9050
-					}
-					add_building_construction = {
-						type = bunker
-						level = 5
-						instant_build = yes
-						province = 6056
+						province = 10042
 					}
 				}
 				152 = {
@@ -3528,7 +3490,45 @@ focus_tree = {
 						type = bunker
 						level = 5
 						instant_build = yes
-						province = 6236
+						province = 3303
+					}
+					add_building_construction = {
+						type = bunker
+						level = 5
+						instant_build = yes
+						province = 3446
+					}
+					add_building_construction = {
+						type = bunker
+						level = 5
+						instant_build = yes
+						province = 6028
+					}
+					add_building_construction = {
+						type = bunker
+						level = 5
+						instant_build = yes
+						province = 709
+					}
+					add_building_construction = {
+						type = bunker
+						level = 5
+						instant_build = yes
+						province = 8517
+					}
+					add_building_construction = {
+						type = bunker
+						level = 5
+						instant_build = yes
+						province = 5712
+					}
+				}
+				149 = {
+					add_building_construction = {
+						type = bunker
+						level = 5
+						instant_build = yes
+						province = 5886
 					}
 				}
 			}
@@ -3620,13 +3620,13 @@ focus_tree = {
 			factor = 10
 		}
 		completion_reward = {
-			147 = {
+			144 = {
 				add_resource = {
 					type = steel
 					amount = 16
 				}
 			}
-			154 = {
+			151 = {
 				add_resource = {
 					type = steel
 					amount = 24
@@ -3674,7 +3674,7 @@ focus_tree = {
 			factor = 10
 		}
 		completion_reward = {
-			38 = {
+			37 = {
 				
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
@@ -3684,7 +3684,7 @@ focus_tree = {
 				}
 
 			}
-			707 = {
+			695 = {
 				
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
@@ -3753,25 +3753,25 @@ focus_tree = {
 		completion_reward = {
 			news_event = { id = news.15 }
 			custom_effect_tooltip = generic_skip_one_line_tt
-			ROM = { give_resource_rights = { receiver = GER state = 45 } }
+			ROM = { give_resource_rights = { receiver = GER state = 44 } }
 			
 			hidden_effect = {
 				if = {
 					limit = { HUN = { exists = yes } }
 					
-					HUN = { transfer_state = 74 }
+					HUN = { transfer_state = 73 }
 				}
 				
 				if = {
 					limit = { BUL = { exists = yes } }
 					
-					BUL = { transfer_state = 75 }
+					BUL = { transfer_state = 74 }
 				}
 
 				if = {
 					limit = { ROM = { exists = yes } }
 					
-					ROM = { add_state_core = 184 add_state_core = 693 add_state_core = 190 }
+					ROM = { add_state_core = 175 add_state_core = 681 add_state_core = 181 }
 				}
 			}
 		}
@@ -3799,7 +3799,7 @@ focus_tree = {
 			every_state = {
 				limit = {
 					OR = {
-						state = 42 state = 149
+						state = 41 state = 146
 					}
 				}
 
@@ -3832,7 +3832,7 @@ focus_tree = {
 			every_state = {
 				limit = {
 					OR = {
-						state = 148
+						state = 145
 					}
 				}
 
@@ -3864,7 +3864,7 @@ focus_tree = {
 			every_state = {
 				limit = {
 					OR = {
-						state = 45 state = 79
+						state = 44 state = 78
 					}
 				}
 
@@ -3936,7 +3936,7 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			every_state = {
 				limit = {
-					state = 104
+					state = 103
 				}
 
 				add_resource = {
@@ -3970,9 +3970,9 @@ focus_tree = {
 			every_state = {
 			    limit = {
 				    OR = {
-					    state = 58
-						state = 68
-						state = 103
+					    state = 57
+						state = 67
+						state = 102
 					}
 				}
 				add_resource = {
@@ -3983,9 +3983,9 @@ focus_tree = {
 			every_state = {
 			    limit = {
 				    OR = {
-					    state = 82
-						state = 104
-						state = 152
+					    state = 81
+						state = 103
+						state = 149
 					}
 				}
 				add_resource = {
@@ -4042,11 +4042,11 @@ focus_tree = {
 			SWE = {
 				give_resource_rights = {
 					receiver = GER 
-					state = 767 
+					state = 754 
 				}
 				give_resource_rights = {
 					receiver = GER 
-					state = 558 
+					state = 549 
 				}
 			}
 		}
@@ -4063,21 +4063,21 @@ focus_tree = {
 		available = {
 		}
 		completion_reward = {
-			168 = {
+			161 = {
 				add_resource = {
 					type = tungsten
 					amount = 4
 				}
 				
 			}
-			660 = {
+			650 = {
 				add_resource = {
 					type = tungsten
 					amount = 6
 				}
 			}
 			SPR = {
-				657 = {
+				648 = {
 					add_resource = {
 						type = tungsten
 						amount = 5
@@ -4085,15 +4085,15 @@ focus_tree = {
 				}
 				give_resource_rights = {
 					receiver = GER
-					state = 657
+					state = 648
 				}		
 				give_resource_rights = {
 					receiver = GER
-					state = 660
+					state = 650
 				}
 				give_resource_rights = {
 					receiver = GER
-					state = 168
+					state = 161
 				}
 			}
 		}

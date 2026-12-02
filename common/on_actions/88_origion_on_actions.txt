@@ -15,11 +15,11 @@ on_actions = {
 							ORIGION_is_in_faction_with_axis = yes
 						}
 					}
-					to_state = 62 
+					to_state = 61 
 				} 
 				every_country = {
 					delete_unit = {
-						state = 62
+						state = 61
 						disband = yes
 					} 
 				}
@@ -37,11 +37,11 @@ on_actions = {
 					limit = {
 						original_tag = SOV
 					}
-					to_state = 357 
+					to_state = 348 
 				} 
 				every_country = {
 					delete_unit = {
-						state = 357
+						state = 348
 						disband = yes
 					} 
 				}
@@ -51,7 +51,7 @@ on_actions = {
 			}
 			if = { 
 				limit = {
-					OR = { state = 207 state = 205 state = 207 state = 610 }
+					OR = { state = 198 state = 196 state = 198 state = 601 }
 				} 
 				teleport_armies = {
 					limit = {
@@ -59,16 +59,16 @@ on_actions = {
 							ORIGION_is_in_faction_with_axis = yes
 						}
 					}
-					to_state = 62 
+					to_state = 61 
 				} 
 				every_country = {
 					delete_unit = {
-						state = 62
+						state = 61
 						disband = yes
 					} 
 				}
 				PREV = { 
-					if = { limit = { OR = { state = 207 state = 205 state = 207 state = 610 } } transfer_state_to = SOV }  
+					if = { limit = { OR = { state = 198 state = 196 state = 198 state = 601 } } transfer_state_to = SOV }  
 				}				
 			}
 			if = { 
@@ -82,11 +82,11 @@ on_actions = {
 							ORIGION_is_in_faction_with_allies = yes
 						}
 					}
-					to_state = 122 
+					to_state = 120 
 				} 
 				every_country = {
 					delete_unit = {
-						state = 122
+						state = 120
 						disband = yes
 					} 
 				}
@@ -105,11 +105,11 @@ on_actions = {
 							ORIGION_is_in_faction_with_allies = yes
 						}
 					}
-					to_state = 310
+					to_state = 301
 				} 
 				every_country = {
 					delete_unit = {
-						state = 310
+						state = 301
 						disband = yes
 					} 
 				}
@@ -127,11 +127,11 @@ on_actions = {
 							ORIGION_is_in_faction_with_allies = yes
 						}
 					}
-					to_state = 122 
+					to_state = 120 
 				} 
 				every_country = {
 					delete_unit = {
-						state = 122
+						state = 120
 						disband = yes
 					} 
 				}
@@ -166,7 +166,7 @@ on_actions = {
 					21 = { transfer_state_to = GER }
 					31 = { transfer_state_to = GER }
 					20 = { transfer_state_to = GER }
-					708 = { transfer_state_to = GER }
+					696 = { transfer_state_to = GER }
 					every_state = {
 		    			limit = {
 						    is_core_of = VIC
@@ -185,11 +185,11 @@ on_actions = {
 					    TAG = SOV
 					}
 					FROM.FROM = {
-					    state = 95
+					    state = 94
 					}
 				}
 				GER = {
-				    add_state_core = 95
+				    add_state_core = 94
 				}
 			}
 			if = {
@@ -235,7 +235,7 @@ on_actions = {
 					}
 					FROM = { original_tag = GER }
 					FROM = { has_war_with = ROOT }
-					FROM.FROM = { state = 122 }
+					FROM.FROM = { state = 120 }
 				}
 				news_event = news.137
 			}
@@ -287,12 +287,12 @@ on_actions = {
 			if = {
 				limit = {
 					tag = GER
-					62 = { is_controlled_by = GER }
+					61 = { is_controlled_by = GER }
 					any_other_country = {
 						original_tag = GER
 						has_government = fascism
 						has_civil_war = yes
-						owns_state = 62
+						owns_state = 61
 					}
 					NOT = { has_global_flag = fall_of_berlin_civil_war }
 				}
@@ -382,7 +382,7 @@ on_actions = {
 			if = {
 				limit = {
 					FROM.FROM = {
-						state = 83
+						state = 82
 						has_dynamic_modifier = { modifier = international_city }
 					}
 					FROM = {
@@ -419,31 +419,31 @@ on_actions = {
 			COL = {
 				give_resource_rights = {
 					receiver = USA
-					state = 283
+					state = 274
 				}
 				give_resource_rights = {
 					receiver = USA
-					state = 283
+					state = 274
 				}
 				give_resource_rights = {
 					receiver = ENG
-					state = 283
+					state = 274
 				}
 				give_resource_rights = {
 					receiver = ENG
-					state = 283
+					state = 274
 				}
 				give_resource_rights = {
 					receiver = USA
-					state = 283
+					state = 274
 				}
 				give_resource_rights = {
 					receiver = USA
-					state = 283
+					state = 274
 				}
 				give_resource_rights = {
 					receiver = USA
-					state = 283
+					state = 274
 				}
 		    }
 
@@ -541,7 +541,7 @@ on_actions = {
 				every_state = {
 					limit = {
 						is_core_of = ROM
-						NOT = { OR = { state = 639 state = 76 state = 78 } }
+						NOT = { OR = { state = 630 state = 75 state = 77 } }
 					}
 
 					add_dynamic_modifier = { modifier = no_slots_dm }
@@ -551,7 +551,7 @@ on_actions = {
 
 				## РУМЫНСКИЕ СТЕЙТЫ (РЕСУРСЫ)
 
-				45 = { 
+				44 = { 
 					add_resource = {
 						type = oil
 						amount = 40
@@ -562,7 +562,7 @@ on_actions = {
 
 				## ИТАЛЬЯСКИЕ СТЕЙТЫ (РЕСУРСЫ)
 
-				178 = { 
+				169 = { 
 					add_resource = {
 						type = oil
 						amount = 225
@@ -576,7 +576,7 @@ on_actions = {
 
 				## ВЕНГЕРСКИЕ СТЕЙТЫ (РЕСУРСЫ)
 
-				42 = {
+				41 = {
 					add_resource = {
 						type = aluminium
 						amount = 90
@@ -585,7 +585,7 @@ on_actions = {
 
 				## БОЛГАРСКИЕ СТЕЙТЫ (РЕСУРСЫ)
 
-				47 = {
+				46 = {
 					add_resource = {
 						type = steel
 						amount = 120
@@ -599,8 +599,8 @@ on_actions = {
 						limit = {
 							OR = {
 								is_core_of = SPR
-								state = 407
-								state = 274
+								state = 398
+								state = 265
 							}
 						}
 
@@ -617,14 +617,14 @@ on_actions = {
 							OR = {
 								is_core_of = ITA
 								is_core_of = SWE
-								state = 103
-								state = 669
 								state = 102
-								state = 107
-								state = 177
-								state = 46
-								state = 178
-								state = 623
+								state = 657
+								state = 101
+								state = 106
+								state = 168
+								state = 45
+								state = 169
+								state = 614
 							}
 						}
 						
@@ -646,19 +646,6 @@ on_actions = {
 			every_state = {
 			    limit = {
 					OR = {
-					    state = 142
-						state = 205
-						state = 207
-						state = 610
-					}
-				}
-				add_dynamic_modifier = {
-				    modifier = FIN_hell_weather
-				}
-			}
-			every_state = {
-			    limit = {
-					OR = {
 					    off_channel_coastline = yes
 					    italian_coastline_above_naples = yes
 					}
@@ -670,17 +657,17 @@ on_actions = {
 			every_state = {
 			    limit = {
 					OR = {
-					    state = 43
-						state = 46
-						state = 111
-						state = 113
-						state = 150
-						state = 176
-						state = 177
-						state = 178
-						state = 619
-						state = 670
-						state = 706
+					    state = 42
+						state = 45
+						state = 110
+						state = 112
+						state = 147
+						state = 167
+						state = 168
+						state = 169
+						state = 610
+						state = 658
+						state = 694
 						italian_coastline_above_naples = yes ## ИТОГИ КОМПЕТА 24.10.26
 					}
 				}
@@ -827,11 +814,11 @@ on_actions = {
 			    		OR = {
 							is_core_of = CAN
 							is_core_of = USA
-							state = 411
-							state = 295
-							state = 296
-							state = 575
-							state = 618
+							state = 402
+							state = 286
+							state = 287
+							state = 566
+							state = 609
 						}
 			    	}
 			    	add_dynamic_modifier = {
@@ -901,7 +888,7 @@ on_actions = {
 						value = 1
 					}
 				}
-				211 = {
+				202 = {
 					add_extra_state_shared_building_slots = 2
 					add_building_construction = {
 						type = industrial_complex
@@ -914,7 +901,7 @@ on_actions = {
 						AND = {
 						    is_core_of = FIN
 							NOT = {
-						        state = 610
+						        state = 601
 						    }
 						}
 						is_coastal = yes
@@ -927,10 +914,10 @@ on_actions = {
 			else = {
 				FIN = { add_ideas = BAN_BAN }
 			}
-			811 = {
+			798 = {
 				add_dynamic_modifier = {modifier = no_airfield_dm}
 			}
-			812 = {
+			799 = {
 				add_dynamic_modifier = {modifier = no_airfield_dm}
 			}
 		}
@@ -960,7 +947,7 @@ on_actions = {
 			    limit = {
 				    has_global_flag = NO_ASIA_FLAG
 				}
-				266 = { # Канада
+				257 = { # Канада
 				    add_resource  = {
 					    type = steel
 						amount = 80
@@ -974,7 +961,7 @@ on_actions = {
 						amount = 40
 					}
 				}
-				416 = { # Канада
+				407 = { # Канада
 				    add_resource  = {
 					    type = steel
 						amount = 80
@@ -995,43 +982,19 @@ on_actions = {
 				COL = {
 					give_resource_rights = {
 						receiver = CAN
-						state = 342
+						state = 333
 					}
 					give_resource_rights = {
 						receiver = ENG
-						state = 252
+						state = 243
 					}
 					give_resource_rights = {
 						receiver = ENG
-						state = 321
+						state = 312
 					}
 					give_resource_rights = {
 						receiver = ENG
-						state = 323
-					}
-					give_resource_rights = {
-						receiver = CAN
-						state = 338
-					}
-					give_resource_rights = {
-						receiver = ENG
-						state = 337
-					}
-					give_resource_rights = {
-						receiver = ENG
-						state = 343
-					}
-					give_resource_rights = {
-						receiver = CAN
-						state = 340
-					}
-					give_resource_rights = {
-						receiver = ENG
-						state = 327
-					}
-					give_resource_rights = {
-						receiver = CAN
-						state = 328
+						state = 314
 					}
 					give_resource_rights = {
 						receiver = CAN
@@ -1039,15 +1002,27 @@ on_actions = {
 					}
 					give_resource_rights = {
 						receiver = ENG
-						state = 326
+						state = 328
 					}
 					give_resource_rights = {
 						receiver = ENG
-						state = 325
+						state = 334
+					}
+					give_resource_rights = {
+						receiver = CAN
+						state = 331
 					}
 					give_resource_rights = {
 						receiver = ENG
-						state = 324
+						state = 318
+					}
+					give_resource_rights = {
+						receiver = CAN
+						state = 319
+					}
+					give_resource_rights = {
+						receiver = CAN
+						state = 320
 					}
 					give_resource_rights = {
 						receiver = ENG
@@ -1055,39 +1030,51 @@ on_actions = {
 					}
 					give_resource_rights = {
 						receiver = ENG
+						state = 316
+					}
+					give_resource_rights = {
+						receiver = ENG
+						state = 315
+					}
+					give_resource_rights = {
+						receiver = ENG
+						state = 308
+					}
+					give_resource_rights = {
+						receiver = ENG
+						state = 313
+					}
+					give_resource_rights = {
+						receiver = ENG
+						state = 279
+					}
+					give_resource_rights = {
+						receiver = SAF
+						state = 300
+					}
+					give_resource_rights = {
+						receiver = ENG
+						state = 298
+					}
+					give_resource_rights = {
+						receiver = SAF
+						state = 297
+					}
+					give_resource_rights = {
+						receiver = ENG
+						state = 311
+					}
+					give_resource_rights = {
+						receiver = ENG
+						state = 323
+					}
+					give_resource_rights = {
+						receiver = CAN
+						state = 327
+					}
+					give_resource_rights = {
+						receiver = CAN
 						state = 322
-					}
-					give_resource_rights = {
-						receiver = ENG
-						state = 288
-					}
-					give_resource_rights = {
-						receiver = SAF
-						state = 309
-					}
-					give_resource_rights = {
-						receiver = ENG
-						state = 307
-					}
-					give_resource_rights = {
-						receiver = SAF
-						state = 306
-					}
-					give_resource_rights = {
-						receiver = ENG
-						state = 320
-					}
-					give_resource_rights = {
-						receiver = ENG
-						state = 332
-					}
-					give_resource_rights = {
-						receiver = CAN
-						state = 336
-					}
-					give_resource_rights = {
-						receiver = CAN
-						state = 331
 					}
 				}
 				
@@ -1291,9 +1278,9 @@ on_actions = {
 								date > 1942.09.01
 								count_triggers = {
 									amount = 2
-									SOV = { controls_state = 676 }
-									SOV = { controls_state = 199 }
-									SOV = { controls_state = 213 }
+									SOV = { controls_state = 664 }
+									SOV = { controls_state = 190 }
+									SOV = { controls_state = 204 }
 								}
 							}
 							GER = { surrender_progress > 0.0 }

@@ -1,0 +1,49 @@
+state= {
+	id=495
+	name="STATE_495"
+	manpower = 8685200
+	state_category = town
+	resources={
+		tungsten=15 # was: 20
+		steel= 15 # was: 20
+		chromium = 3 # was: 4
+	}
+
+	history= {
+		owner = CHI
+		add_core_of = CHI
+		add_core_of = CHI
+		add_core_of = CHI
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 2
+
+		}
+		victory_points = { 
+			8948 3 
+		}
+
+		1938.10.25 = {
+			if = {
+				limit = {
+					NOT = { has_dlc = "Waking the Tiger" }
+				}
+				CHI = { transfer_state = PREV }
+			}
+		}
+		1936.1.1.13 = {
+			owner = COL
+			add_core_of = COL
+		}
+	
+		1941.3.1.12 = {
+			owner = COL
+			add_core_of = COL
+		}
+}
+	provinces={ 885 1298 1407 3490 3535 3542 3584 3600 4025 4048 6125 6153 6189 6226 6603 8617 8690 8948 8969 8994 10505 10528 }
+
+	local_supplies=0.0 
+}

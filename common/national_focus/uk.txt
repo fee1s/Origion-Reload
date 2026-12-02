@@ -858,7 +858,7 @@ focus_tree = {
 						size > 1
 						include_locked = yes
 					}
-					NOT = { state = 810 }
+					NOT = { state = 797 }
 					is_core_of = ROOT
 				}
 				add_extra_state_shared_building_slots = 2
@@ -896,7 +896,7 @@ focus_tree = {
 						include_locked = yes
 					}
 					is_core_of = ROOT
-					NOT = { state = 810 }
+					NOT = { state = 797 }
 				}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
@@ -1357,7 +1357,7 @@ focus_tree = {
 			focus = uk_colonial_focus
 		}
 		available = {
-			395 = {
+			386 = {
 				CONTROLLER = {
 					OR = {
 						tag = ENG
@@ -1376,7 +1376,7 @@ focus_tree = {
 			add_to_variable = {ENG_production_speed_coastal_bunker_factor = 0.05 tooltip = production_speed_coastal_bunker_factor_tt}
 			add_to_variable = {ENG_production_speed_bunker_factor = 0.05 tooltip = production_speed_bunker_factor_tt}
 			custom_effect_tooltip = generic_skip_one_line_tt
-			395 = {
+			386 = {
 				add_building_construction = {
 					type = radar_station
 					level = 5
@@ -1385,38 +1385,38 @@ focus_tree = {
 				
 				if = {
 					limit = {
-						ROOT = { controls_province = 3756 }
+						ROOT = { controls_province = 3534 }
 					}
 					add_building_construction = {
 						type = bunker
 						level = 5
-						province = 3756
+						province = 3534
 						instant_build = yes
 					}
 					
 					add_building_construction = {
 						type = coastal_bunker
 						level = 5
-						province = 3756
+						province = 3534
 						instant_build = yes
 					}
 				}
 				
 				if = {
 					limit = {
-						ROOT = { controls_province = 11909 }
+						ROOT = { controls_province = 11121 }
 					}
 					add_building_construction = {
 						type = bunker
 						level = 5
-						province = 11909
+						province = 11121
 						instant_build = yes
 					}
 					
 					add_building_construction = {
 						type = coastal_bunker
 						level = 5
-						province = 11909
+						province = 11121
 						instant_build = yes
 					}
 				}
@@ -1429,7 +1429,7 @@ focus_tree = {
 			focus = uk_mediterranean_focus
 		}
 		available = {
-			114 = {
+			113 = {
 				is_owned_and_controlled_by = ENG
 			}
 		}
@@ -1439,7 +1439,7 @@ focus_tree = {
 		relative_position_id = uk_mediterranean_focus
 		cost = 5
 		completion_reward = {
-			114 = {
+			113 = {
 				
 				add_building_construction = {
 					type = air_base
@@ -1460,10 +1460,10 @@ focus_tree = {
 				
 				if = {
 					limit = {
-						ROOT = { controls_province = 3810 }
+						ROOT = { controls_province = 3585 }
 						any_province_building_level = {
 							province = {
-								id = 3810
+								id = 3585
 							}
 							building = coastal_bunker
 							level < 3
@@ -1472,17 +1472,17 @@ focus_tree = {
 					add_building_construction = {
 						type = coastal_bunker
 						level = 3
-						province = 3810
+						province = 3585
 						instant_build = yes
 					}
 				}
 				
 				if = {
 					limit = {
-						ROOT = { controls_province = 11833 }
+						ROOT = { controls_province = 11052 }
 						any_province_building_level = {
 							province = {
-								id = 11833
+								id = 11052
 							}
 							building = coastal_bunker
 							level < 3
@@ -1491,17 +1491,17 @@ focus_tree = {
 					add_building_construction = {
 						type = coastal_bunker
 						level = 3
-						province = 11833
+						province = 11052
 						instant_build = yes
 					}
 				}
 				
 				if = {
 					limit = {
-						ROOT = { controls_province = 3810 }
+						ROOT = { controls_province = 3585 }
 						any_province_building_level = {
 							province = {
-								id = 3810
+								id = 3585
 							}
 							building = bunker
 							level < 1
@@ -1510,17 +1510,17 @@ focus_tree = {
 					add_building_construction = {
 						type = bunker
 						level = 5
-						province = 3810
+						province = 3585
 						instant_build = yes
 					}
 				}
 				
 				if = {
 					limit = {
-						ROOT = { controls_province = 11833 }
+						ROOT = { controls_province = 11052 }
 						any_province_building_level = {
 							province = {
-								id = 11833
+								id = 11052
 							}
 							building = bunker
 							level < 1
@@ -1529,7 +1529,7 @@ focus_tree = {
 					add_building_construction = {
 						type = bunker
 						level = 5
-						province = 11833
+						province = 11052
 						instant_build = yes
 					}
 				}
@@ -1550,7 +1550,7 @@ focus_tree = {
 			factor = 1
 		}
 		available = {
-			394 = {
+			385 = {
 				CONTROLLER = {
 					OR = {
 						tag = ENG
@@ -1565,95 +1565,95 @@ focus_tree = {
 			custom_effect_tooltip = uk_protect_suez_tt
 			
 			hidden_effect = {
-				395 = {
+				386 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 6499 }
+							ROOT = { controls_province = 6121 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 2
-							province = 6499
+							province = 6121
 							instant_build = yes
 						}
 					}
 						
 					if = {
 						limit = {
-							ROOT = { controls_province = 9187 }
+							ROOT = { controls_province = 8648 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 2
-							province = 9187
+							province = 8648
 							instant_build = yes
 						}
 					}
 						
 					if = {
 						limit = {
-							ROOT = { controls_province = 11913 }
+							ROOT = { controls_province = 11125 }
 						}
 						add_building_construction = {
 							type = coastal_bunker
 							level = 5
-							province = 11913
+							province = 11125
 							instant_build = yes
 						}
 					}
 				}
 				
-				756 = {
+				744 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 6424 }
+							ROOT = { controls_province = 6047 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 6424
+							province = 6047
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 10847 }
+							ROOT = { controls_province = 10148 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 10847
+							province = 10148
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 3817 }
+							ROOT = { controls_province = 3592 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 2
-							province = 3817
+							province = 3592
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 6590 }
+							ROOT = { controls_province = 6208 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 2
-							province = 6590
+							province = 6208
 							instant_build = yes
 						}
 					}
 				}
 				
-				394 = {
+				385 = {
 					add_building_construction = {
 						type = air_base
 						level = 10
@@ -1662,43 +1662,43 @@ focus_tree = {
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 10888 }
+							ROOT = { controls_province = 10189 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 2
-							province = 10888
+							province = 10189
 							instant_build = yes
 						}
 						
 						add_building_construction = {
 							type = coastal_bunker
 							level = 2
-							province = 10888
+							province = 10189
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 3754 }
+							ROOT = { controls_province = 3532 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 2
-							province = 3754
+							province = 3532
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 1090 }
+							ROOT = { controls_province = 1002 }
 						}
 						add_building_construction = {
 							type = coastal_bunker
 							level = 2
-							province = 1090
+							province = 1002
 							instant_build = yes
 						}
 					}
@@ -1726,15 +1726,15 @@ focus_tree = {
 		
 		available = {
 			OR = {
-				controls_state = 756
-				controls_state = 404
+				controls_state = 744
+				controls_state = 395
 			}
 		}
 		
 		bypass = {
 			NOT = {
-				controls_state = 756
-				controls_state = 404
+				controls_state = 744
+				controls_state = 395
 			}
 		}
 		
@@ -1744,13 +1744,13 @@ focus_tree = {
 			custom_effect_tooltip = uk_kena_aswan_defensive_line_tt
 			
 			hidden_effect = {
-				756 = {
+				744 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 1086 }
+							ROOT = { controls_province = 998 }
 							any_province_building_level = {
 								province = {
-									id = 1086
+									id = 998
 								}
 								building = bunker
 								level < 1
@@ -1759,19 +1759,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 1086
+							province = 998
 							instant_build = yes
 						}
 					}
 				}
 				
-				404 = {
+				395 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 11915 }
+							ROOT = { controls_province = 11127 }
 							any_province_building_level = {
 								province = {
-									id = 11915
+									id = 11127
 								}
 								building = bunker
 								level < 1
@@ -1780,17 +1780,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 11915
+							province = 11127
 							instant_build = yes
 						}
 					}
 						
 					if = {
 						limit = {
-							ROOT = { controls_province = 1006 }
+							ROOT = { controls_province = 920 }
 							any_province_building_level = {
 								province = {
-									id = 1006
+									id = 920
 								}
 								building = bunker
 								level < 1
@@ -1799,17 +1799,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 1006
+							province = 920
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 6482 }
+							ROOT = { controls_province = 6104 }
 							any_province_building_level = {
 								province = {
-									id = 6482
+									id = 6104
 								}
 								building = bunker
 								level < 1
@@ -1818,17 +1818,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 3
-							province = 6482
+							province = 6104
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 9211 }
+							ROOT = { controls_province = 8671 }
 							any_province_building_level = {
 								province = {
-									id = 9211
+									id = 8671
 								}
 								building = bunker
 								level < 1
@@ -1837,17 +1837,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 3
-							province = 9211
+							province = 8671
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 11919 }
+							ROOT = { controls_province = 11131 }
 							any_province_building_level = {
 								province = {
-									id = 11919
+									id = 11131
 								}
 								building = bunker
 								level < 1
@@ -1856,17 +1856,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 3
-							province = 11919
+							province = 11131
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 11918 }
+							ROOT = { controls_province = 11130 }
 							any_province_building_level = {
 								province = {
-									id = 11918
+									id = 11130
 								}
 								building = bunker
 								level < 1
@@ -1875,17 +1875,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 3
-							province = 11918
+							province = 11130
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 974 }
+							ROOT = { controls_province = 889 }
 							any_province_building_level = {
 								province = {
-									id = 974
+									id = 889
 								}
 								building = bunker
 								level < 1
@@ -1894,7 +1894,7 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 3
-							province = 974
+							province = 889
 							instant_build = yes
 						}
 					}
@@ -1922,17 +1922,17 @@ focus_tree = {
 		
 		available = {
 			OR = {
-				controls_state = 808
-				controls_state = 457	
-				controls_state = 735
+				controls_state = 795
+				controls_state = 448	
+				controls_state = 723
 			}
 		}
 		
 		bypass = {
 			NOT = {
-				controls_state = 808
-				controls_state = 457	
-				controls_state = 735
+				controls_state = 795
+				controls_state = 448	
+				controls_state = 723
 			}
 		}
 		
@@ -1942,13 +1942,13 @@ focus_tree = {
 			custom_effect_tooltip = uk_last_african_bastion_tt
 			
 			hidden_effect = {
-				808 = {
+				795 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 7344 }
+							ROOT = { controls_province = 6926 }
 							any_province_building_level = {
 								province = {
-									id = 7344
+									id = 6926
 								}
 								building = bunker
 								level < 1
@@ -1957,19 +1957,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 10
-							province = 7344
+							province = 6926
 							instant_build = yes
 						}
 					}
 				}
 				
-				735 = {
+				723 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 1818 }
+							ROOT = { controls_province = 1704 }
 							any_province_building_level = {
 								province = {
-									id = 1818
+									id = 1704
 								}
 								building = bunker
 								level < 1
@@ -1978,17 +1978,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 1818
+							province = 1704
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 11474 }
+							ROOT = { controls_province = 10734 }
 							any_province_building_level = {
 								province = {
-									id = 11474
+									id = 10734
 								}
 								building = bunker
 								level < 1
@@ -1997,19 +1997,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 11474
+							province = 10734
 							instant_build = yes
 						}
 					}
 				}
 				
-				457 = {
+				448 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 11526 }
+							ROOT = { controls_province = 10786 }
 							any_province_building_level = {
 								province = {
-									id = 11526
+									id = 10786
 								}
 								building = bunker
 								level < 1
@@ -2018,7 +2018,7 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 10
-							province = 11526
+							province = 10786
 							instant_build = yes
 						}
 					}
@@ -2033,7 +2033,7 @@ focus_tree = {
 			focus = uk_mediterranean_focus
 		}
 		available = {
-			112 = {
+			111 = {
 				is_owned_and_controlled_by = ENG
 			}
 		}
@@ -2045,7 +2045,7 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			112 = {
+			111 = {
 				add_building_construction = {
 					type = air_base
 					level = 7
@@ -2059,10 +2059,10 @@ focus_tree = {
 				
 				if = {
 					limit = {
-						ROOT = { controls_province = 10846 }
+						ROOT = { controls_province = 10147 }
 						any_province_building_level = {
 							province = {
-								id = 10846
+								id = 10147
 							}
 							building = coastal_bunker
 							level < 1
@@ -2071,7 +2071,7 @@ focus_tree = {
 					add_building_construction = {
 						type = coastal_bunker
 						level = 5
-						province = 10846
+						province = 10147
 						instant_build = yes
 					}
 				}
@@ -2151,7 +2151,7 @@ focus_tree = {
 				21 = { transfer_state_to = GER }
 				31 = { transfer_state_to = GER }
 				20 = { transfer_state_to = GER }
-				708 = { transfer_state_to = GER }
+				696 = { transfer_state_to = GER }
 				
 				sound_effect = psi_early_africa
 			}
@@ -2233,7 +2233,7 @@ focus_tree = {
 					21 = { transfer_state_to = GER }
 					31 = { transfer_state_to = GER }
 					20 = { transfer_state_to = GER }
-					708 = { transfer_state_to = GER }
+					696 = { transfer_state_to = GER }
 				}
 			}
 		}
@@ -2310,58 +2310,6 @@ focus_tree = {
 		completion_reward = {
 			add_war_support = 0.05
 			# Ipswich
-			121 = {
-				if = {
-					limit = {
-						is_controlled_by = ROOT
-					}
-					#Plymouth
-					add_building_construction = {
-						type = coastal_bunker
-						level = 5
-						province = 270
-						instant_build = yes
-					}
-				}
-			}
-			# Greater London Area
-			122 = {
-				if = {
-					limit = {
-						is_controlled_by = ROOT
-					}
-					#London
-					add_building_construction = {
-						type = coastal_bunker
-						level = 5
-						province = 10262
-						instant_build = yes
-					}
-				}
-			}
-			# Sussex
-			123 = {
-				if = {
-					limit = {
-						is_controlled_by = ROOT
-					}
-					#Dover
-					add_building_construction = {
-						type = coastal_bunker
-						level = 5
-						province = 3229
-						instant_build = yes
-					}
-					#Portsmouth
-					add_building_construction = {
-						type = coastal_bunker
-						level = 5
-						province = 8620
-						instant_build = yes
-					}
-				}
-			}
-			# Cornwall
 			119 = {
 				if = {
 					limit = {
@@ -2371,7 +2319,59 @@ focus_tree = {
 					add_building_construction = {
 						type = coastal_bunker
 						level = 5
-						province = 533
+						province = 221
+						instant_build = yes
+					}
+				}
+			}
+			# Greater London Area
+			120 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					#London
+					add_building_construction = {
+						type = coastal_bunker
+						level = 5
+						province = 9601
+						instant_build = yes
+					}
+				}
+			}
+			# Sussex
+			121 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					#Dover
+					add_building_construction = {
+						type = coastal_bunker
+						level = 5
+						province = 3044
+						instant_build = yes
+					}
+					#Portsmouth
+					add_building_construction = {
+						type = coastal_bunker
+						level = 5
+						province = 8122
+						instant_build = yes
+					}
+				}
+			}
+			# Cornwall
+			118 = {
+				if = {
+					limit = {
+						is_controlled_by = ROOT
+					}
+					#Plymouth
+					add_building_construction = {
+						type = coastal_bunker
+						level = 5
+						province = 479
 						instant_build = yes
 					}
 				}
@@ -2768,7 +2768,7 @@ focus_tree = {
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_INDUSTRY}
 		completion_reward = {
-			387 = {
+			378 = {
 				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = arms_factory
@@ -2776,7 +2776,7 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
-			270 = {
+			261 = {
 				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = arms_factory
@@ -2813,9 +2813,9 @@ focus_tree = {
 			    every_state = {
 				    limit = { 
 						OR = {
-						    state = 272
-							state = 378
-							state = 379
+						    state = 263
+							state = 369
+							state = 370
 						}
 					}
 					add_building_construction = {
@@ -2831,9 +2831,9 @@ focus_tree = {
 				every_state = {
 				    limit = { 
 						OR = {
-							state = 378
-							state = 379
-							state = 380
+							state = 369
+							state = 370
+							state = 371
 						}
 					}
 					add_building_construction = {
@@ -2846,14 +2846,14 @@ focus_tree = {
 					    }
 					}
 				}
-				378 = {
+				369 = {
 		            add_building_construction = {
 				    	type = air_base
 				    	level = 10
 				    	instant_build = yes
 				    }
 				}
-				379 = {
+				370 = {
 				    add_building_construction = {
 				    	type = air_base
 				    	level = 10
@@ -2863,8 +2863,8 @@ focus_tree = {
 				every_state = {
 					limit = {
 						OR = {
-							state = 387
-							state = 383
+							state = 378
+							state = 374
 						}
 					}
 					add_building_construction = {
@@ -2886,10 +2886,10 @@ focus_tree = {
 		cost = 5
 
 		available = {
-			270 = {
+			261 = {
 			    is_controlled_by_ROOT_or_ally = yes
 			}
-			424 = {
+			415 = {
 			    is_controlled_by_ROOT_or_ally = yes
 			}
 		}
@@ -2901,7 +2901,7 @@ focus_tree = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-		    270 = {
+		    261 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
@@ -2909,7 +2909,7 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
-			424 = {
+			415 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory

@@ -378,14 +378,14 @@ focus_tree = {
 				annex_country = { target = LAT }
 				annex_country = { target = LIT }
 
-				transfer_state = 639
-				transfer_state = 76
-				transfer_state = 78
+				transfer_state = 630
+				transfer_state = 75
+				transfer_state = 77
 				
 				if = { limit = { FIN = { is_ai = no } } 
-					transfer_state = 141
-					transfer_state = 142
-					transfer_state = 610
+					transfer_state = 138
+					transfer_state = 139
+					transfer_state = 601
 				}
 			
 				add_named_threat = { threat = 12 name = SOV_secret_protocol_of_the_MR_pact }
@@ -469,23 +469,122 @@ focus_tree = {
 		
 		bypass = {
 			NOT = {
+				controls_state = 201
+				controls_state = 211
 				controls_state = 210
-				controls_state = 220
-				controls_state = 219
-				controls_state = 213
+				controls_state = 204
 			}
 		}
 
 		completion_reward = {
 			custom_effect_tooltip = SOV_southern_frontier_tt
 			hidden_effect = {
+				201 = {
+					if = {
+						limit = {
+							ROOT = { controls_province = 8081 }
+							any_province_building_level = {
+								province = {
+									id = 8081
+								}
+								building = bunker
+								level < 1
+							}
+						}
+						add_building_construction = {
+							type = bunker
+							level = 8
+							province = 8081
+							instant_build = yes
+						}
+					}
+					
+					if = {
+						limit = {
+							ROOT = { controls_province = 11163 }
+							any_province_building_level = {
+								province = {
+									id = 11163
+								}
+								building = bunker
+								level < 1
+							}
+						}
+						add_building_construction = {
+							type = bunker
+							level = 5
+							province = 11163
+							instant_build = yes
+						}
+					}
+					
+					if = {
+						limit = {
+							ROOT = { controls_province = 11162 }
+							any_province_building_level = {
+								province = {
+									id = 11162
+								}
+								building = bunker
+								level < 1
+							}
+						}
+						add_building_construction = {
+							type = bunker
+							level = 5
+							province = 11162
+							instant_build = yes
+						}
+					}
+				}	
+
+				211 = {
+					if = {
+						limit = {
+							ROOT = { controls_province = 4394 }
+							any_province_building_level = {
+								province = {
+									id = 4394
+								}
+								building = bunker
+								level < 1
+							}
+						}
+						add_building_construction = {
+							type = bunker
+							level = 5
+							province = 4394
+							instant_build = yes
+						}
+					}
+					
+					if = {
+						limit = {
+							ROOT = { controls_province = 8125 }
+							any_province_building_level = {
+								province = {
+									id = 8125
+								}
+								building = bunker
+								level < 1
+							}
+						}
+						add_building_construction = {
+							type = bunker
+							level = 8
+							province = 8125
+							instant_build = yes
+						}
+					}
+				}	
+
 				210 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 8579 }
+							ROOT = { controls_province = 5580 }
 							any_province_building_level = {
 								province = {
-									id = 8579
+									id = 5580
 								}
 								building = bunker
 								level < 1
@@ -494,17 +593,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 8579
+							province = 5580
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 11951 }
+							ROOT = { controls_province = 11268 }
 							any_province_building_level = {
 								province = {
-									id = 11951
+									id = 11268
 								}
 								building = bunker
 								level < 1
@@ -513,17 +612,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 11951
+							province = 11268
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 11950 }
+							ROOT = { controls_province = 11269 }
 							any_province_building_level = {
 								province = {
-									id = 11950
+									id = 11269
 								}
 								building = bunker
 								level < 1
@@ -532,19 +631,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 11950
+							province = 11269
 							instant_build = yes
 						}
 					}
-				}	
-
-				220 = {
+					
 					if = {
 						limit = {
-							ROOT = { controls_province = 4661 }
+							ROOT = { controls_province = 11270 }
 							any_province_building_level = {
 								province = {
-									id = 4661
+									id = 11270
 								}
 								building = bunker
 								level < 1
@@ -553,17 +650,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 4661
+							province = 11270
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 8623 }
+							ROOT = { controls_province = 5526 }
 							any_province_building_level = {
 								province = {
-									id = 8623
+									id = 5526
 								}
 								building = bunker
 								level < 1
@@ -572,116 +669,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 8623
-							instant_build = yes
-						}
-					}
-				}	
-
-				219 = {
-					if = {
-						limit = {
-							ROOT = { controls_province = 5924 }
-							any_province_building_level = {
-								province = {
-									id = 5924
-								}
-								building = bunker
-								level < 1
-							}
-						}
-						add_building_construction = {
-							type = bunker
-							level = 8
-							province = 5924
-							instant_build = yes
-						}
-					}
-					
-					if = {
-						limit = {
-							ROOT = { controls_province = 12056 }
-							any_province_building_level = {
-								province = {
-									id = 12056
-								}
-								building = bunker
-								level < 1
-							}
-						}
-						add_building_construction = {
-							type = bunker
-							level = 5
-							province = 12056
-							instant_build = yes
-						}
-					}
-					
-					if = {
-						limit = {
-							ROOT = { controls_province = 12057 }
-							any_province_building_level = {
-								province = {
-									id = 12057
-								}
-								building = bunker
-								level < 1
-							}
-						}
-						add_building_construction = {
-							type = bunker
-							level = 5
-							province = 12057
-							instant_build = yes
-						}
-					}
-					
-					if = {
-						limit = {
-							ROOT = { controls_province = 12058 }
-							any_province_building_level = {
-								province = {
-									id = 12058
-								}
-								building = bunker
-								level < 1
-							}
-						}
-						add_building_construction = {
-							type = bunker
-							level = 5
-							province = 12058
-							instant_build = yes
-						}
-					}
-					
-					if = {
-						limit = {
-							ROOT = { controls_province = 5870 }
-							any_province_building_level = {
-								province = {
-									id = 5870
-								}
-								building = bunker
-								level < 1
-							}
-						}
-						add_building_construction = {
-							type = bunker
-							level = 8
-							province = 5870
+							province = 5526
 							instant_build = yes
 						}
 					}
 				}				
 
-				213 = {
+				204 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 413 }
+							ROOT = { controls_province = 359 }
 							any_province_building_level = {
 								province = {
-									id = 413
+									id = 359
 								}
 								building = bunker
 								level < 1
@@ -690,17 +690,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 413
+							province = 359
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 12059 }
+							ROOT = { controls_province = 11271 }
 							any_province_building_level = {
 								province = {
-									id = 12059
+									id = 11271
 								}
 								building = bunker
 								level < 1
@@ -709,17 +709,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 12059
+							province = 11271
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 11948 }
+							ROOT = { controls_province = 11160 }
 							any_province_building_level = {
 								province = {
-									id = 11948
+									id = 11160
 								}
 								building = bunker
 								level < 1
@@ -728,7 +728,7 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 11948
+							province = 11160
 							instant_build = yes
 						}
 					}
@@ -750,22 +750,22 @@ focus_tree = {
 		
 		bypass = {
 			NOT = {
-				controls_state = 212
-				controls_state = 214
-				controls_state = 216
+				controls_state = 203
+				controls_state = 205
+				controls_state = 207
 			}
 		}
 
 		completion_reward = {
 			custom_effect_tooltip = SOV_kursk_salient_forts_tt
 			hidden_effect = {
-				212 = {
+				203 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 3308 }
+							ROOT = { controls_province = 3123 }
 							any_province_building_level = {
 								province = {
-									id = 3308
+									id = 3123
 								}
 								building = bunker
 								level < 1
@@ -774,17 +774,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 3308
+							province = 3123
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 8428 }
+							ROOT = { controls_province = 7938 }
 							any_province_building_level = {
 								province = {
-									id = 8428
+									id = 7938
 								}
 								building = bunker
 								level < 1
@@ -793,17 +793,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 3
-							province = 8428
+							province = 7938
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 572 }
+							ROOT = { controls_province = 518 }
 							any_province_building_level = {
 								province = {
-									id = 572
+									id = 518
 								}
 								building = bunker
 								level < 1
@@ -812,17 +812,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 3
-							province = 572
+							province = 518
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 10413 }
+							ROOT = { controls_province = 9749 }
 							any_province_building_level = {
 								province = {
-									id = 10413
+									id = 9749
 								}
 								building = bunker
 								level < 1
@@ -831,17 +831,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 3
-							province = 10413
+							province = 9749
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 5993 }
+							ROOT = { controls_province = 5649 }
 							any_province_building_level = {
 								province = {
-									id = 5993
+									id = 5649
 								}
 								building = bunker
 								level < 1
@@ -850,19 +850,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 3
-							province = 5993
+							province = 5649
 							instant_build = yes
 						}
 					}
 				}
 				
-				214 = {
+				205 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 8519 }
+							ROOT = { controls_province = 8025 }
 							any_province_building_level = {
 								province = {
-									id = 8519
+									id = 8025
 								}
 								building = bunker
 								level < 1
@@ -871,19 +871,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 8519
+							province = 8025
 							instant_build = yes
 						}
 					}
 				}
 				
-				216 = {
+				207 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 3067 }
+							ROOT = { controls_province = 2886 }
 							any_province_building_level = {
 								province = {
-									id = 3067
+									id = 2886
 								}
 								building = bunker
 								level < 1
@@ -892,7 +892,7 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 3067
+							province = 2886
 							instant_build = yes
 						}
 					}
@@ -913,13 +913,13 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = SOV_improve_the_stalin_line_tt 
 			hidden_effect = {
-				194 = {
+				185 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 519 }
+							ROOT = { controls_province = 465 }
 							any_province_building_level = {
 								province = {
-									id = 519
+									id = 465
 								}
 								building = bunker
 								level < 1
@@ -928,17 +928,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 519
+							province = 465
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 11944 }
+							ROOT = { controls_province = 11156 }
 							any_province_building_level = {
 								province = {
-									id = 11944
+									id = 11156
 								}
 								building = bunker
 								level < 1
@@ -947,19 +947,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 11944
+							province = 11156
 							instant_build = yes
 						}
 					}
 				}
 				
-				184 = {
+				175 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 10553 }
+							ROOT = { controls_province = 9888 }
 							any_province_building_level = {
 								province = {
-									id = 10553
+									id = 9888
 								}
 								building = bunker
 								level < 1
@@ -968,17 +968,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 10553
+							province = 9888
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 11947 }
+							ROOT = { controls_province = 11159 }
 							any_province_building_level = {
 								province = {
-									id = 11947
+									id = 11159
 								}
 								building = bunker
 								level < 1
@@ -987,19 +987,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 11947
+							province = 11159
 							instant_build = yes
 						}
 					}
 				}
 				
-				218 = {
+				209 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 10325 }
+							ROOT = { controls_province = 9661 }
 							any_province_building_level = {
 								province = {
-									id = 10325
+									id = 9661
 								}
 								building = bunker
 								level < 1
@@ -1008,17 +1008,17 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 10325
+							province = 9661
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 10448 }
+							ROOT = { controls_province = 9784 }
 							any_province_building_level = {
 								province = {
-									id = 10448
+									id = 9784
 								}
 								building = bunker
 								level < 1
@@ -1027,19 +1027,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 10448
+							province = 9784
 							instant_build = yes
 						}
 					}
 				}
 				
-				186 = {
+				177 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 5685 }
+							ROOT = { controls_province = 5348 }
 							any_province_building_level = {
 								province = {
-									id = 5685
+									id = 5348
 								}
 								building = bunker
 								level < 1
@@ -1048,19 +1048,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 5685
+							province = 5348
 							instant_build = yes
 						}
 					}
 				}
 
-				198 = { 
+				189 = { 
 					if = {
 						limit = {
-							ROOT = { controls_province = 10259 }
+							ROOT = { controls_province = 9598 }
 							any_province_building_level = {
 								province = {
-									id = 10259
+									id = 9598
 								}
 								building = bunker
 								level < 1
@@ -1069,19 +1069,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 8
-							province = 10259
+							province = 9598
 							instant_build = yes
 						}
 					}
 				}
 				
-				199 = {
+				190 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 10135 }
+							ROOT = { controls_province = 9481 }
 							any_province_building_level = {
 								province = {
-									id = 10135
+									id = 9481
 								}
 								building = bunker
 								level < 1
@@ -1090,19 +1090,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 10135
+							province = 9481
 							instant_build = yes
 						}
 					}
 				}
 				
-				233 = {
+				224 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 303 }
+							ROOT = { controls_province = 253 }
 							any_province_building_level = {
 								province = {
-									id = 303
+									id = 253
 								}
 								building = bunker
 								level < 1
@@ -1111,19 +1111,19 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 303
+							province = 253
 							instant_build = yes
 						}
 					}
 				}
 				
-				216 = {
+				207 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 8455 }
+							ROOT = { controls_province = 7964 }
 							any_province_building_level = {
 								province = {
-									id = 8455
+									id = 7964
 								}
 								building = bunker
 								level < 1
@@ -1132,7 +1132,7 @@ focus_tree = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 8455
+							province = 7964
 							instant_build = yes
 						}
 					}
@@ -1150,7 +1150,7 @@ focus_tree = {
 		relative_position_id = SOV_improve_the_stalin_line
 		cost = 5
 
-		bypass = { NOT = { controls_state = 187 controls_state = 200 controls_state = 132 } }
+		bypass = { NOT = { controls_state = 178 controls_state = 191 controls_state = 130 } }
 		
 		completion_reward = {
 			custom_effect_tooltip = SOV_impregnable_forts_tt 
@@ -1158,18 +1158,18 @@ focus_tree = {
 			hidden_effect = {
 				if = {
 					limit = {
-						controls_state = 187
+						controls_state = 178
 					}
-					187 = { #LENINGRAD
+					178 = { #LENINGRAD
 						
 						hidden_effect = {
-							187 = {
+							178 = {
 								if = {
 									limit = {
-										ROOT = { controls_province = 11955 }
+										ROOT = { controls_province = 11167 }
 										any_province_building_level = {
 											province = {
-												id = 11955
+												id = 11167
 											}
 											building = bunker
 											level < 1
@@ -1178,17 +1178,17 @@ focus_tree = {
 									add_building_construction = {
 										type = bunker
 										level = 10
-										province = 11955
+										province = 11167
 										instant_build = yes
 									}
 								}
 								
 								if = {
 									limit = {
-										ROOT = { controls_province = 2883 }
+										ROOT = { controls_province = 2718 }
 										any_province_building_level = {
 											province = {
-												id = 2883
+												id = 2718
 											}
 											building = bunker
 											level < 1
@@ -1197,17 +1197,17 @@ focus_tree = {
 									add_building_construction = {
 										type = bunker
 										level = 10
-										province = 2883
+										province = 2718
 										instant_build = yes
 									}
 								}
 								
 								if = {
 									limit = {
-										ROOT = { controls_province = 149 }
+										ROOT = { controls_province = 123 }
 										any_province_building_level = {
 											province = {
-												id = 149
+												id = 123
 											}
 											building = bunker
 											level < 1
@@ -1216,17 +1216,17 @@ focus_tree = {
 									add_building_construction = {
 										type = bunker
 										level = 10
-										province = 149
+										province = 123
 										instant_build = yes
 									}
 								}
 								
 								if = {
 									limit = {
-										ROOT = { controls_province = 11957 }
+										ROOT = { controls_province = 11169 }
 										any_province_building_level = {
 											province = {
-												id = 11957
+												id = 11169
 											}
 											building = bunker
 											level < 1
@@ -1235,17 +1235,17 @@ focus_tree = {
 									add_building_construction = {
 										type = bunker
 										level = 10
-										province = 11957
+										province = 11169
 										instant_build = yes
 									}
 								}
 								
 								if = {
 									limit = {
-										ROOT = { controls_province = 11956 }
+										ROOT = { controls_province = 11168 }
 										any_province_building_level = {
 											province = {
-												id = 11956
+												id = 11168
 											}
 											building = bunker
 											level < 1
@@ -1254,17 +1254,17 @@ focus_tree = {
 									add_building_construction = {
 										type = bunker
 										level = 10
-										province = 11956
+										province = 11168
 										instant_build = yes
 									}
 								}
 								
 								if = {
 									limit = {
-										ROOT = { controls_province = 2883 }
+										ROOT = { controls_province = 2718 }
 										any_province_building_level = {
 											province = {
-												id = 2883
+												id = 2718
 											}
 											building = coastal_bunker
 											level < 1
@@ -1273,19 +1273,19 @@ focus_tree = {
 									add_building_construction = {
 										type = coastal_bunker
 										level = 10
-										province = 2883
+										province = 2718
 										instant_build = yes
 									}
 								}
 							}
 							
-							254 = {
+							245 = {
 								if = {
 									limit = {
-										ROOT = { controls_province = 117 }
+										ROOT = { controls_province = 102 }
 										any_province_building_level = {
 											province = {
-												id = 117
+												id = 102
 											}
 											building = bunker
 											level < 1
@@ -1294,7 +1294,7 @@ focus_tree = {
 									add_building_construction = {
 										type = bunker
 										level = 8
-										province = 117
+										province = 102
 										instant_build = yes
 									}
 								}
@@ -1307,15 +1307,15 @@ focus_tree = {
 			
 			if = {
 				limit = {
-					controls_state = 200 #LUGA
+					controls_state = 191 #LUGA
 				}
-				200 = { #LUGA
+				191 = { #LUGA
 					custom_effect_tooltip = SOV_defense_of_luga_forts
 					hidden_effect = {
 						add_building_construction = {
 							type = bunker
 							level = 5
-							province = 10081
+							province = 9439
 							instant_build = yes
 						}
 					}
@@ -1325,19 +1325,19 @@ focus_tree = {
 
 			if = {
 				limit = {
-					controls_state = 132 #CRIMEA
+					controls_state = 130 #CRIMEA
 				}
-				132 = { #CRIMEA
+				130 = { #CRIMEA
 					custom_effect_tooltip = SOV_defense_of_crimea_forts
 					
 					hidden_effect = {
-						132 = {
+						130 = {
 							if = {
 								limit = {
-									ROOT = { controls_province = 3410 }
+									ROOT = { controls_province = 3225 }
 									any_province_building_level = {
 										province = {
-											id = 3410
+											id = 3225
 										}
 										building = bunker
 										level < 1
@@ -1346,17 +1346,17 @@ focus_tree = {
 								add_building_construction = {
 									type = bunker
 									level = 10
-									province = 3410
+									province = 3225
 									instant_build = yes
 								}
 							}
 							
 							if = {
 								limit = {
-									ROOT = { controls_province = 11949 }
+									ROOT = { controls_province = 11161 }
 									any_province_building_level = {
 										province = {
-											id = 11949
+											id = 11161
 										}
 										building = bunker
 										level < 1
@@ -1365,17 +1365,17 @@ focus_tree = {
 								add_building_construction = {
 									type = bunker
 									level = 8
-									province = 11949
+									province = 11161
 									instant_build = yes
 								}
 							}
 							
 							if = {
 								limit = {
-									ROOT = { controls_province = 11958 }
+									ROOT = { controls_province = 11170 }
 									any_province_building_level = {
 										province = {
-											id = 11958
+											id = 11170
 										}
 										building = bunker
 										level < 1
@@ -1384,17 +1384,17 @@ focus_tree = {
 								add_building_construction = {
 									type = bunker
 									level = 8
-									province = 11958
+									province = 11170
 									instant_build = yes
 								}
 							}
 							
 							if = {
 								limit = {
-									ROOT = { controls_province = 12053 }
+									ROOT = { controls_province = 11265 }
 									any_province_building_level = {
 										province = {
-											id = 12053
+											id = 11265
 										}
 										building = bunker
 										level < 1
@@ -1403,17 +1403,17 @@ focus_tree = {
 								add_building_construction = {
 									type = bunker
 									level = 5
-									province = 12053
+									province = 11265
 									instant_build = yes
 								}
 							}
 							
 							if = {
 								limit = {
-									ROOT = { controls_province = 12054 }
+									ROOT = { controls_province = 11266 }
 									any_province_building_level = {
 										province = {
-											id = 12054
+											id = 11266
 										}
 										building = bunker
 										level < 1
@@ -1422,7 +1422,7 @@ focus_tree = {
 								add_building_construction = {
 									type = bunker
 									level = 5
-									province = 12054
+									province = 11266
 									instant_build = yes
 								}
 							}
@@ -1450,24 +1450,24 @@ focus_tree = {
 		
 		bypass = {
 			NOT = {
-				211	 = {
+				202	 = {
 					is_controlled_by = ROOT  
 				}
 			}
 		}
 
 		completion_reward = {
-			211 = {
+			202 = {
 				custom_effect_tooltip = SOV_defense_of_moscow_forts
 				
 				hidden_effect = {
-					211 = {
+					202 = {
 						if = {
 							limit = {
-								ROOT = { controls_province = 5831 }
+								ROOT = { controls_province = 5490 }
 								any_province_building_level = {
 									province = {
-										id = 5831
+										id = 5490
 									}
 									building = bunker
 									level < 1
@@ -1476,17 +1476,17 @@ focus_tree = {
 							add_building_construction = {
 								type = bunker
 								level = 10
-								province = 5831
+								province = 5490
 								instant_build = yes
 							}
 						}
 						
 						if = {
 							limit = {
-								ROOT = { controls_province = 11940 }
+								ROOT = { controls_province = 11152 }
 								any_province_building_level = {
 									province = {
-										id = 11940
+										id = 11152
 									}
 									building = bunker
 									level < 1
@@ -1495,17 +1495,17 @@ focus_tree = {
 							add_building_construction = {
 								type = bunker
 								level = 10
-								province = 11940
+								province = 11152
 								instant_build = yes
 							}
 						}
 						
 						if = {
 							limit = {
-								ROOT = { controls_province = 11941 }
+								ROOT = { controls_province = 11153 }
 								any_province_building_level = {
 									province = {
-										id = 11941
+										id = 11153
 									}
 									building = bunker
 									level < 1
@@ -1514,17 +1514,17 @@ focus_tree = {
 							add_building_construction = {
 								type = bunker
 								level = 10
-								province = 11941
+								province = 11153
 								instant_build = yes
 							}
 						}
 						
 						if = {
 							limit = {
-								ROOT = { controls_province = 11939 }
+								ROOT = { controls_province = 11151 }
 								any_province_building_level = {
 									province = {
-										id = 11939
+										id = 11151
 									}
 									building = bunker
 									level < 1
@@ -1533,17 +1533,17 @@ focus_tree = {
 							add_building_construction = {
 								type = bunker
 								level = 10
-								province = 11939
+								province = 11151
 								instant_build = yes
 							}
 						}
 						
 						if = {
 							limit = {
-								ROOT = { controls_province = 11943 }
+								ROOT = { controls_province = 11155 }
 								any_province_building_level = {
 									province = {
-										id = 11943
+										id = 11155
 									}
 									building = bunker
 									level < 1
@@ -1552,17 +1552,17 @@ focus_tree = {
 							add_building_construction = {
 								type = bunker
 								level = 10
-								province = 11943
+								province = 11155
 								instant_build = yes
 							}
 						}
 						
 						if = {
 							limit = {
-								ROOT = { controls_province = 11942 }
+								ROOT = { controls_province = 11154 }
 								any_province_building_level = {
 									province = {
-										id = 11942
+										id = 11154
 									}
 									building = bunker
 									level < 1
@@ -1571,19 +1571,19 @@ focus_tree = {
 							add_building_construction = {
 								type = bunker
 								level = 10
-								province = 11942
+								province = 11154
 								instant_build = yes
 							}
 						}
 					}
 					
-					237 = {
+					228 = {
 						if = {
 							limit = {
-								ROOT = { controls_province = 10238 }
+								ROOT = { controls_province = 9577 }
 								any_province_building_level = {
 									province = {
-										id = 10238
+										id = 9577
 									}
 									building = bunker
 									level < 1
@@ -1592,19 +1592,19 @@ focus_tree = {
 							add_building_construction = {
 								type = bunker
 								level = 8
-								province = 10238
+								province = 9577
 								instant_build = yes
 							}
 						}
 					}
 					
-					215 = {
+					206 = {
 						if = {
 							limit = {
-								ROOT = { controls_province = 5715 }
+								ROOT = { controls_province = 5377 }
 								any_province_building_level = {
 									province = {
-										id = 5715
+										id = 5377
 									}
 									building = bunker
 									level < 1
@@ -1613,19 +1613,19 @@ focus_tree = {
 							add_building_construction = {
 								type = bunker
 								level = 8
-								province = 5715
+								province = 5377
 								instant_build = yes
 							}
 						}
 					}
 					
-					238 = {
+					229 = {
 						if = {
 							limit = {
-								ROOT = { controls_province = 5698 }
+								ROOT = { controls_province = 5361 }
 								any_province_building_level = {
 									province = {
-										id = 5698
+										id = 5361
 									}
 									building = bunker
 									level < 1
@@ -1634,7 +1634,7 @@ focus_tree = {
 							add_building_construction = {
 								type = bunker
 								level = 8
-								province = 5698
+								province = 5361
 								instant_build = yes
 							}
 						}
@@ -1660,14 +1660,14 @@ focus_tree = {
 		
 		bypass = {
 			NOT = {
-				209	 = {
+				200	 = {
 					is_controlled_by = ROOT  
 				}
 			}
 		}
 		
 		completion_reward = {
-			209 = {
+			200 = {
 				custom_effect_tooltip = SOV_defense_of_stalingrad_forts
 				
 				hidden_effect = {
@@ -1678,104 +1678,104 @@ focus_tree = {
 					}				
 					if = {
 						limit = {
-							ROOT = { controls_province = 11952 }
+							ROOT = { controls_province = 11164 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 10
-							province = 11952
+							province = 11164
 							instant_build = yes
 						}
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 11954 }
+							ROOT = { controls_province = 11166 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 10
-							province = 11954
+							province = 11166
 							instant_build = yes
 						}
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 3257 }
+							ROOT = { controls_province = 3072 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 10
-							province = 3257
+							province = 3072
 							instant_build = yes
 						}
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 11953 }
+							ROOT = { controls_province = 11165 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 10
-							province = 11953
+							province = 11165
 							instant_build = yes
 						}
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 3283 }
+							ROOT = { controls_province = 3098 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 10
-							province = 3283
-							instant_build = yes
-						}
-					}
-					
-					if = {
-						limit = {
-							ROOT = { controls_province = 514 }
-						}
-						add_building_construction = {
-							type = bunker
-							level = 10
-							province = 514
+							province = 3098
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 493 }
+							ROOT = { controls_province = 460 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 10
-							province = 493
+							province = 460
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 10361 }
+							ROOT = { controls_province = 439 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 10
-							province = 10361
+							province = 439
 							instant_build = yes
 						}
 					}
 					
 					if = {
 						limit = {
-							ROOT = { controls_province = 10371 }
+							ROOT = { controls_province = 9697 }
 						}
 						add_building_construction = {
 							type = bunker
 							level = 10
-							province = 10371
+							province = 9697
+							instant_build = yes
+						}
+					}
+					
+					if = {
+						limit = {
+							ROOT = { controls_province = 9707 }
+						}
+						add_building_construction = {
+							type = bunker
+							level = 10
+							province = 9707
 							instant_build = yes
 						}
 					}
@@ -1798,10 +1798,10 @@ focus_tree = {
 		
 		bypass = {
 			NOT = {
-				242	 = {
+				233	 = {
 					is_controlled_by = ROOT  
 				}
-				240 = {
+				231 = {
 					is_controlled_by = ROOT
 				}
 			}
@@ -1812,76 +1812,76 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = SOV_voronezh_fortified_region_tt
 			hidden_effect = { 	
-				249 = {
+				240 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 5849 }
+							ROOT = { controls_province = 5507 }
 						}
-						set_building_level = { type = bunker level = 5 province = 5849 instant_build = yes }
+						set_building_level = { type = bunker level = 5 province = 5507 instant_build = yes }
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 5792 }
+							ROOT = { controls_province = 5452 }
 						}
-						set_building_level = { type = bunker level = 3 province = 5792 instant_build = yes }
+						set_building_level = { type = bunker level = 3 province = 5452 instant_build = yes }
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 5683 }
+							ROOT = { controls_province = 5346 }
 						}
-						set_building_level = { type = bunker level = 3 province = 5683 instant_build = yes }
-					}
-				}
-				251 = { 		
-					if = {
-						limit = {
-							ROOT = { controls_province = 408 }
-						}
-						set_building_level = { type = bunker level = 8 province = 408 instant_build = yes }
-					}
-					if = {
-						limit = {
-							ROOT = { controls_province = 3255 }
-						}
-						set_building_level = { type = bunker level = 3 province = 3255 instant_build = yes }
-					}
-					if = {
-						limit = {
-							ROOT = { controls_province = 505 }
-						}
-						set_building_level = { type = bunker level = 3 province = 505 instant_build = yes }
-					}
-					if = {
-						limit = {
-							ROOT = { controls_province = 5944 }
-						}
-						set_building_level = { type = bunker level = 3 province = 5944 instant_build = yes }
-					}
-					if = {
-						limit = {
-							ROOT = { controls_province = 432 }
-						}
-						set_building_level = { type = bunker level = 3 province = 432 instant_build = yes }
+						set_building_level = { type = bunker level = 3 province = 5346 instant_build = yes }
 					}
 				}
-				256 = { 
+				242 = { 		
 					if = {
 						limit = {
-							ROOT = { controls_province = 3159 }
+							ROOT = { controls_province = 354 }
 						}
-						set_building_level = { type = bunker level = 3 province = 3159 instant_build = yes }
+						set_building_level = { type = bunker level = 8 province = 354 instant_build = yes }
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 10442 }
+							ROOT = { controls_province = 3070 }
 						}
-						set_building_level = { type = bunker level = 3 province = 10442 instant_build = yes }
+						set_building_level = { type = bunker level = 3 province = 3070 instant_build = yes }
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 5904 }
+							ROOT = { controls_province = 451 }
 						}
-						set_building_level = { type = bunker level = 3 province = 5904 instant_build = yes }
+						set_building_level = { type = bunker level = 3 province = 451 instant_build = yes }
+					}
+					if = {
+						limit = {
+							ROOT = { controls_province = 5600 }
+						}
+						set_building_level = { type = bunker level = 3 province = 5600 instant_build = yes }
+					}
+					if = {
+						limit = {
+							ROOT = { controls_province = 378 }
+						}
+						set_building_level = { type = bunker level = 3 province = 378 instant_build = yes }
+					}
+				}
+				247 = { 
+					if = {
+						limit = {
+							ROOT = { controls_province = 2974 }
+						}
+						set_building_level = { type = bunker level = 3 province = 2974 instant_build = yes }
+					}
+					if = {
+						limit = {
+							ROOT = { controls_province = 9778 }
+						}
+						set_building_level = { type = bunker level = 3 province = 9778 instant_build = yes }
+					}
+					if = {
+						limit = {
+							ROOT = { controls_province = 5560 }
+						}
+						set_building_level = { type = bunker level = 3 province = 5560 instant_build = yes }
 					}
 				}
 			}
@@ -1899,10 +1899,10 @@ focus_tree = {
 		
 		bypass = {
 			NOT = {
-				242	 = {
+				233	 = {
 					is_controlled_by = ROOT  
 				}
-				240 = {
+				231 = {
 					is_controlled_by = ROOT
 				}
 			}
@@ -1913,52 +1913,52 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = SOV_line_kazan_kuibyshev_tt
 			hidden_effect = { 	
-				242 = {
+				233 = {
 					if = {
 						limit = {
-							ROOT = { controls_province = 10120 }
+							ROOT = { controls_province = 9467 }
 						}
-						set_building_level = { type = bunker level = 10 province = 10120 instant_build = yes }
+						set_building_level = { type = bunker level = 10 province = 9467 instant_build = yes }
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 8466 }
+							ROOT = { controls_province = 7975 }
 						}
-						set_building_level = { type = bunker level = 5 province = 8466 instant_build = yes }
-					}
-				}
-				241 = { 		
-					if = {
-						limit = {
-							ROOT = { controls_province = 10209 }
-						}
-						set_building_level = { type = bunker level = 5 province = 10209 instant_build = yes }
-					}
-					if = {
-						limit = {
-							ROOT = { controls_province = 3112 }
-						}
-						set_building_level = { type = bunker level = 5 province = 3112 instant_build = yes }
+						set_building_level = { type = bunker level = 5 province = 7975 instant_build = yes }
 					}
 				}
-				240 = { 
+				232 = { 		
 					if = {
 						limit = {
-							ROOT = { controls_province = 10228 }
+							ROOT = { controls_province = 9550 }
 						}
-						set_building_level = { type = bunker level = 5 province = 10228 instant_build = yes }
+						set_building_level = { type = bunker level = 5 province = 9550 instant_build = yes }
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 367 }
+							ROOT = { controls_province = 2929 }
 						}
-						set_building_level = { type = bunker level = 5 province = 367 instant_build = yes }
+						set_building_level = { type = bunker level = 5 province = 2929 instant_build = yes }
+					}
+				}
+				231 = { 
+					if = {
+						limit = {
+							ROOT = { controls_province = 9567 }
+						}
+						set_building_level = { type = bunker level = 5 province = 9567 instant_build = yes }
 					}
 					if = {
 						limit = {
-							ROOT = { controls_province = 5789 }
+							ROOT = { controls_province = 315 }
 						}
-						set_building_level = { type = bunker level = 10 province = 5789 instant_build = yes }
+						set_building_level = { type = bunker level = 5 province = 315 instant_build = yes }
+					}
+					if = {
+						limit = {
+							ROOT = { controls_province = 5449 }
+						}
+						set_building_level = { type = bunker level = 10 province = 5449 instant_build = yes }
 					}
 				}
 			}
@@ -1990,9 +1990,9 @@ focus_tree = {
 			every_core_state = {
 				limit = {
 					OR = {
-						state = 477
-						state = 487
-						state = 545
+						state = 468
+						state = 478
+						state = 536
 						
 					}
 				}
@@ -2044,8 +2044,8 @@ focus_tree = {
 			every_core_state = {
 				limit = {
 					OR = {
-						state = 358
-						state = 357
+						state = 349
+						state = 348
 					}
 				}
 				random_select_amount = 2
@@ -2073,8 +2073,8 @@ focus_tree = {
 			every_core_state = {
 				limit = {
 					OR = {
-						state = 477
-						state = 487
+						state = 468
+						state = 478
 					}
 				}
 				random_select_amount = 2
@@ -2147,8 +2147,8 @@ focus_tree = {
 			every_core_state = {
 				limit = {
 					OR = {
-						state = 477
-						state = 487
+						state = 468
+						state = 478
 					}
 				}
 				random_select_amount = 2
@@ -2183,8 +2183,8 @@ focus_tree = {
 			every_core_state = {
 				limit = {
 					OR = {
-						state = 209
-						state = 221
+						state = 200
+						state = 212
 					}
 				}
 				random_select_amount = 2
@@ -2329,8 +2329,8 @@ focus_tree = {
 			every_core_state = {
 				limit = {
 					OR = {
-						state = 477
-						state = 487
+						state = 468
+						state = 478
 					}
 				}
 				random_select_amount = 2
@@ -2369,8 +2369,8 @@ focus_tree = {
 			every_core_state = {
 				limit = {
 					OR = {
-						state = 357
-						state = 354
+						state = 348
+						state = 345
 					}
 				}
 				random_select_amount = 2
@@ -2411,8 +2411,8 @@ focus_tree = {
 			every_core_state = {
 				limit = {
 					OR = {
-						state = 545
-						state = 347
+						state = 536
+						state = 338
 					}
 				}
 				random_select_amount = 2
@@ -2561,7 +2561,7 @@ focus_tree = {
 						include_locked = yes
 					}
 				}
-				prioritize = { 211 }
+				prioritize = { 202 }
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
@@ -2595,7 +2595,7 @@ focus_tree = {
 			every_core_state = {
 				limit = {
 					OR = {
-						state = 187 state = 211 state = 209
+						state = 178 state = 202 state = 200
 					}
 				}
 				add_building_construction = {
@@ -2700,7 +2700,7 @@ focus_tree = {
 						include_locked = yes
 					}
 				}
-				prioritize = { 347 }
+				prioritize = { 338 }
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
@@ -2741,7 +2741,7 @@ focus_tree = {
 						include_locked = yes
 					}
 				}
-				prioritize = { 242 }
+				prioritize = { 233 }
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
@@ -2782,7 +2782,7 @@ focus_tree = {
 						include_locked = yes
 					}
 				}
-				prioritize = { 240 }
+				prioritize = { 231 }
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
@@ -2920,7 +2920,7 @@ focus_tree = {
 						include_locked = yes
 					}
 				}
-				prioritize = { 243 }
+				prioritize = { 234 }
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
@@ -2956,7 +2956,7 @@ focus_tree = {
 						include_locked = yes
 					}
 				}
-				prioritize = { 477 }
+				prioritize = { 468 }
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = arms_factory
@@ -3053,7 +3053,7 @@ focus_tree = {
 			unlock_decision_category_tooltip = SOV_operations
 			
 			hidden_effect = { 
-				set_capital = { state = 242 } 
+				set_capital = { state = 233 } 
 			}
 		}
 	}
