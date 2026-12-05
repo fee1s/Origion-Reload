@@ -61,10 +61,12 @@ progress_bar_lend_lease_tt:0 "Used [GetCurrentCapacity] §Ythroughput§! of [Get
 equipment_log_tt:0 "§LInformation about shipped equipment:§![GetFightersSent][GetCasSent][GetInfantrySent][GetSupportSent][GetAntiAirSent][GetArtillerySent][GetAntiTankSent][GetMotorizedSent][GetMechanizedSent][GetAmphibiousMechanizedSent][GetTrainSent]"
 
 equipment_log_name_tt:0 "§LLend-Lease\nSummary§!"
-open_air_ll_category:0 "§2Open Aircraft Category§!"
-close_air_ll_category:0 "§2Close Aircraft Category§!"
+open_air_ll_category:0 "§2Open Aircraft Equipment Category§!"
+close_air_ll_category:0 "§2Close Aircraft Equipment Category§!"
 open_all_infantry_ll_category:0 "§2Open Infantry Equipment Category§!"
 close_all_infantry_ll_category:0 "§2Close Infantry Equipment Category§!"
+open_all_armor_ll_category:0 "§2Open Armor Equipment Category§!"
+close_all_armor_ll_category:0 "§2Close Armor Equipment Category§!"
 exporters_title:0 "§LExporters§!"
 ll_exporters_tt:0 "[This.GetNameWithFlag]"
 # fighter supply categories
@@ -292,6 +294,106 @@ stop_train_ll_to_sov_large:0 "§2Halt large-scale shipments of $train_equipment$
 train_ll_to_sov_large_ll:0 "§3Dispatching $train_equipment$...§!"
 train_ll_to_sov_large_enabled:0 "§YAllies§! are making large deliveries of §Y$train_equipment$§!"
 
+#HA
+open_heavy_tank_chassis_ll_category:0 "§1Options for supplying $heavy_tank_chassis$§!"
+close_heavy_tank_chassis_ll_category:0 "§1Hide options for supplying $heavy_tank_chassis$§!"
+
+heavy_tank_chassis_ll_to_sov_small:0 "§2Start small deliveries of $heavy_tank_chassis$§!"
+stop_heavy_tank_chassis_ll_to_sov_small:0 "§2Stop small supplies of $heavy_tank_chassis$§!"
+heavy_tank_chassis_ll_to_sov_small_ll:0 "§3Sending $heavy_tank_chassis$ in progress..§!"
+heavy_tank_chassis_ll_to_sov_small_enabled:0 "§YAllies§! carry out small deliveries of §Y$heavy_tank_chassis$§!"
+
+heavy_tank_chassis_ll_to_sov_medium:0 "§2Start medium supplies of $heavy_tank_chassis$§!"
+stop_heavy_tank_chassis_ll_to_sov_medium:0 "§2Stop the average supply of $heavy_tank_chassis$§!"
+heavy_tank_chassis_ll_to_sov_medium_ll:0 "§3Sending $heavy_tank_chassis$ in progress..§!"
+heavy_tank_chassis_ll_to_sov_medium_enabled:0 "§YAllies§! are carrying out medium-scale deliveries of §Y$heavy_tank_chassis$§!"
+
+heavy_tank_chassis_ll_to_sov_large:0 "§2Begin large-scale shipments of $heavy_tank_chassis$§!"
+stop_heavy_tank_chassis_ll_to_sov_large:0 "§2Halt large-scale shipments of $heavy_tank_chassis$§!"
+heavy_tank_chassis_ll_to_sov_large_ll:0 "§3Dispatching $heavy_tank_chassis$...§!"
+heavy_tank_chassis_ll_to_sov_large_enabled:0 "§YAllies§! are making large deliveries of §Y$heavy_tank_chassis$§!"
+
+#AT-HA
+
+open_heavy_tank_destroyer_chassis_ll_category:0 "§1Options for supplying $heavy_tank_destroyer_chassis$§!"
+close_heavy_tank_destroyer_chassis_ll_category:0 "§1Hide options for supplying $heavy_tank_destroyer_chassis$§!"
+
+heavy_tank_destroyer_chassis_ll_to_sov_small:0 "§2Start small deliveries of $heavy_tank_destroyer_chassis$§!"
+stop_heavy_tank_destroyer_chassis_ll_to_sov_small:0 "§2Stop small supplies of $heavy_tank_destroyer_chassis$§!"
+heavy_tank_destroyer_chassis_ll_to_sov_small_ll:0 "§3Sending $heavy_tank_destroyer_chassis$ in progress..§!"
+heavy_tank_destroyer_chassis_ll_to_sov_small_enabled:0 "§YAllies§! carry out small deliveries of §Y$heavy_tank_destroyer_chassis$§!"
+
+heavy_tank_destroyer_chassis_ll_to_sov_medium:0 "§2Start medium supplies of $heavy_tank_destroyer_chassis$§!"
+stop_heavy_tank_destroyer_chassis_ll_to_sov_medium:0 "§2Stop the average supply of $heavy_tank_destroyer_chassis$§!"
+heavy_tank_destroyer_chassis_ll_to_sov_medium_ll:0 "§3Sending $heavy_tank_destroyer_chassis$ in progress..§!"
+heavy_tank_destroyer_chassis_ll_to_sov_medium_enabled:0 "§YAllies§! are carrying out medium-scale deliveries of §Y$heavy_tank_destroyer_chassis$§!"
+
+heavy_tank_destroyer_chassis_ll_to_sov_large:0 "§2Begin large-scale shipments of $heavy_tank_destroyer_chassis$§!"
+stop_heavy_tank_destroyer_chassis_ll_to_sov_large:0 "§2Halt large-scale shipments of $heavy_tank_destroyer_chassis$§!"
+heavy_tank_destroyer_chassis_ll_to_sov_large_ll:0 "§3Dispatching $heavy_tank_destroyer_chassis$...§!"
+heavy_tank_destroyer_chassis_ll_to_sov_large_enabled:0 "§YAllies§! are making large deliveries of §Y$heavy_tank_destroyer_chassis$§!"
+
+
+#AA-HA
+
+open_heavy_tank_aa_chassis_ll_category:0 "§1Options for supplying $heavy_tank_aa_chassis$§!"
+close_heavy_tank_aa_chassis_ll_category:0 "§1Hide options for supplying $heavy_tank_aa_chassis$§!"
+
+heavy_tank_aa_chassis_ll_to_sov_small:0 "§2Start small deliveries of $heavy_tank_aa_chassis$§!"
+stop_heavy_tank_aa_chassis_ll_to_sov_small:0 "§2Stop small supplies of $heavy_tank_aa_chassis$§!"
+heavy_tank_aa_chassis_ll_to_sov_small_ll:0 "§3Sending $heavy_tank_aa_chassis$ in progress..§!"
+heavy_tank_aa_chassis_ll_to_sov_small_enabled:0 "§YAllies§! carry out small deliveries of §Y$heavy_tank_aa_chassis$§!"
+
+heavy_tank_aa_chassis_ll_to_sov_medium:0 "§2Start medium supplies of $heavy_tank_aa_chassis$§!"
+stop_heavy_tank_aa_chassis_ll_to_sov_medium:0 "§2Stop the average supply of $heavy_tank_aa_chassis$§!"
+heavy_tank_aa_chassis_ll_to_sov_medium_ll:0 "§3Sending $heavy_tank_aa_chassis$ in progress..§!"
+heavy_tank_aa_chassis_ll_to_sov_medium_enabled:0 "§YAllies§! are carrying out medium-scale deliveries of §Y$heavy_tank_aa_chassis$§!"
+
+heavy_tank_aa_chassis_ll_to_sov_large:0 "§2Begin large-scale shipments of $heavy_tank_aa_chassis$§!"
+stop_heavy_tank_aa_chassis_ll_to_sov_large:0 "§2Halt large-scale shipments of $heavy_tank_aa_chassis$§!"
+heavy_tank_aa_chassis_ll_to_sov_large_ll:0 "§3Dispatching $heavy_tank_aa_chassis$...§!"
+heavy_tank_aa_chassis_ll_to_sov_large_enabled:0 "§YAllies§! are making large deliveries of §Y$heavy_tank_aa_chassis$§!"
+
+#ART-HA
+
+open_heavy_tank_artillery_chassis_ll_category:0 "§1Options for supplying $heavy_tank_artillery_chassis$§!"
+close_heavy_tank_artillery_chassis_ll_category:0 "§1Hide options for supplying $heavy_tank_artillery_chassis$§!"
+
+heavy_tank_artillery_chassis_ll_to_sov_small:0 "§2Start small deliveries of $heavy_tank_artillery_chassis$§!"
+stop_heavy_tank_artillery_chassis_ll_to_sov_small:0 "§2Stop small supplies of $heavy_tank_artillery_chassis$§!"
+heavy_tank_artillery_chassis_ll_to_sov_small_ll:0 "§3Sending $heavy_tank_artillery_chassis$ in progress..§!"
+heavy_tank_artillery_chassis_ll_to_sov_small_enabled:0 "§YAllies§! carry out small deliveries of §Y$heavy_tank_artillery_chassis$§!"
+
+heavy_tank_artillery_chassis_ll_to_sov_medium:0 "§2Start medium supplies of $heavy_tank_artillery_chassis$§!"
+stop_heavy_tank_artillery_chassis_ll_to_sov_medium:0 "§2Stop the average supply of $heavy_tank_artillery_chassis$§!"
+heavy_tank_artillery_chassis_ll_to_sov_medium_ll:0 "§3Sending $heavy_tank_artillery_chassis$ in progress..§!"
+heavy_tank_artillery_chassis_ll_to_sov_medium_enabled:0 "§YAllies§! are carrying out medium-scale deliveries of §Y$heavy_tank_artillery_chassis$§!"
+
+heavy_tank_artillery_chassis_ll_to_sov_large:0 "§2Begin large-scale shipments of $heavy_tank_artillery_chassis$§!"
+stop_heavy_tank_artillery_chassis_ll_to_sov_large:0 "§2Halt large-scale shipments of $heavy_tank_artillery_chassis$§!"
+heavy_tank_artillery_chassis_ll_to_sov_large_ll:0 "§3Dispatching $heavy_tank_artillery_chassis$...§!"
+heavy_tank_artillery_chassis_ll_to_sov_large_enabled:0 "§YAllies§! are making large deliveries of §Y$heavy_tank_artillery_chassis$§!"
+
+#AMPH-HA
+
+open_heavy_tank_amphibious_chassis_ll_category:0 "§1Options for supplying $heavy_tank_amphibious_chassis$§!"
+close_heavy_tank_amphibious_chassis_ll_category:0 "§1Hide options for supplying $heavy_tank_amphibious_chassis$§!"
+
+heavy_tank_amphibious_chassis_ll_to_sov_small:0 "§2Start small deliveries of $heavy_tank_amphibious_chassis$§!"
+stop_heavy_tank_amphibious_chassis_ll_to_sov_small:0 "§2Stop small supplies of $heavy_tank_amphibious_chassis$§!"
+heavy_tank_amphibious_chassis_ll_to_sov_small_ll:0 "§3Sending $heavy_tank_amphibious_chassis$ in progress..§!"
+heavy_tank_amphibious_chassis_ll_to_sov_small_enabled:0 "§YAllies§! carry out small deliveries of §Y$heavy_tank_amphibious_chassis$§!"
+
+heavy_tank_amphibious_chassis_ll_to_sov_medium:0 "§2Start medium supplies of $heavy_tank_amphibious_chassis$§!"
+stop_heavy_tank_amphibious_chassis_ll_to_sov_medium:0 "§2Stop the average supply of $heavy_tank_amphibious_chassis$§!"
+heavy_tank_amphibious_chassis_ll_to_sov_medium_ll:0 "§3Sending $heavy_tank_amphibious_chassis$ in progress..§!"
+heavy_tank_amphibious_chassis_ll_to_sov_medium_enabled:0 "§YAllies§! are carrying out medium-scale deliveries of §Y$heavy_tank_amphibious_chassis$§!"
+
+heavy_tank_amphibious_chassis_ll_to_sov_large:0 "§2Begin large-scale shipments of $heavy_tank_amphibious_chassis$§!"
+stop_heavy_tank_amphibious_chassis_ll_to_sov_large:0 "§2Halt large-scale shipments of $heavy_tank_amphibious_chassis$§!"
+heavy_tank_amphibious_chassis_ll_to_sov_large_ll:0 "§3Dispatching $heavy_tank_amphibious_chassis$...§!"
+heavy_tank_amphibious_chassis_ll_to_sov_large_enabled:0 "§YAllies§! are making large deliveries of §Y$heavy_tank_amphibious_chassis$§!"
+
 
 #Советский ленд-лиз
 equipment_log_tt_cas:0 "\n The number of §Y$small_plane_cas_airframe$§! sent!: §Y[?ENG.cas_sent]§!"
@@ -305,6 +407,11 @@ equipment_log_tt_motorized:0 "\n Number of §Y$motorized_equipment$§! sent!: §
 equipment_log_tt_mechanized:0 "\n Number of §Y$mechanized_equipment$§! sent!: §Y[?ENG.mechanized_sent]§!"
 equipment_log_tt_amphibious_mechanized:0 "\n Number of §Y$amphibious_mechanized_equipment$§! sent!: §Y[?ENG.amphibious_mechanized_sent]§!"
 equipment_log_tt_train:0 "\n Number of §Y$train_equipment$§! sent!: §Y[?ENG.train_sent]§!"
+equipment_log_tt_heavy_tank_chassis:0 "\n Number of §Y$heavy_tank_chassis$§! sent!: §Y[?ENG.heavy_tank_chassis_sent]§!"
+equipment_log_tt_heavy_tank_destroyer_chassis:0 "\n Number of §Y$heavy_tank_destroyer_chassis$§! sent!: §Y[?ENG.heavy_tank_destroyer_chassis_sent]§!"
+equipment_log_tt_heavy_tank_aa_chassis:0 "\n Number of §Y$heavy_tank_aa_chassis$§! sent!: §Y[?ENG.heavy_tank_aa_chassis_sent]§!"
+equipment_log_tt_heavy_tank_artillery_chassis:0 "\n Number of §Y$heavy_tank_artillery_chassis$§! sent!: §Y[?ENG.heavy_tank_artillery_chassis_sent]§!"
+equipment_log_tt_heavy_tank_amphibious_chassis:0 "\n Number of §Y$heavy_tank_amphibious_chassis$§! sent!: §Y[?ENG.heavy_tank_amphibious_chassis_sent]§!"
 
 asian_war_simulation_tt_for_anti_air:0 "\nWe will donate §Y2030§! units of §Y$anti_air_equipment$§! to support the §YPacific front§!. \n\n"
 asian_war_simulation_tt_for_support:0 "\nWe will donate §Y2538§! units of §Y$support_equipment$§! to support the §YPacific front§!.\n\n"
@@ -314,6 +421,11 @@ asian_war_simulation_tt_for_motorized:0 "\nWe will donate §Y4060§! units of §
 asian_war_simulation_tt_for_mechanized:0 "\nWe will donate §Y2538§! units of §Y$mechanized_equipment$§! to support the §YPacific front§!. \n\n"
 asian_war_simulation_tt_for_amphibious_mechanized:0 "\nWe will donate §Y2538§! units of §Y$amphibious_mechanized_equipment$§! to support the §YPacific front§!. \n\n"
 asian_war_simulation_tt_for_train:0 "\nWe will donate §Y145§! units of §Y$train_equipment$§! to support the §YPacific front§!. \n\n"
+asian_war_simulation_tt_for_heavy_tank_chassis:0 "\nWe will donate §Y462§! units of §Y$heavy_tank_chassis$§! to support the §YPacific front§!. \n\n"
+asian_war_simulation_tt_for_heavy_tank_destroyer_chassis:0 "\nWe will donate §Y526§! units of §Y$heavy_tank_destroyer_chassis$§! to support the §YPacific front§!. \n\n"
+asian_war_simulation_tt_for_heavy_tank_aa_chassis:0 "\nWe will donate §Y1008§! units of §Y$heavy_tank_aa_chassis$§! to support the §YPacific front§!. \n\n"
+asian_war_simulation_tt_for_heavy_tank_artillery_chassis:0 "\nWe will donate §Y564§! units of §Y$heavy_tank_artillery_chassis$§! to support the §YPacific front§!. \n\n"
+asian_war_simulation_tt_for_heavy_tank_amphibious_chassis:0 "\nWe will donate §Y413§! units of §Y$heavy_tank_amphibious_chassis$§! to support the §YPacific front§!. \n\n"
 
 first_sent_ll_complete:0 "The needs of the Pacific Front have been met."
 
