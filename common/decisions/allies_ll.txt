@@ -15,10 +15,6 @@ ORG_allies_lend_lease_to_sov = {
 			NOT = { has_country_flag = open_air_ll_category_flag } 
 			NOT = { has_country_flag = open_all_infantry_ll_category_flag }
 			NOT = { has_country_flag = open_all_armor_ll_category_flag }
-
-			#Category in
-			NOT = { has_country_flag = open_fighter_ll_category_flag }
-			NOT = { has_country_flag = open_cas_ll_category_flag }
 		}
 		available = { hidden_trigger = { SOV = { has_completed_focus = SOV_special_powers } } }
 		complete_effect = { set_country_flag = open_air_ll_category_flag }
@@ -1281,17 +1277,6 @@ ORG_allies_lend_lease_to_sov = {
 			NOT = { has_country_flag = open_air_ll_category_flag } 
 			NOT = { has_country_flag = open_all_infantry_ll_category_flag }
 			NOT = { has_country_flag = open_all_armor_ll_category_flag }
-
-
-			NOT = { has_country_flag = open_mechanized_equipment_ll_category_flag }
-			NOT = { has_country_flag = open_infantry_ll_category_flag }
-			NOT = { has_country_flag = open_support_equipment_ll_category_flag }
-			NOT = { has_country_flag = open_anti_air_equipment_ll_category_flag }
-			NOT = { has_country_flag = open_artillery_equipment_ll_category_flag }
-			NOT = { has_country_flag = open_anti_tank_equipment_ll_category_flag }
-			NOT = { has_country_flag = open_motorized_equipment_ll_category_flag }
-			NOT = { has_country_flag = open_amphibious_mechanized_equipment_ll_category_flag }
-			NOT = { has_country_flag = open_train_equipment_ll_category_flag }
 		}
 		available = { 
 				SOV = { has_completed_focus = SOV_expand_supplies }
@@ -7152,11 +7137,21 @@ ORG_allies_lend_lease_to_sov = {
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
 
-			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		} 
 		
 		complete_effect = { clr_country_flag = open_all_armor_ll_category_flag }
@@ -7779,11 +7774,21 @@ heavy_tank_chassis_ll_to_sov_small = {
 		icon = GFX_decision_ger_military_buildup
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
-			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		}
 		fire_only_once = no
 		priority = 20
@@ -8409,11 +8414,21 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 		icon = GFX_decision_ger_military_buildup
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
-			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		}
 		fire_only_once = no
 		priority = 20
@@ -9040,11 +9055,21 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
 
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		}
 		fire_only_once = no
 		priority = 20
@@ -9671,11 +9696,21 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
 
-			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		}
 		fire_only_once = no
 		priority = 20
@@ -10301,11 +10336,21 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 		icon = GFX_decision_ger_military_buildup
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
-			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		}
 		fire_only_once = no
 		priority = 20
@@ -10939,16 +10984,21 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 		icon = GFX_decision_ger_military_buildup
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
-			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		}
 		fire_only_once = no
 		priority = 20
@@ -11574,7 +11624,7 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 		icon = GFX_decision_ger_military_buildup
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
-			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
@@ -11583,7 +11633,12 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		}
 		fire_only_once = no
 		priority = 20
@@ -12210,16 +12265,21 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 		icon = GFX_decision_ger_military_buildup
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
-			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		}
 		fire_only_once = no
 		priority = 20
@@ -12846,7 +12906,7 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 		icon = GFX_decision_ger_military_buildup
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
-			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
@@ -12856,6 +12916,11 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		}
 		fire_only_once = no
 		priority = 20
@@ -13482,7 +13547,7 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 		icon = GFX_decision_ger_military_buildup
 		visible = {
 			has_country_flag = open_all_armor_ll_category_flag
-			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
@@ -13490,8 +13555,13 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
 			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
 		}
 		fire_only_once = no
 		priority = 20
@@ -13510,6 +13580,3218 @@ heavy_tank_destroyer_chassis_ll_to_sov_small = {
 			clr_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag
 		}
 	}
+
+
+
+# ##         ####   #######   ##     ##  #########           ###     #########  ##     ##   #######   #########  
+# ##          ##   ##     ##  ##     ##     ###             ## ##    ##     ##  ###   ###  ##     ##  ##     ##  
+# ##          ##   ##         ##     ##     ###            ##   ##   ##     ##  #### ####  ##     ##  ##     ##  
+# ##          ##   ##  ####   #########     ###           ##     ##  #########  ## ### ##  ##     ##  #########  
+# ##          ##   ##     ##  ##     ##     ###           #########  ##    ##   ##     ##  ##     ##  ##    ##   
+# ##          ##   ##     ##  ##     ##     ###           ##     ##  ##     ##  ##     ##  ##     ##  ##     ##  
+# #########  ####   #######   ##     ##     ###           ##     ##  ##      ## ##     ##   #######   ##      ## 
+
+
+	light_tank_aa_chassis_ll_to_sov_small = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_aa_chassis > 3461 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_aa_chassis > 5191 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_aa_chassis > 6922 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_aa_chassis > 8653 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 5901 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 7631 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 9362 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 11093 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 81 }
+		}
+		visible = { 
+			NOT = { has_country_flag = light_tank_aa_chassis_ll_to_sov_small_enabled } 
+			has_country_flag = open_light_tank_aa_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_aa_chassis_ll_to_sov_small_enabled
+			activate_mission = light_tank_aa_chassis_ll_to_sov_small_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 20 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_aa_chassis_ll_to_sov_small = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_aa_chassis_ll_to_sov_small_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_aa_chassis_ll_to_sov_small_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -20 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_aa_chassis_ll_to_sov_small_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_aa_chassis_ll_to_sov_small_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_aa_chassis > 3461 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 3462 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 3462 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_aa_chassis > 5191 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 5192 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 5192 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_aa_chassis > 6922 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 6923 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 6923 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_aa_chassis > 8653 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 8654 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 8654 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_aa_chassis > 5901 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 3462 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL }
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 3462 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_aa_chassis > 7631 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 5192 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL } 
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 5192 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_aa_chassis > 9362 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 6923 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL } 
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 6923 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_aa_chassis > 11093 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 8654 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL } 
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 8654 } 
+				}
+			}
+			
+			activate_mission = light_tank_aa_chassis_ll_to_sov_small_ll
+		}
+	}
+	
+	light_tank_aa_chassis_ll_to_sov_medium = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_aa_chassis > 10384 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_aa_chassis > 15576 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_aa_chassis > 20768 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_aa_chassis > 25961 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 12824 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 18016 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 23208 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 28401 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 41 }
+		}
+		visible = { 
+			NOT = { has_country_flag = light_tank_aa_chassis_ll_to_sov_medium_enabled } 
+			has_country_flag = open_light_tank_aa_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_aa_chassis_ll_to_sov_medium_enabled
+			activate_mission = light_tank_aa_chassis_ll_to_sov_medium_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 60 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_aa_chassis_ll_to_sov_medium = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_aa_chassis_ll_to_sov_medium_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_aa_chassis_ll_to_sov_medium_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -60 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_aa_chassis_ll_to_sov_medium_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_aa_chassis_ll_to_sov_medium_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_aa_chassis > 10384 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 10385 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 10385 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_aa_chassis > 15576 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 15577 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 15577 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_aa_chassis > 20768 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 20769 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 20769 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_aa_chassis > 25961 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 25962 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 25962 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_aa_chassis > 12824 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 10385 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL }
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 10385 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_aa_chassis > 18016 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 15577 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL } 
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 15577 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_aa_chassis > 23208 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 20769 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL } 
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 20769 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_aa_chassis > 28401 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 25962 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL } 
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 25962 } 
+				}
+			}
+			
+			activate_mission = light_tank_aa_chassis_ll_to_sov_medium_ll
+		}
+	}
+	
+	light_tank_aa_chassis_ll_to_sov_large = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_aa_chassis > 17307 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_aa_chassis > 25961 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_aa_chassis > 34614 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_aa_chassis > 43268 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 19747 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 28401 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 37054 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_aa_chassis > 45708 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 1 }
+		}
+
+		visible = { 
+			NOT = { has_country_flag = light_tank_aa_chassis_ll_to_sov_large_enabled } 
+			has_country_flag = open_light_tank_aa_chassis_ll_category_flag
+		}
+		
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_aa_chassis_ll_to_sov_large_enabled
+			activate_mission = light_tank_aa_chassis_ll_to_sov_large_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 100 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_aa_chassis_ll_to_sov_large = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_aa_chassis_ll_to_sov_large_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_aa_chassis_ll_to_sov_large_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -100 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_aa_chassis_ll_to_sov_large_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_aa_chassis_ll_to_sov_large_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_aa_chassis > 17307 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 17308 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 17308 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_aa_chassis > 25961 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 25962 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 25962 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_aa_chassis > 34614 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 34615 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 34615 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_aa_chassis > 43268 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 43269 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 43269 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_aa_chassis > 19747 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 17308 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL }
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 17308 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_aa_chassis > 28401 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 25962 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL } 
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 25962 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_aa_chassis > 37054 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 34615 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL } 
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 34615 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_aa_chassis > 45708 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_aa_chassis amount = 43269 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_aa_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_aa_chassis amount = 2440 target = COL } 
+					add_to_variable = { var = ENG.light_tank_aa_chassis_sent value = 43269 } 
+				}
+			}
+			
+			activate_mission = light_tank_aa_chassis_ll_to_sov_large_ll
+		}
+	}
+
+	open_light_tank_aa_chassis_ll_category = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_country_flag = open_all_armor_ll_category_flag
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
+		}
+		fire_only_once = no
+		priority = 20
+		complete_effect = {
+			set_country_flag = open_light_tank_aa_chassis_ll_category_flag
+		}
+	}
+	close_light_tank_aa_chassis_ll_category = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_country_flag = open_light_tank_aa_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 20
+		complete_effect = {
+			clr_country_flag = open_light_tank_aa_chassis_ll_category_flag
+		}
+	}
+
+	light_tank_amphibious_chassis_ll_to_sov_small = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_amphibious_chassis > 2594 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_amphibious_chassis > 3891 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_amphibious_chassis > 5188 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_amphibious_chassis > 6485 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 4423 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 5720 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 7017 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 8314 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 81 }
+		}
+		visible = { 
+			NOT = { has_country_flag = light_tank_amphibious_chassis_ll_to_sov_small_enabled } 
+			has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_amphibious_chassis_ll_to_sov_small_enabled
+			activate_mission = light_tank_amphibious_chassis_ll_to_sov_small_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 20 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_amphibious_chassis_ll_to_sov_small = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_amphibious_chassis_ll_to_sov_small_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_amphibious_chassis_ll_to_sov_small_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -20 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_amphibious_chassis_ll_to_sov_small_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_amphibious_chassis_ll_to_sov_small_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 2594 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 2595 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 2595 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 3891 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 3892 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 3892 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 5188 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 5189 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 5189 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_amphibious_chassis > 6485 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 6486 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 6486 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_amphibious_chassis > 4423 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 2595 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL }
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 2595 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 5720 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 3892 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL } 
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 3892 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 7017 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 5189 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL } 
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 5189 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_amphibious_chassis > 8314 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 6486 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL } 
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 6486 } 
+				}
+			}
+			
+			activate_mission = light_tank_amphibious_chassis_ll_to_sov_small_ll
+		}
+	}
+	
+	light_tank_amphibious_chassis_ll_to_sov_medium = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_amphibious_chassis > 7783 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_amphibious_chassis > 11675 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_amphibious_chassis > 15567 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_amphibious_chassis > 19458 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 9612 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 13504 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 17396 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 21287 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 41 }
+		}
+		visible = { 
+			NOT = { has_country_flag = light_tank_amphibious_chassis_ll_to_sov_medium_enabled } 
+			has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_amphibious_chassis_ll_to_sov_medium_enabled
+			activate_mission = light_tank_amphibious_chassis_ll_to_sov_medium_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 60 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_amphibious_chassis_ll_to_sov_medium = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_amphibious_chassis_ll_to_sov_medium_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_amphibious_chassis_ll_to_sov_medium_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -60 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_amphibious_chassis_ll_to_sov_medium_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_amphibious_chassis_ll_to_sov_medium_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 7783 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 7784 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 7784 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 11675 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 11676 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 11676 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 15567 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 15568 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 15568 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_amphibious_chassis > 19458 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 19459 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 19459 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_amphibious_chassis > 9612 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 7784 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL }
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 7784 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 13504 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 11676 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL } 
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 11676 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 17396 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 15568 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL } 
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 15568 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_amphibious_chassis > 21287 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 19459 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL } 
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 19459 } 
+				}
+			}
+			
+			activate_mission = light_tank_amphibious_chassis_ll_to_sov_medium_ll
+		}
+	}
+	
+	light_tank_amphibious_chassis_ll_to_sov_large = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_amphibious_chassis > 12972 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_amphibious_chassis > 19458 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_amphibious_chassis > 25945 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_amphibious_chassis > 32431 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 14801 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 21287 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 27774 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_amphibious_chassis > 34260 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 1 }
+		}
+
+		visible = { 
+			NOT = { has_country_flag = light_tank_amphibious_chassis_ll_to_sov_large_enabled } 
+			has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag
+		}
+		
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_amphibious_chassis_ll_to_sov_large_enabled
+			activate_mission = light_tank_amphibious_chassis_ll_to_sov_large_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 100 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_amphibious_chassis_ll_to_sov_large = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_amphibious_chassis_ll_to_sov_large_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_amphibious_chassis_ll_to_sov_large_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -100 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_amphibious_chassis_ll_to_sov_large_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_amphibious_chassis_ll_to_sov_large_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 12972 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 12973 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 12973 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 19458 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 19459 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 19459 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 25945 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 25946 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 25946 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_amphibious_chassis > 32431 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 32432 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 32432 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_amphibious_chassis > 14801 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 12973 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL }
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 12973 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 21287 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 19459 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL } 
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 19459 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_amphibious_chassis > 27774 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 25946 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL } 
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 25946 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_amphibious_chassis > 34260 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_amphibious_chassis amount = 32432 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_amphibious_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_amphibious_chassis amount = 1829 target = COL } 
+					add_to_variable = { var = ENG.light_tank_amphibious_chassis_sent value = 32432 } 
+				}
+			}
+			
+			activate_mission = light_tank_amphibious_chassis_ll_to_sov_large_ll
+		}
+	}
+
+	open_light_tank_amphibious_chassis_ll_category = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_country_flag = open_all_armor_ll_category_flag
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
+		}
+		fire_only_once = no
+		priority = 20
+		complete_effect = {
+			set_country_flag = open_light_tank_amphibious_chassis_ll_category_flag
+		}
+	}
+	close_light_tank_amphibious_chassis_ll_category = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 20
+		complete_effect = {
+			clr_country_flag = open_light_tank_amphibious_chassis_ll_category_flag
+		}
+	}
+
+	light_tank_artillery_chassis_ll_to_sov_small = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_artillery_chassis > 1824 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_artillery_chassis > 2737 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_artillery_chassis > 3649 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_artillery_chassis > 4562 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 3110 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 4023 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 4935 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 5848 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 81 }
+		}
+		visible = { 
+			NOT = { has_country_flag = light_tank_artillery_chassis_ll_to_sov_small_enabled } 
+			has_country_flag = open_light_tank_artillery_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_artillery_chassis_ll_to_sov_small_enabled
+			activate_mission = light_tank_artillery_chassis_ll_to_sov_small_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 20 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_artillery_chassis_ll_to_sov_small = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_artillery_chassis_ll_to_sov_small_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_artillery_chassis_ll_to_sov_small_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -20 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_artillery_chassis_ll_to_sov_small_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_artillery_chassis_ll_to_sov_small_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_artillery_chassis > 1824 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 1825 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 1825 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_artillery_chassis > 2737 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 2738 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 2738 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_artillery_chassis > 3649 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 3650 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 3650 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_artillery_chassis > 4562 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 4563 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 4563 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_artillery_chassis > 3110 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 1825 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL }
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 1825 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_artillery_chassis > 4023 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 2738 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL } 
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 2738 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_artillery_chassis > 4935 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 3650 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL } 
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 3650 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_artillery_chassis > 5848 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 4563 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL } 
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 4563 } 
+				}
+			}
+			
+			activate_mission = light_tank_artillery_chassis_ll_to_sov_small_ll
+		}
+	}
+	
+	light_tank_artillery_chassis_ll_to_sov_medium = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_artillery_chassis > 5474 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_artillery_chassis > 8212 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_artillery_chassis > 10950 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_artillery_chassis > 13687 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 6760 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 9498 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 12236 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 14973 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 41 }
+		}
+		visible = { 
+			NOT = { has_country_flag = light_tank_artillery_chassis_ll_to_sov_medium_enabled } 
+			has_country_flag = open_light_tank_artillery_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_artillery_chassis_ll_to_sov_medium_enabled
+			activate_mission = light_tank_artillery_chassis_ll_to_sov_medium_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 60 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_artillery_chassis_ll_to_sov_medium = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_artillery_chassis_ll_to_sov_medium_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_artillery_chassis_ll_to_sov_medium_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -60 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_artillery_chassis_ll_to_sov_medium_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_artillery_chassis_ll_to_sov_medium_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_artillery_chassis > 5474 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 5475 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 5475 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_artillery_chassis > 8212 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 8213 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 8213 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_artillery_chassis > 10950 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 10951 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 10951 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_artillery_chassis > 13687 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 13688 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 13688 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_artillery_chassis > 6760 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 5475 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL }
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 5475 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_artillery_chassis > 9498 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 8213 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL } 
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 8213 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_artillery_chassis > 12236 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 10951 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL } 
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 10951 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_artillery_chassis > 14973 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 13688 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL } 
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 13688 } 
+				}
+			}
+			
+			activate_mission = light_tank_artillery_chassis_ll_to_sov_medium_ll
+		}
+	}
+	
+	light_tank_artillery_chassis_ll_to_sov_large = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_artillery_chassis > 9124 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_artillery_chassis > 13687 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_artillery_chassis > 18250 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_artillery_chassis > 22813 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 10410 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 14973 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 19536 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_artillery_chassis > 24099 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 1 }
+		}
+
+		visible = { 
+			NOT = { has_country_flag = light_tank_artillery_chassis_ll_to_sov_large_enabled } 
+			has_country_flag = open_light_tank_artillery_chassis_ll_category_flag
+		}
+		
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_artillery_chassis_ll_to_sov_large_enabled
+			activate_mission = light_tank_artillery_chassis_ll_to_sov_large_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 100 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_artillery_chassis_ll_to_sov_large = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_artillery_chassis_ll_to_sov_large_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_artillery_chassis_ll_to_sov_large_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -100 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_artillery_chassis_ll_to_sov_large_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_artillery_chassis_ll_to_sov_large_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_artillery_chassis > 9124 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 9125 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 9125 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_artillery_chassis > 13687 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 13688 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 13688 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_artillery_chassis > 18250 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 18251 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 18251 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_artillery_chassis > 22813 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 22814 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 22814 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_artillery_chassis > 10410 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 9125 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL }
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 9125 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_artillery_chassis > 14973 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 13688 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL } 
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 13688 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_artillery_chassis > 19536 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 18251 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL } 
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 18251 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_artillery_chassis > 24099 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_artillery_chassis amount = 22814 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_artillery_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_artillery_chassis amount = 1286 target = COL } 
+					add_to_variable = { var = ENG.light_tank_artillery_chassis_sent value = 22814 } 
+				}
+			}
+			
+			activate_mission = light_tank_artillery_chassis_ll_to_sov_large_ll
+		}
+	}
+
+	open_light_tank_artillery_chassis_ll_category = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_country_flag = open_all_armor_ll_category_flag
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
+		}
+		fire_only_once = no
+		priority = 20
+		complete_effect = {
+			set_country_flag = open_light_tank_artillery_chassis_ll_category_flag
+		}
+	}
+	close_light_tank_artillery_chassis_ll_category = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_country_flag = open_light_tank_artillery_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 20
+		complete_effect = {
+			clr_country_flag = open_light_tank_artillery_chassis_ll_category_flag
+		}
+	}
+
+	light_tank_chassis_ll_to_sov_small = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_chassis > 1449 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_chassis > 2174 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_chassis > 2899 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_chassis > 3624 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 2471 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 3196 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 3921 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 4646 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 81 }
+		}
+		visible = { 
+			NOT = { has_country_flag = light_tank_chassis_ll_to_sov_small_enabled } 
+			has_country_flag = open_light_tank_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_chassis_ll_to_sov_small_enabled
+			activate_mission = light_tank_chassis_ll_to_sov_small_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 20 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_chassis_ll_to_sov_small = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_chassis_ll_to_sov_small_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_chassis_ll_to_sov_small_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -20 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_chassis_ll_to_sov_small_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_chassis_ll_to_sov_small_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_chassis > 1449 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 1450 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 1450 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_chassis > 2174 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 2175 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 2175 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_chassis > 2899 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 2900 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 2900 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_chassis > 3624 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 3625 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 3625 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_chassis > 2471 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 1450 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL }
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 1450 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_chassis > 3196 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 2175 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL } 
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 2175 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_chassis > 3921 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 2900 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL } 
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 2900 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_chassis > 4646 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 3625 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL } 
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 3625 } 
+				}
+			}
+			
+			activate_mission = light_tank_chassis_ll_to_sov_small_ll
+		}
+	}
+	
+	light_tank_chassis_ll_to_sov_medium = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_chassis > 4349 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_chassis > 6525 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_chassis > 8700 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_chassis > 10875 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 5371 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 7547 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 9722 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 11897 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 41 }
+		}
+		visible = { 
+			NOT = { has_country_flag = light_tank_chassis_ll_to_sov_medium_enabled } 
+			has_country_flag = open_light_tank_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_chassis_ll_to_sov_medium_enabled
+			activate_mission = light_tank_chassis_ll_to_sov_medium_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 60 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_chassis_ll_to_sov_medium = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_chassis_ll_to_sov_medium_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_chassis_ll_to_sov_medium_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -60 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_chassis_ll_to_sov_medium_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_chassis_ll_to_sov_medium_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_chassis > 4349 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 4350 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 4350 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_chassis > 6525 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 6526 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 6526 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_chassis > 8700 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 8701 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 8701 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_chassis > 10875 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 10876 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 10876 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_chassis > 5371 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 4350 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL }
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 4350 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_chassis > 7547 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 6526 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL } 
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 6526 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_chassis > 9722 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 8701 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL } 
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 8701 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_chassis > 11897 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 10876 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL } 
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 10876 } 
+				}
+			}
+			
+			activate_mission = light_tank_chassis_ll_to_sov_medium_ll
+		}
+	}
+	
+	light_tank_chassis_ll_to_sov_large = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_chassis > 7250 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_chassis > 10875 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_chassis > 14501 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_chassis > 18126 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 8272 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 11897 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 15523 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_chassis > 19148 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 1 }
+		}
+
+		visible = { 
+			NOT = { has_country_flag = light_tank_chassis_ll_to_sov_large_enabled } 
+			has_country_flag = open_light_tank_chassis_ll_category_flag
+		}
+		
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_chassis_ll_to_sov_large_enabled
+			activate_mission = light_tank_chassis_ll_to_sov_large_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 100 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_chassis_ll_to_sov_large = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_chassis_ll_to_sov_large_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_chassis_ll_to_sov_large_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -100 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_chassis_ll_to_sov_large_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_chassis_ll_to_sov_large_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_chassis > 7250 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 7251 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 7251 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_chassis > 10875 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 10876 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 10876 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_chassis > 14501 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 14502 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 14502 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_chassis > 18126 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 18127 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_chassis_sent value = 18127 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_chassis > 8272 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 7251 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL }
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 7251 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_chassis > 11897 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 10876 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL } 
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 10876 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_chassis > 15523 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 14502 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL } 
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 14502 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_chassis > 19148 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_chassis amount = 18127 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_chassis amount = 1022 target = COL } 
+					add_to_variable = { var = ENG.light_tank_chassis_sent value = 18127 } 
+				}
+			}
+			
+			activate_mission = light_tank_chassis_ll_to_sov_large_ll
+		}
+	}
+
+	open_light_tank_chassis_ll_category = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_country_flag = open_all_armor_ll_category_flag
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+		}
+		fire_only_once = no
+		priority = 20
+		complete_effect = {
+			set_country_flag = open_light_tank_chassis_ll_category_flag
+		}
+	}
+	close_light_tank_chassis_ll_category = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_country_flag = open_light_tank_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 20
+		complete_effect = {
+			clr_country_flag = open_light_tank_chassis_ll_category_flag
+		}
+	}
+
+	light_tank_destroyer_chassis_ll_to_sov_small = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_destroyer_chassis > 1901 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_destroyer_chassis > 2852 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_destroyer_chassis > 3803 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_destroyer_chassis > 4755 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 3242 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 4193 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 5144 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 6096 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 81 }
+		}
+		visible = { 
+			NOT = { has_country_flag = light_tank_destroyer_chassis_ll_to_sov_small_enabled } 
+			has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_destroyer_chassis_ll_to_sov_small_enabled
+			activate_mission = light_tank_destroyer_chassis_ll_to_sov_small_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 20 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_destroyer_chassis_ll_to_sov_small = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_destroyer_chassis_ll_to_sov_small_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_destroyer_chassis_ll_to_sov_small_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -20 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_destroyer_chassis_ll_to_sov_small_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_destroyer_chassis_ll_to_sov_small_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 1901 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 1902 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 1902 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 2852 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 2853 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 2853 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 3803 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 3804 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 3804 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_destroyer_chassis > 4755 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 4756 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 4756 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_destroyer_chassis > 3242 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 1902 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL }
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 1902 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 4193 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 2853 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL } 
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 2853 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 5144 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 3804 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL } 
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 3804 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_destroyer_chassis > 6096 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 4756 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL } 
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 4756 } 
+				}
+			}
+			
+			activate_mission = light_tank_destroyer_chassis_ll_to_sov_small_ll
+		}
+	}
+	
+	light_tank_destroyer_chassis_ll_to_sov_medium = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_destroyer_chassis > 5706 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_destroyer_chassis > 8559 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_destroyer_chassis > 11412 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_destroyer_chassis > 14266 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 7047 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 9900 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 12753 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 15607 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 41 }
+		}
+		visible = { 
+			NOT = { has_country_flag = light_tank_destroyer_chassis_ll_to_sov_medium_enabled } 
+			has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_destroyer_chassis_ll_to_sov_medium_enabled
+			activate_mission = light_tank_destroyer_chassis_ll_to_sov_medium_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 60 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_destroyer_chassis_ll_to_sov_medium = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_destroyer_chassis_ll_to_sov_medium_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_destroyer_chassis_ll_to_sov_medium_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -60 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_destroyer_chassis_ll_to_sov_medium_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_destroyer_chassis_ll_to_sov_medium_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 5706 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 5707 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 5707 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 8559 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 8560 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 8560 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 11412 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 11413 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 11413 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_destroyer_chassis > 14266 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 14267 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 14267 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_destroyer_chassis > 7047 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 5707 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL }
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 5707 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 9900 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 8560 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL } 
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 8560 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 12753 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 11413 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL } 
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 11413 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_destroyer_chassis > 15607 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 14267 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL } 
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 14267 } 
+				}
+			}
+			
+			activate_mission = light_tank_destroyer_chassis_ll_to_sov_medium_ll
+		}
+	}
+	
+	light_tank_destroyer_chassis_ll_to_sov_large = {
+		icon = GFX_decision_generic_prepare_civil_war
+		available = { 
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_destroyer_chassis > 9510 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_destroyer_chassis > 14266 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = no }
+			
+				has_equipment = { light_tank_destroyer_chassis > 19021 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = no }
+		
+				has_equipment = { light_tank_destroyer_chassis > 23777 } 
+			}
+
+			if = { limit = { maximum_lend_lease_is_fourty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 10851 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_sixty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 15607 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_eighty = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 20362 } 
+			}
+			
+			if = { limit = { maximum_lend_lease_is_hundred = yes asian_war_simulation = yes has_global_flag = first_ll_was_sent }
+			
+				has_equipment = { light_tank_destroyer_chassis > 25118 } 
+			}
+			
+			check_variable = { ENG.lend_lease_side_progress < 1 }
+		}
+
+		visible = { 
+			NOT = { has_country_flag = light_tank_destroyer_chassis_ll_to_sov_large_enabled } 
+			has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag
+		}
+		
+		fire_only_once = no
+		priority = 19
+		complete_effect = {
+			set_country_flag = light_tank_destroyer_chassis_ll_to_sov_large_enabled
+			activate_mission = light_tank_destroyer_chassis_ll_to_sov_large_ll
+			add_to_variable = { var = ENG.lend_lease_side_progress value = 100 }
+			hidden_effect = {
+				ENG = { add_to_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	stop_light_tank_destroyer_chassis_ll_to_sov_large = {
+		icon = GFX_decision_generic_prepare_civil_war
+		visible = { has_country_flag = light_tank_destroyer_chassis_ll_to_sov_large_enabled } 
+		fire_only_once = no
+		priority = 18
+		complete_effect = {
+			clr_country_flag = light_tank_destroyer_chassis_ll_to_sov_large_enabled
+			add_to_variable = { var = ENG.lend_lease_side_progress value = -100 }
+			hidden_effect = {
+				ENG = { remove_from_array = { allies_lend_lease_senders = ROOT } }
+			}
+		}
+	}
+	light_tank_destroyer_chassis_ll_to_sov_large_ll = {
+		icon = GFX_decision_generic_prepare_civil_war
+		activation = { always = no }
+		allowed = { always = no }
+		visible = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
+		available = { NOT = { has_country_flag = light_tank_destroyer_chassis_ll_to_sov_large_enabled } } 
+		days_mission_timeout = 30
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		priority = 17
+		timeout_effect = { 
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 9510 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 9511 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 9511 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 14266 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 14267 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 14267 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 19021 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 19022 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 19022 } }
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_destroyer_chassis > 23777 } 
+					asian_war_simulation = no 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 23778 target = SOV }
+				custom_effect_tooltip = generic_skip_one_line_tt
+				hidden_effect = { add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 23778 } }
+			}
+
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_fourty = yes
+					has_equipment = { light_tank_destroyer_chassis > 10851 } 
+					asian_war_simulation = yes has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 9511 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL }
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 9511 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_sixty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 15607 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 14267 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL } 
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 14267 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_eighty = yes 
+					has_equipment = { light_tank_destroyer_chassis > 20362 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 19022 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL } 
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 19022 } 
+				}
+			}
+			
+			if = { 
+				limit = { 
+					maximum_lend_lease_is_hundred = yes 
+					has_equipment = { light_tank_destroyer_chassis > 25118 } 
+					asian_war_simulation = yes 
+					has_global_flag = first_ll_was_sent 
+				}
+			
+				send_equipment = { equipment = light_tank_destroyer_chassis amount = 23778 target = SOV }
+				custom_effect_tooltip = asian_war_simulation_tt_for_light_tank_destroyer_chassis
+				hidden_effect = { 
+					send_equipment = { equipment = light_tank_destroyer_chassis amount = 1341 target = COL } 
+					add_to_variable = { var = ENG.light_tank_destroyer_chassis_sent value = 23778 } 
+				}
+			}
+			
+			activate_mission = light_tank_destroyer_chassis_ll_to_sov_large_ll
+		}
+	}
+
+	open_light_tank_destroyer_chassis_ll_category = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_country_flag = open_all_armor_ll_category_flag
+			NOT = { has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_heavy_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_destroyer_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_medium_tank_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_aa_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_artillery_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_amphibious_chassis_ll_category_flag }
+			NOT = { has_country_flag = open_light_tank_chassis_ll_category_flag }
+		}
+		fire_only_once = no
+		priority = 20
+		complete_effect = {
+			set_country_flag = open_light_tank_destroyer_chassis_ll_category_flag
+		}
+	}
+	close_light_tank_destroyer_chassis_ll_category = {
+		icon = GFX_decision_ger_military_buildup
+		visible = {
+			has_country_flag = open_light_tank_destroyer_chassis_ll_category_flag
+		}
+		fire_only_once = no
+		priority = 20
+		complete_effect = {
+			clr_country_flag = open_light_tank_destroyer_chassis_ll_category_flag
+		}
+	}
+
 
 
 }
