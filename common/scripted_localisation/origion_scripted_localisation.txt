@@ -4297,7 +4297,7 @@ defined_text = {
 				NOT = { has_state_flag = SOV_evacuation_finished_flag }
 				NOT = { has_state_flag = SOV_after_combat }
 				is_fully_controlled_by = ROOT
-				NOT = {	any_neighbor_state = { controller = { has_war_with = SOV } } }
+				NOT = {	any_neighbor_state = { NOT = { state = 295 } controller = { has_war_with = SOV } } }
             }
         }
         localization_key = SOV_ev_name_230
@@ -4387,7 +4387,7 @@ defined_text = {
 				NOT = { has_state_flag = SOV_evacuation_finished_flag }
 				NOT = { has_state_flag = SOV_after_combat }
 				is_fully_controlled_by = ROOT
-				NOT = {	any_neighbor_state = { controller = { has_war_with = SOV } } }
+				NOT = {	any_neighbor_state = { NOT = { state = 295 } controller = { has_war_with = SOV } } }
             }
         }
         localization_key = SOV_ev_name_231
