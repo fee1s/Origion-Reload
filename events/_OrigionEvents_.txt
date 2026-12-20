@@ -1192,14 +1192,9 @@ news_event = { # Капитуляция Японии
 					limit = { ORIGION_is_in_faction_with_allies = yes }
 					white_peace = JAP
 				}
-				add_ideas = BAN_BAN 
 				remove_dynamic_modifier = { modifier = pacific_warfare_dm }
 			}
-			COL = {
-				transfer_state = 709
-				transfer_state = 708
-				transfer_state = 264
-				transfer_state = 603
+			CHI = {
 				transfer_state = 495
 				transfer_state = 490
 				transfer_state = 487
@@ -1232,9 +1227,8 @@ news_event = { # Капитуляция Японии
 				transfer_state = 284
 				transfer_state = 422
 				transfer_state = 625
-				transfer_state = 425
-				transfer_state = 423
 			}
+
 			ORIGION_update_allies_ll_cap = yes
 			FRA = {
 				transfer_state = 553
@@ -1247,7 +1241,14 @@ news_event = { # Капитуляция Японии
 				remove_dynamic_modifier = { modifier = pacific_warfare_dm }
 				set_variable = { USA.pacific_dm_local_resources_factor = 0 }
 				set_variable = { USA.pacific_dm_production_lack_of_resource_penalty_factor = 0 }
+				every_state = {
+					limit = {
+						is_owned_by = JAP
+					}
+					USA = { transfer_state = PREV }
+				}
 			}
+
 			every_country = {
 			    limit = {
 				    ORIGION_is_in_faction_with_allies = yes

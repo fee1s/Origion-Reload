@@ -997,8 +997,13 @@ ORIGION_update_allies_ll_cap = {
 	}
 	if = {
 		limit = {
-			422 = { is_controlled_by_allies = yes }
-			424 = { is_controlled_by_allies = yes }
+			OR = {
+				has_global_flag = after_asia
+				AND = {
+					422 = { is_controlled_by_allies = yes }
+					424 = { is_controlled_by_allies = yes }
+				}
+			}
 		}
 		add_to_variable = { GLOBAL.allies_max_ll_cap = 20 }
 		set_global_flag = allies_ll_route_asia_open
