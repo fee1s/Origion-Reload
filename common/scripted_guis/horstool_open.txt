@@ -2,6 +2,7 @@ scripted_gui = {
 		
 	tool_open= { 
 		context_type = player_context
+		ai_enabled = { always = no }
 		window_name = "horsttool_open_container"
 		visible = {	has_country_flag = host	}
 		effects = {
@@ -25,6 +26,7 @@ scripted_gui = {
 	
 	st_country_powers = {	
 		context_type = selected_state_context	
+		ai_enabled = { always = no }
 		window_name = "horsttool_container"	
 		visible = {
 			ROOT = {
@@ -810,6 +812,7 @@ scripted_gui = {
 		
 	pause_is_blocked = {
 		context_type = player_context
+		ai_enabled = { always = no }
 		window_name = "pause_block_window"
 		parent_window_name = time_control_window
 		visible = {

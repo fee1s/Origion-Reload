@@ -1548,16 +1548,11 @@ SOV_CAV_02 = #COSSACK CAVALRY
 {
 	name = "Cossack Cavalry Division"
 
-	for_countries = { SOV UKR }
+	for_countries = { SOV }
 
 	can_use = {
-		OR = {
-			AND = {
-				tag = SOV
-				has_completed_focus = SOV_form_the_stavka
-			}
-			tag = UKR
-		}
+		tag = SOV
+		has_completed_focus = SOV_form_the_stavka
 	}
 
 	division_types = { "cavalry" }

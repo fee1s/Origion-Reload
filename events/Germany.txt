@@ -1,4 +1,4 @@
-﻿###########################
+###########################
 # German Events
 ###########################
 
@@ -116,12 +116,6 @@ country_event = {
 			modifier = {
 				factor = 0
 				has_war = yes
-				NOT = {
-					AND = {
-						tag = ITA
-						has_war_with = ETH #It doesn't really need to be more complicated than this
-					}
-				}
 			}
 			modifier = {
 				factor = 0
@@ -823,122 +817,10 @@ country_event = {
 		trigger = {
 			NOT = { is_puppet_of = GER }
 		}
-		GER = {
-			country_event = { hours = 6 id = germany.57 }
-		}
 	}
 }
 
 # Hungary refuses partition!
-country_event = {
-	id = germany.57
-	title = germany.57.t
-	desc = germany.57.d
-	picture = GFX_report_event_german_inspect_troops
-
-	is_triggered_only = yes
-
-	option = {
-		name = germany.57.a
-		add_political_power = -20
-		ai_chance = { factor = 60 }
-		if = {
-			limit = {
-				67 = {
-					OR = {
-						is_owned_by = CZE
-						is_owned_by = GER
-					}
-				}
-			}
-			SLO = { transfer_state = 67 }
-		}
-		if = {
-			limit = {
-				68 = {
-					OR = {
-						is_owned_by = CZE
-						is_owned_by = GER
-					}
-				}
-			}
-			SLO = { transfer_state = 68 }
-		}
-		if = {
-			limit = {
-				145 = { is_owned_by = HUN }
-				70 = {
-					OR = {
-						is_owned_by = CZE
-						is_owned_by = GER
-					}
-				}
-			}
-			HUN = { transfer_state = 70 }
-		}
-		if = {
-			limit = {
-				NOT = { 145 = { is_owned_by = HUN } }
-				70 = {
-					OR = {
-						is_owned_by = CZE
-						is_owned_by = GER
-					}
-				}
-			}
-			SLO = { transfer_state = 70 }
-		}
-		if = {
-			limit = {
-				547 = {
-					OR = {
-						is_owned_by = CZE
-						is_owned_by = GER
-					}
-				}
-			}
-			SLO = { transfer_state = 547 }
-		}
-		if = {
-			limit = { country_exists = CZE }
-			annex_country = { target = CZE }
-		}
-		add_to_faction = SLO
-		SLO = {
-			add_ai_strategy = {
-				type = alliance
-				id = "GER"
-				value = 200
-			}
-		}
-		if = {
-			limit = {
-				69 = {
-					OR = {
-						is_owned_by = CZE
-						is_owned_by = GER
-					}
-				}
-			}
-			POL = { transfer_state = 69 } # Give Poland Zaolzie
-		}
-		hidden_effect = {
-			country_event = { hours = 6 id = news.60 }
-		}
-	}
-	option = {
-		name = germany.57.b
-		add_political_power = -40
-		ai_chance = { factor = 40 }
-		if = {
-			limit = { country_exists = CZE }
-			annex_country = { target = CZE }
-		}
-		hidden_effect = {
-			country_event = { hours = 6 id = news.62 }
-		}
-	}
-}
 
 # Polish Question Completed
 country_event = {
@@ -966,23 +848,7 @@ country_event = {
 	picture = GFX_report_event_german_reichstag_gathering
 
 	fire_only_once = yes
-
-	trigger = {
-		has_country_leader = { character = GER_adolf_hitler ruling_only = yes }
-		tag = GER
-		AND = {
-			CZE = { has_capitulated = no }
-			country_exists = CZE # Should only trigger if CZE hasn't fallen
-		}
-		has_war_with = CZE
-		has_war_with = FRA
-		has_war_with = ENG
-		has_country_flag = allies_support_czechs
-	}
-
-	mean_time_to_happen = {
-		days = 150
-	}
+	is_triggered_only = yes
 
 	option = {
 		name = germany.70.a
@@ -1281,270 +1147,10 @@ country_event = {
 }
 
 # Ultimatum from Germany (Turkey)
-country_event = {
-	id = germany.79
-	title = germany.79.t
-	desc = germany.79.d
-	picture = GFX_report_event_german_turkish_pact
-
-	is_triggered_only = yes
-
-	option = {
-		name = germany.79.a
-		ai_chance = {
-			factor = 70
-			modifier = {
-				NOT = { BUL = { is_in_faction_with = GER } }
-				factor = 0.5
-			}
-		}
-		GER = { puppet = TUR }
-		SOV = {
-			transfer_state = 295
-			transfer_state = 295
-			transfer_state = 295
-		}
-		hidden_effect = {
-			news_event = { hours = 6 id = news.201 }
-		}
-	}
-
-	option = {
-		name = germany.79.b
-		ai_chance = {
-			factor = 10
-			modifier = {
-				GER = { surrender_progress > 0.25 }
-				factor = 5 #seems safe
-			}
-			modifier = {
-				has_government = democratic
-				factor = 5
-			}
-		}
-		trigger = {
-			TUR = {
-				is_puppet = no
-			}
-			NOT = {
-				has_war_with = ENG
-			}
-			NOT = {
-				any_other_country = {
-					is_in_faction_with = ENG
-					has_war_with = TUR
-				}
-			}
-			ENG = {
-				is_faction_leader = yes
-			}
-		}
-		ENG = { add_to_faction = TUR }
-		TUR = {
-			add_ai_strategy = {
-				type = alliance
-				id = "ENG"
-				value = 200
-			}
-		}
-		hidden_effect = {
-			news_event = { hours = 6 id = news.217 }
-		}
-	}
-
-	option = {
-		name = germany.79.c
-		ai_chance = {
-			factor = 20
-			modifier = {
-				NOT = {
-					has_government = fascism
-				}
-				factor = 5
-			}
-			modifier = {
-
-				AND = {
-					ENG = {
-						has_capitulated = no
-						has_war_with = GER
-					}
-					SOV = {
-						has_capitulated = no
-						has_war_with = GER
-					}
-					USA = {
-						has_capitulated = no
-						has_war_with = GER
-					}
-				}
-
-				factor = 5 #lol come at me bro
-			}
-		}
-		GER = {
-			create_wargoal = {
-				target = TUR
-				type = puppet_wargoal_focus
-			}
-		}
-		hidden_effect = {
-			news_event = { hours = 6 id = news.216 }
-		}
-	}
-}
 
 # Danzig for Slovakia (Poland)
-country_event = {
-	id = germany.80
-	title = germany.80.t
-	desc = germany.80.d
-	picture = GFX_report_event_german_polish_border
-
-	is_triggered_only = yes
-
-	option = {
-		name = germany.80.a
-
-		ai_chance = {
-			factor = 10
-		}
-
-		GER = { country_event = { id = germany.81 days = 1 } }
-		effect_tooltip = {
-			if = {
-				limit = { SLO = { exists = yes } }
-				annex_country = { target = SLO }
-			}
-			if = {
-				limit = { GER = { owns_state = 67 } }
-				transfer_state = 67
-			}
-			if = {
-				limit = { GER = { owns_state = 68 } }
-				transfer_state = 68
-			}
-			if = {
-				limit = { GER = { owns_state = 70 } }
-				transfer_state = 70
-			}
-			if = {
-				limit = { GER = { owns_state = 547 } }
-				transfer_state = 547
-			}
-			GER = { transfer_state = 82 }
-			GER = { transfer_state = 659 }
-			659 = { add_core_of = GER }
-		}
-	}
-
-	option = {
-		name = germany.80.b
-		ai_chance = {
-			factor = 1
-			modifier = {
-				factor = 0
-				is_in_faction_with = GER
-			}
-		}
-		GER = {
-			country_event = { id = germany.82 days = 1 }
-			if = {
-				limit = {
-					is_in_faction_with = POL
-					is_faction_leader = yes
-				}
-				remove_from_faction = POL
-			}
-			if = {
-				limit = {
-					is_in_faction_with = POL
-					is_faction_leader = no
-				}
-				random_other_country = {
-					limit = {
-						is_in_faction_with = GER
-						is_faction_leader = yes
-					}
-					remove_from_faction = GER
-				}
-			}
-			effect_tooltip = {
-				create_wargoal = {
-					type = take_state_focus
-					target = POL
-					generator = { 85 }
-				}
-			}
-		}
-	}
-}
 
 # Poland Accepts, Cedes Danzig
-country_event = {
-	id = germany.81
-	title = germany.81.t
-	desc = germany.81.d
-	picture = GFX_report_event_german_polish_border
-
-	is_triggered_only = yes
-
-	option = {
-		name = germany.81.a
-		if = {
-			limit = { SLO = { exists = yes } }
-			POL = { annex_country = { target = SLO } }
-		}
-		if = {
-			limit = { owns_state = 67 }
-			POL = { transfer_state = 67 }
-		}
-		if = {
-			limit = { owns_state = 68 }
-			POL = { transfer_state = 68 }
-		}
-		if = {
-			limit = { owns_state = 70 }
-			POL = { transfer_state = 70 }
-		}
-		if = {
-			limit = { owns_state = 547 }
-			POL = { transfer_state = 547 }
-		}
-		transfer_state = 82
-		transfer_state = 659
-		659 = { add_core_of = GER }
-		if = {
-			limit = {
-				ENG = {
-					NOT = {
-						is_in_faction_with = GER
-					}
-				}
-			}
-			ENG = {
-				add_war_support = -0.1 #dodged a bullet there
-			}
-		}
-		if = {
-			limit = {
-				FRA = {
-					NOT = {
-						is_in_faction_with = GER
-					}
-				}
-			}
-			FRA = {
-				add_war_support = -0.1 #dodged a bullet there
-			}
-		}
-
-		hidden_effect = {
-			news_event = { hours= 6 id = news.202 }
-			set_global_flag = poland_swap_danzig
-		}
-	}
-}
 
 # Poland Refuses to give up Danzig
 country_event = {
@@ -1708,120 +1314,6 @@ country_event = {
 }
 
 # Danzig or War (Poland)
-country_event = {
-	id = germany.86
-	title = germany.86.t
-	desc = germany.86.d
-	picture = GFX_report_event_german_troops
-
-	is_triggered_only = yes
-
-	trigger = {
-		NOT = { has_war_with = GER }
-	}
-
-	option = {
-		name = germany.86.a
-		ai_chance = {
-			factor = 20
-			modifier = {
-				factor = 0
-				is_historical_focus_on = yes
-			}
-		}
-		GER = { country_event = { id = germany.87 days = 1 } }
-		effect_tooltip = {
-			GER = {
-				transfer_state = 82
-				add_state_core = 82
-				transfer_state = 659
-				add_state_core = 659
-				remove_state_claim = 83
-				remove_state_claim = 626
-			}
-		}
-		country_event = { id = poland.1 days = 7 }
-		hidden_effect = {
-			news_event = { id = news.203 hours = 6 }
-		}
-	}
-
-	option = {
-		name = germany.86.b
-		ai_chance = {
-			factor = 80
-			modifier = {
-				factor = 3
-				strength_ratio = {
-					tag = GER
-					ratio > 0.7
-				}
-			}
-			modifier = {
-				factor = 10
-				any_other_country = {
-					is_major = yes
-					is_in_faction_with = POL
-				}
-			}
-		}
-		GER = {
-			country_event = { id = germany.88 days = 1 }
-			if = {
-				limit = {
-					is_in_faction_with = POL
-					is_faction_leader = yes
-				}
-				remove_from_faction = POL
-			}
-			if = {
-				limit = {
-					is_in_faction_with = POL
-					is_faction_leader = no
-				}
-				random_other_country = {
-					limit = {
-						is_in_faction_with = GER
-						is_faction_leader = yes
-					}
-					remove_from_faction = GER
-				}
-			}
-		}
-
-		if = {
-			limit = {
-				has_guaranteed = LIT
-				is_guaranteed_by = LIT
-			}
-			diplomatic_relation = {
-				country = LIT
-				relation = guarantee
-				active = no
-			}
-			LIT = {
-				diplomatic_relation = {
-					country = POL
-					relation = guarantee
-					active = no
-				}
-			}
-		}
-
-		hidden_effect = {
-			news_event = { hours = 1 id = news.204 }
-		}
-		effect_tooltip = {
-			GER = {
-				declare_war_on = {
-					target = POL
-					type = take_state
-					generator = { 85 }
-				}
-			}
-		}
-	}
-}
 
 # Poland Cedes Danzig (Danzig or War)
 country_event = {
@@ -2187,50 +1679,6 @@ country_event = {
 }
 
 # Germany (Yugoslavia Refuses)
-country_event = {
-	id = germany.95
-	title = germany.95.t
-	desc = germany.95.d
-	picture = GFX_report_event_german_politician_speech
-
-	is_triggered_only = yes
-
-	option = {
-		name = germany.95.a
-		if = {
-			limit = {
-				YUG = { owns_state = 99 }
-			}
-			if = {
-				limit = {
-					YUG = { owns_state = 698 }
-				}
-				create_wargoal = {
-					type = take_state_focus
-					target = YUG
-					generator = { 102 853 }
-				}
-			}
-			else = {
-				create_wargoal = {
-					type = take_state_focus
-					target = YUG
-					generator = { 102 }
-				}
-			}
-		}
-		else = {
-			create_wargoal = {
-				type = take_state_focus
-				target = SLV
-				generator = { 102 853 }
-			}
-		}
-		hidden_effect = {
-			news_event = { id = news.166 hours = 6 }
-		}
-	}
-}
 
 # Germany (Italy protects Yugoslavia)
 country_event = {
@@ -2277,120 +1725,6 @@ country_event = {
 }
 
 
-country_event = {
-	id = germany.98
-	title = germany.98.t
-	desc = {
-		text = germany.98.d
-	}
-	picture = GFX_report_event_german_inspect_troops
-
-	is_triggered_only = yes
-
-	option = {
-		name = germany.98.a
-		ai_chance = { factor = 20 }
-
-		YUG = { country_event = yugoslavia.7 }
-		custom_effect_tooltip = germany.98_tt
-		effect_tooltip = {
-			add_political_power = -75
-			add_named_threat = { threat = 5 name = GER_fate_of_yugoslavia }
-			annex_country = { target = YUG transfer_troops = no }
-		}
-		custom_effect_tooltip = yugoslavia_mefo_bills_tt
-		add_to_variable = { var = GER_mefo_bill_counter value = -5 }
-		GER_mefo_bills_level_down = yes
-	}
-
-	option = {
-		name = germany.98.b
-		ai_chance = { factor = 75 }
-
-		trigger = {
-			YUG = {
-				OR = {
-					owns_state = 100
-					owns_state = 101
-					owns_state = 106
-					owns_state = 657
-				}
-			}
-		}
-
-		YUG = { country_event = yugoslavia.8 }
-		custom_effect_tooltip = germany.98_tt
-		effect_tooltip = {
-			add_political_power = -25
-			add_named_threat = { threat = 3 name = GER_fate_of_yugoslavia }
-			CRO = {
-				if = {
-					limit = { YUG = { owns_state = 100 } }
-					transfer_state = 100
-				}
-				if = {
-					limit = { YUG = { owns_state = 101 } }
-					transfer_state = 101
-				}
-				if = {
-					limit = { YUG = { owns_state = 106 } }
-					transfer_state = 106
-				}
-				if = {
-					limit = { YUG = { owns_state = 657 } }
-					transfer_state = 657
-				}
-			}
-			puppet = CRO
-			annex_country = { target = YUG transfer_troops = no }
-		}
-		custom_effect_tooltip = yugoslavia_mefo_bills_tt
-		add_to_variable = { var = GER_mefo_bill_counter value = -5 }
-		GER_mefo_bills_level_down = yes
-
-	}
-
-	option = {
-		name = germany.98.c
-		ai_chance = { factor = 5 }
-
-		YUG = { country_event = yugoslavia.9 }
-		custom_effect_tooltip = germany.98_tt
-		effect_tooltip = {
-			add_named_threat = { threat = 2 name = GER_fate_of_yugoslavia }
-
-			CRO = {
-				if = {
-					limit = { YUG = { owns_state = 100 } }
-					transfer_state = 100
-				}
-				if = {
-					limit = { YUG = { owns_state = 101 } }
-					transfer_state = 101
-				}
-				if = {
-					limit = { YUG = { owns_state = 106 } }
-					transfer_state = 106
-				}
-				if = {
-					limit = { YUG = { owns_state = 657 } }
-					transfer_state = 657
-				}
-			}
-			puppet = CRO
-			puppet = YUG
-			hidden_effect = {
-				set_global_flag = GER_fate_of_yugoslavia_puppet_CRO_YUG
-				news_event = { hours = 6 id = news.169 }
-			}
-		}
-
-
-		custom_effect_tooltip = yugoslavia_mefo_bills_tt
-		add_to_variable = { var = GER_mefo_bill_counter value = -5 }
-		GER_mefo_bills_level_down = yes
-	}
-}
 
 # Germany: Carve up Greece - Give land to Italy?
 country_event = {
@@ -3029,11 +2363,6 @@ country_event = {
 		ai_chance = {
 			factor = 10
 		}
-		hidden_effect = {
-			event_target:yalta_partner = {
-				country_event = { days = 1 id = germany.119 }
-			}
-		}
 		custom_effect_tooltip = yalta_division_tt
 		#effect_tooltip = {
 		#	WGR = {
@@ -3128,108 +2457,6 @@ country_event = {
 
 
 #Yalta Conference Follow-up
-country_event = {
-	id = germany.119
-	title = germany.119.t
-	desc = germany.119.d
-	picture = GFX_report_event_generic_sign_treaty2
-
-	fire_only_once = yes
-
-	is_triggered_only = yes
-
-	option = {
-		name = germany.119.a
-		custom_effect_tooltip = yalta_division_tt
-		#WGR = {
-			40 = { set_state_flag = yalta_wgr }
-			47 = { set_state_flag = yalta_wgr }
-			48 = { set_state_flag = yalta_wgr }
-			49 = { set_state_flag = yalta_wgr }
-			50 = { set_state_flag = yalta_wgr }
-			51 = { set_state_flag = yalta_wgr }
-			52 = { set_state_flag = yalta_wgr }
-			53 = { set_state_flag = yalta_wgr }
-			54 = { set_state_flag = yalta_wgr }
-			55 = { set_state_flag = yalta_wgr }
-			56 = { set_state_flag = yalta_wgr }
-		#	add_state_core = 42
-		#	add_state_core = 50
-		#	add_state_core = 51
-		#	add_state_core = 52
-		#	add_state_core = 53
-		#	add_state_core = 54
-		#	add_state_core = 55
-		#	add_state_core = 56
-		#	add_state_core = 57
-		#	add_state_core = 58
-		#	add_state_core = 59
-		#}
-		#DDR = {
-			57 = { set_state_flag = yalta_ddr }
-			58 = { set_state_flag = yalta_ddr }
-			59 = { set_state_flag = yalta_ddr }
-			61 = { set_state_flag = yalta_ddr }
-			62 = { set_state_flag = yalta_ddr }
-			63 = { set_state_flag = yalta_ddr }
-			64 = { set_state_flag = yalta_ddr }
-		#	add_state_core = 60
-		#	add_state_core = 61
-		#	add_state_core = 62
-		#	add_state_core = 64
-		#	add_state_core = 65
-		#	add_state_core = 66
-		#	add_state_core = 67
-		#}
-		POL = {
-			63 = { set_state_flag = yalta_pol }
-			64 = { set_state_flag = yalta_pol }
-			65 = { set_state_flag = yalta_pol }
-			60 = { set_state_flag = yalta_pol }
-			4 = { set_state_flag = yalta_pol }
-			add_state_core = 63
-			add_state_core = 64
-			add_state_core = 65
-			add_state_core = 60
-			add_state_core = 4
-		}
-		# Ensure that Liberated Austria is democratic
-		AUS = {
-			set_politics = {
-				ruling_party = democratic
-				elections_allowed = yes 
-			}
-		}
-		hidden_effect = {
-			news_event = { days = 1 id = news.236 }
-		}
-		set_global_flag = yalta_agreed_flag 
-	}
-
-	option = {
-		name = germany.119.b
-		ai_chance = {
-			factor = 0
-		}
-		hidden_effect = {
-			create_wargoal = {
-				type = liberate_wargoal
-				target = DDR
-			}
-		}
-		event_target:yalta_origin = {
-			country_event = {
-				id = germany.120
-			}
-			hidden_effect = {
-				create_wargoal = {
-					type = liberate_wargoal
-					target = WGR
-				}
-			}
-		}
-	}
-}
 
 #Yalta Conference Follow-up - Morgenthau
 country_event = {
@@ -3296,12 +2523,6 @@ country_event = {
 		ai_chance = {
 			base = 1
 		}
-		
-		event_target:yalta_origin = {
-			country_event = {
-				id = germany.120
-			}
-		}
 	}
 }
 
@@ -3348,30 +2569,10 @@ country_event = {
 		ai_chance = {
 			base = 1
 		}
-		
-		event_target:yalta_origin = {
-			country_event = {
-				id = germany.120
-			}
-		}
 	}
 }
 
 
-country_event = {
-	id = germany.120
-	title = germany.120.t
-	desc = germany.120.d
-	picture = GFX_report_event_generic_sign_treaty1
-
-	fire_only_once = yes
-
-	is_triggered_only = yes
-
-	option = {
-		name = germany.120.a
-	}
-}
 
 #Events in case of weirdness with German Czechoslovakia focus
 country_event = {

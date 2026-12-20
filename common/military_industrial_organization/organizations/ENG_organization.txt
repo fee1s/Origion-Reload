@@ -21,6 +21,13 @@ ENG_vickers_armstrong_eng_organization = {
 	available = {
 		
 	}
+
+	initial_trait = {
+		limit_to_equipment_type = { motorized_equipment mechanized_equipment amphibious_mechanized_equipment }
+		equipment_bonus = {
+			maximum_speed = 0.05
+		}
+	}
 }
 
  ######  ##     ## #### ########   ######  
@@ -116,26 +123,6 @@ ENG_rsaf_enfield_organization = {
 
 	available = {
 		
-	}
-}
-
-ENG_vauxhall_automotive_organization = {
-	include = generic_motorized_mechanized_organization
-	icon = GFX_idea_vauxhall
-	name = ENG_vauxhall_organization
-	
-	allowed = {	
-		tag = ENG
-	}
-	
-	available = {
-		
-	}
-	
-	initial_trait = {
-		equipment_bonus = {
-			maximum_speed = 0.05
-		}
 	}
 }
 

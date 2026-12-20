@@ -967,5 +967,1955 @@ naval_theorist_scripted_effect = {
 	set_country_flag = theorist_picked_flag
 }
 
+ORIGION_update_allies_ll_cap = {
+	set_variable = { GLOBAL.allies_max_ll_cap = 40 }
+	if = {
+		limit = { iran_green_color_trigger = yes }
+		add_to_variable = { GLOBAL.allies_max_ll_cap = 20 }
+		set_global_flag = allies_ll_route_iran_open
+	}
+	else = {
+		clr_global_flag = allies_ll_route_iran_open
+	}
+	if = {
+		limit = {
+			GER = {
+				NOT = {
+					controls_state = 761
+					controls_state = 760
+					controls_state = 136
+					controls_state = 759
+					controls_state = 135
+				}
+			}
+		}
+		add_to_variable = { GLOBAL.allies_max_ll_cap = 20 }
+		set_global_flag = allies_ll_route_norway_open
+	}
+	else = {
+		clr_global_flag = allies_ll_route_norway_open
+	}
+	if = {
+		limit = {
+			422 = { is_controlled_by_allies = yes }
+			424 = { is_controlled_by_allies = yes }
+		}
+		add_to_variable = { GLOBAL.allies_max_ll_cap = 20 }
+		set_global_flag = allies_ll_route_asia_open
+	}
+	else = {
+		clr_global_flag = allies_ll_route_asia_open
+	}
+}
 
-	
+ORIGION_update_pacific_gui = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = OST_FRONT_FLAG }
+			NOT = { has_global_flag = NO_ASIA_FLAG }
+			JAP = { has_country_flag = pacific_war_started_dd_flag }
+		}
+
+		    ### БИРМА ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_birma = yes } ENG = { controls_birma = yes } CAN = { controls_birma = yes } SAF = { controls_birma = yes } RAJ = { controls_birma = yes } AST = { controls_birma = yes } FRA = { controls_birma = yes } }
+					NOT = { has_global_flag = birma_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = birma_conquered_JAP
+					}
+					clr_global_flag = birma_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = birma_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_birma = yes }
+					NOT = { has_global_flag = birma_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = birma_conquered_ALLY
+					}
+					clr_global_flag = birma_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = birma_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### ТАЙВАНЬ ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_taiwan = yes } ENG = { controls_taiwan = yes } CAN = { controls_taiwan = yes } SAF = { controls_taiwan = yes } RAJ = { controls_taiwan = yes } AST = { controls_taiwan = yes } FRA = { controls_taiwan = yes } }
+					NOT = { has_global_flag = taiwan_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = taiwan_conquered_JAP
+					}
+					clr_global_flag = taiwan_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = taiwan_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_taiwan = yes }
+					NOT = { has_global_flag = taiwan_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = taiwan_conquered_ALLY
+					}
+					clr_global_flag = taiwan_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = taiwan_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### ГВИНЕЯ ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_papua = yes } ENG = { controls_papua = yes } CAN = { controls_papua = yes } SAF = { controls_papua = yes } RAJ = { controls_papua = yes } AST = { controls_papua = yes } FRA = { controls_papua = yes } }
+					NOT = { has_global_flag = papua_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = papua_conquered_JAP
+					}
+					clr_global_flag = papua_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = papua_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_papua = yes }
+					NOT = { has_global_flag = papua_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = papua_conquered_ALLY
+					}
+					clr_global_flag = papua_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = papua_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### ИНДИЯ ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_raj = yes } ENG = { controls_raj = yes } CAN = { controls_raj = yes } SAF = { controls_raj = yes } RAJ = { controls_raj = yes } AST = { controls_raj = yes } FRA = { controls_raj = yes } }
+					NOT = { has_global_flag = raj_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = raj_conquered_JAP
+					}
+					clr_global_flag = raj_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = raj_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_raj = yes }
+					NOT = { has_global_flag = raj_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = raj_conquered_ALLY
+					}
+					clr_global_flag = raj_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					} 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = raj_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### АВСТРАЛИЯ ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_australia = yes } ENG = { controls_australia = yes } CAN = { controls_australia = yes } SAF = { controls_australia = yes } RAJ = { controls_australia = yes } AST = { controls_australia = yes } FRA = { controls_australia = yes } }
+					NOT = { has_global_flag = australia_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = australia_conquered_JAP
+					}
+					clr_global_flag = australia_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = australia_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_australia = yes }
+					NOT = { has_global_flag = australia_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = australia_conquered_ALLY
+					}
+					clr_global_flag = australia_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = australia_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### ГАВАЙИ ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_hawai = yes } ENG = { controls_hawai = yes } CAN = { controls_hawai = yes } SAF = { controls_hawai = yes } RAJ = { controls_hawai = yes } AST = { controls_hawai = yes } FRA = { controls_hawai = yes } }
+					NOT = { has_global_flag = hawai_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = hawai_conquered_JAP
+					}
+					clr_global_flag = hawai_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = hawai_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_hawai = yes }
+					NOT = { has_global_flag = hawai_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = hawai_conquered_ALLY
+					}
+					clr_global_flag = hawai_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = hawai_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### ГАВАЙИ ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_phi = yes } ENG = { controls_phi = yes } CAN = { controls_phi = yes } SAF = { controls_phi = yes } RAJ = { controls_phi = yes } AST = { controls_phi = yes } FRA = { controls_phi = yes } }
+					NOT = { has_global_flag = phi_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = phi_conquered_JAP
+					}
+					clr_global_flag = phi_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = phi_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_phi = yes }
+					NOT = { has_global_flag = phi_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = phi_conquered_ALLY
+					}
+					clr_global_flag = phi_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = phi_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### ОКИНАВА ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_okinawa = yes } ENG = { controls_okinawa = yes } CAN = { controls_okinawa = yes } SAF = { controls_okinawa = yes } RAJ = { controls_okinawa = yes } AST = { controls_okinawa = yes } FRA = { controls_okinawa = yes } }
+					NOT = { has_global_flag = okinawa_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = okinawa_conquered_JAP
+					}
+					clr_global_flag = okinawa_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = okinawa_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_okinawa = yes }
+					NOT = { has_global_flag = okinawa_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = okinawa_conquered_ALLY
+					}
+					clr_global_flag = okinawa_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = okinawa_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### ИВОДЗИМА ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_iwojima = yes } ENG = { controls_iwojima = yes } CAN = { controls_iwojima = yes } SAF = { controls_iwojima = yes } RAJ = { controls_iwojima = yes } AST = { controls_iwojima = yes } FRA = { controls_iwojima = yes } }
+					NOT = { has_global_flag = iwojima_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = iwojima_conquered_JAP
+					}
+					clr_global_flag = iwojima_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = iwojima_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_iwojima = yes }
+					NOT = { has_global_flag = iwojima_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = iwojima_conquered_ALLY
+					}
+					clr_global_flag = iwojima_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = iwojima_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### МАЛАЙА ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_malaya = yes } ENG = { controls_malaya = yes } CAN = { controls_malaya = yes } SAF = { controls_malaya = yes } RAJ = { controls_malaya = yes } AST = { controls_malaya = yes } FRA = { controls_malaya = yes } }
+					NOT = { has_global_flag = malaya_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = malaya_conquered_JAP
+					}
+					clr_global_flag = malaya_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = malaya_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_malaya = yes }
+					NOT = { has_global_flag = malaya_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = malaya_conquered_ALLY
+					}
+					clr_global_flag = malaya_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = malaya_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### ИНДОКИТАЙ ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_indochina = yes } ENG = { controls_indochina = yes } CAN = { controls_indochina = yes } SAF = { controls_indochina = yes } RAJ = { controls_indochina = yes } AST = { controls_indochina = yes } FRA = { controls_indochina = yes } }
+					NOT = { has_global_flag = indochina_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = indochina_conquered_JAP
+					}
+					clr_global_flag = indochina_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = indochina_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_indochina = yes }
+					NOT = { has_global_flag = indochina_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = indochina_conquered_ALLY
+					}
+					clr_global_flag = indochina_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = indochina_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### СОЛОМОНОВЫ ОСТРОВА ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_solomon = yes } ENG = { controls_solomon = yes } CAN = { controls_solomon = yes } SAF = { controls_solomon = yes } RAJ = { controls_solomon = yes } AST = { controls_solomon = yes } FRA = { controls_solomon = yes } }
+					NOT = { has_global_flag = solomon_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = solomon_conquered_JAP
+					}
+					clr_global_flag = solomon_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = solomon_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_solomon = yes }
+					NOT = { has_global_flag = solomon_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = solomon_conquered_ALLY
+					}
+					clr_global_flag = solomon_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = solomon_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### СУМАТРА ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_sumatra = yes } ENG = { controls_sumatra = yes } CAN = { controls_sumatra = yes } SAF = { controls_sumatra = yes } RAJ = { controls_sumatra = yes } AST = { controls_sumatra = yes } FRA = { controls_sumatra = yes } }
+					NOT = { has_global_flag = sumatra_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = sumatra_conquered_JAP
+					}
+					clr_global_flag = sumatra_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = sumatra_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_sumatra = yes }
+					NOT = { has_global_flag = sumatra_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = sumatra_conquered_ALLY
+					}
+					clr_global_flag = sumatra_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = sumatra_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### ЯВА ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_jawa = yes } ENG = { controls_jawa = yes } CAN = { controls_jawa = yes } SAF = { controls_jawa = yes } RAJ = { controls_jawa = yes } AST = { controls_jawa = yes } FRA = { controls_jawa = yes } }
+					NOT = { has_global_flag = jawa_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = jawa_conquered_JAP
+					}
+					clr_global_flag = jawa_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = jawa_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_jawa = yes }
+					NOT = { has_global_flag = jawa_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = jawa_conquered_ALLY
+					}
+					clr_global_flag = jawa_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = jawa_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### МАРИАНСКИЕ ОСТРОВА ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_mariana = yes } ENG = { controls_mariana = yes } CAN = { controls_mariana = yes } SAF = { controls_mariana = yes } RAJ = { controls_mariana = yes } AST = { controls_mariana = yes } FRA = { controls_mariana = yes } }
+					NOT = { has_global_flag = mariana_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = mariana_conquered_JAP
+					}
+					clr_global_flag = mariana_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = mariana_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_mariana = yes }
+					NOT = { has_global_flag = mariana_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = mariana_conquered_ALLY
+					}
+					clr_global_flag = mariana_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = mariana_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### КАРОЛИНСКИЕ ОСТРОВА ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_caroline = yes } ENG = { controls_caroline = yes } CAN = { controls_caroline = yes } SAF = { controls_caroline = yes } RAJ = { controls_caroline = yes } AST = { controls_caroline = yes } FRA = { controls_caroline = yes } }
+					NOT = { has_global_flag = caroline_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = caroline_conquered_JAP
+					}
+					clr_global_flag = caroline_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = caroline_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_caroline = yes }
+					NOT = { has_global_flag = caroline_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = caroline_conquered_ALLY
+					}
+					clr_global_flag = caroline_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = caroline_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### МАРШАЛЛОВЫ ОСТРОВА ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_marshall = yes } ENG = { controls_marshall = yes } CAN = { controls_marshall = yes } SAF = { controls_marshall = yes } RAJ = { controls_marshall = yes } AST = { controls_marshall = yes } FRA = { controls_marshall = yes } }
+					NOT = { has_global_flag = marshall_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = marshall_conquered_JAP
+					}
+					clr_global_flag = marshall_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = marshall_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_marshall = yes }
+					NOT = { has_global_flag = marshall_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = marshall_conquered_ALLY
+					}
+					clr_global_flag = marshall_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = marshall_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### ПАЛАУ ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_palau = yes } ENG = { controls_palau = yes } CAN = { controls_palau = yes } SAF = { controls_palau = yes } RAJ = { controls_palau = yes } AST = { controls_palau = yes } FRA = { controls_palau = yes } }
+					NOT = { has_global_flag = palau_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = palau_conquered_JAP
+					}
+					clr_global_flag = palau_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = palau_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_palau = yes }
+					NOT = { has_global_flag = palau_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = palau_conquered_ALLY
+					}
+					clr_global_flag = palau_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = palau_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### НОВАЯ ЗЕЛАНДИЯ ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_newzeland = yes } ENG = { controls_newzeland = yes } CAN = { controls_newzeland = yes } SAF = { controls_newzeland = yes } RAJ = { controls_newzeland = yes } AST = { controls_newzeland = yes } FRA = { controls_newzeland = yes } }
+					NOT = { has_global_flag = newzeland_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = newzeland_conquered_JAP
+					}
+					clr_global_flag = newzeland_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = newzeland_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_newzeland = yes }
+					NOT = { has_global_flag = newzeland_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = newzeland_conquered_ALLY
+					}
+					clr_global_flag = newzeland_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = newzeland_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+			### МАРКУС ###
+			if = {
+			    limit = { 
+				    OR = { USA = { controls_markus = yes } ENG = { controls_markus = yes } CAN = { controls_markus = yes } SAF = { controls_markus = yes } RAJ = { controls_markus = yes } AST = { controls_markus = yes } FRA = { controls_markus = yes } }
+					NOT = { has_global_flag = markus_conquered_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = markus_conquered_JAP
+					}
+					clr_global_flag = markus_conquered_JAP
+				}
+				JAP = { 
+				    pacific_war_USA_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_USA_side_bar = yes 
+				}
+				set_global_flag = markus_conquered_ALLY
+				pacific_war_USA_side = yes
+			}
+			if = {
+			    limit = { 
+				    JAP = { controls_markus = yes }
+					NOT = { has_global_flag = markus_conquered_JAP }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = markus_conquered_ALLY
+					}
+					clr_global_flag = markus_conquered_ALLY
+				}
+				JAP = { 
+				    pacific_war_JAP_side_bar = yes 
+				}
+				every_country = { 
+				    limit = {
+					    ORIGION_is_in_faction_with_allies = yes
+					}
+				    pacific_war_JAP_side_bar = yes 
+				}
+				set_global_flag = markus_conquered_JAP
+				pacific_war_JAP_side = yes
+			}
+		
+	}
+}
+
+ORIGION_update_africa_gui = {
+	if = {
+		limit = {
+			has_global_flag = africa_started
+			NOT = { has_global_flag = OST_FRONT_FLAG }
+		}
+
+		    ### МАРОККО ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_morocco = yes } ENG = { controls_morocco = yes } CAN = { controls_morocco = yes } SAF = { controls_morocco = yes } RAJ = { controls_morocco = yes } AST = { controls_morocco = yes } FRA = { controls_morocco = yes } }
+					has_global_flag = operation_torch_flag
+					NOT = { has_global_flag = morocco_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = morocco_controlled_AXIS
+					}
+					clr_global_flag = morocco_controlled_AXIS
+				}
+				set_global_flag = morocco_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_morocco = yes } ITA = { controls_morocco = yes } HUN = { controls_morocco = yes } ROM = { controls_morocco = yes } BUL = { controls_morocco = yes } JAP = { controls_morocco = yes } FIN = { controls_morocco = yes } }
+					has_global_flag = operation_torch_flag
+					NOT = { has_global_flag = morocco_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = morocco_controlled_ALLY
+					}
+					clr_global_flag = morocco_controlled_ALLY
+				}
+				set_global_flag = morocco_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### АЛЖИР ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_algeria = yes } ENG = { controls_algeria = yes } CAN = { controls_algeria = yes } SAF = { controls_algeria = yes } RAJ = { controls_algeria = yes } AST = { controls_algeria = yes } FRA = { controls_algeria = yes } }
+					has_global_flag = operation_torch_flag
+					NOT = { has_global_flag = algeria_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = algeria_controlled_AXIS
+					}
+					clr_global_flag = algeria_controlled_AXIS
+				}
+				set_global_flag = algeria_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_algeria = yes } ITA = { controls_algeria = yes } HUN = { controls_algeria = yes } ROM = { controls_algeria = yes } BUL = { controls_algeria = yes } JAP = { controls_algeria = yes } FIN = { controls_algeria = yes } }
+					has_global_flag = operation_torch_flag
+					NOT = { has_global_flag = algeria_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = algeria_controlled_ALLY
+					}
+					clr_global_flag = algeria_controlled_ALLY
+				}
+				set_global_flag = algeria_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### ВОСТОЧНЫЙ АЛЖИР ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_eastalgeria = yes } ENG = { controls_eastalgeria = yes } CAN = { controls_eastalgeria = yes } SAF = { controls_eastalgeria = yes } RAJ = { controls_eastalgeria = yes } AST = { controls_eastalgeria = yes } FRA = { controls_eastalgeria = yes } }
+					has_global_flag = operation_torch_flag
+					NOT = { has_global_flag = eastalgeria_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = eastalgeria_controlled_AXIS
+					}
+					clr_global_flag = eastalgeria_controlled_AXIS
+				}
+				set_global_flag = eastalgeria_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_eastalgeria = yes } ITA = { controls_eastalgeria = yes } HUN = { controls_eastalgeria = yes } ROM = { controls_eastalgeria = yes } BUL = { controls_eastalgeria = yes } JAP = { controls_eastalgeria = yes } FIN = { controls_eastalgeria = yes } }
+					has_global_flag = operation_torch_flag
+					NOT = { has_global_flag = eastalgeria_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = eastalgeria_controlled_ALLY
+					}
+					clr_global_flag = eastalgeria_controlled_ALLY
+				}
+				set_global_flag = eastalgeria_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### ТУНИС ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_tunis = yes } ENG = { controls_tunis = yes } CAN = { controls_tunis = yes } SAF = { controls_tunis = yes } RAJ = { controls_tunis = yes } AST = { controls_tunis = yes } FRA = { controls_tunis = yes } }
+					NOT = { has_global_flag = tunis_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = tunis_controlled_AXIS
+					}
+					clr_global_flag = tunis_controlled_AXIS
+				}
+				set_global_flag = tunis_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_tunis = yes } ITA = { controls_tunis = yes } HUN = { controls_tunis = yes } ROM = { controls_tunis = yes } BUL = { controls_tunis = yes } JAP = { controls_tunis = yes } FIN = { controls_tunis = yes } }
+					NOT = { has_global_flag = tunis_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = tunis_controlled_ALLY
+					}
+					clr_global_flag = tunis_controlled_ALLY
+				}
+				set_global_flag = tunis_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### ЛИВИЯ ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_libya = yes } ENG = { controls_libya = yes } CAN = { controls_libya = yes } SAF = { controls_libya = yes } RAJ = { controls_libya = yes } AST = { controls_libya = yes } FRA = { controls_libya = yes } }
+					NOT = { has_global_flag = libya_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = libya_controlled_AXIS
+					}
+					clr_global_flag = libya_controlled_AXIS
+				}
+				set_global_flag = libya_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_libya = yes } ITA = { controls_libya = yes } HUN = { controls_libya = yes } ROM = { controls_libya = yes } BUL = { controls_libya = yes } JAP = { controls_libya = yes } FIN = { controls_libya = yes } }
+					NOT = { has_global_flag = libya_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = libya_controlled_ALLY
+					}
+					clr_global_flag = libya_controlled_ALLY
+				}
+				set_global_flag = libya_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### ВОСТОЧНАЯ ЛИВИЯ ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_eastlibya = yes } ENG = { controls_eastlibya = yes } CAN = { controls_eastlibya = yes } SAF = { controls_eastlibya = yes } RAJ = { controls_eastlibya = yes } AST = { controls_eastlibya = yes } FRA = { controls_eastlibya = yes } }
+					NOT = { has_global_flag = eastlibya_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = eastlibya_controlled_AXIS
+					}
+					clr_global_flag = eastlibya_controlled_AXIS
+				}
+				set_global_flag = eastlibya_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_eastlibya = yes } ITA = { controls_eastlibya = yes } HUN = { controls_eastlibya = yes } ROM = { controls_eastlibya = yes } BUL = { controls_eastlibya = yes } JAP = { controls_eastlibya = yes } FIN = { controls_eastlibya = yes } }
+					NOT = { has_global_flag = eastlibya_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = eastlibya_controlled_ALLY
+					}
+					clr_global_flag = eastlibya_controlled_ALLY
+				}
+				set_global_flag = eastlibya_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### КИРЕНАИКА ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_kirenaika = yes } ENG = { controls_kirenaika = yes } CAN = { controls_kirenaika = yes } SAF = { controls_kirenaika = yes } RAJ = { controls_kirenaika = yes } AST = { controls_kirenaika = yes } FRA = { controls_kirenaika = yes } }
+					NOT = { has_global_flag = kirenaika_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = kirenaika_controlled_AXIS
+					}
+					clr_global_flag = kirenaika_controlled_AXIS
+				}
+				set_global_flag = kirenaika_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_kirenaika = yes } ITA = { controls_kirenaika = yes } HUN = { controls_kirenaika = yes } ROM = { controls_kirenaika = yes } BUL = { controls_kirenaika = yes } JAP = { controls_kirenaika = yes } FIN = { controls_kirenaika = yes } }
+					NOT = { has_global_flag = kirenaika_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = kirenaika_controlled_ALLY
+					}
+					clr_global_flag = kirenaika_controlled_ALLY
+				}
+				set_global_flag = kirenaika_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### МАТРУХА ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_matruh = yes } ENG = { controls_matruh = yes } CAN = { controls_matruh = yes } SAF = { controls_matruh = yes } RAJ = { controls_matruh = yes } AST = { controls_matruh = yes } FRA = { controls_matruh = yes } }
+					NOT = { has_global_flag = matruh_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = matruh_controlled_AXIS
+					}
+					clr_global_flag = matruh_controlled_AXIS
+				}
+				set_global_flag = matruh_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_matruh = yes } ITA = { controls_matruh = yes } HUN = { controls_matruh = yes } ROM = { controls_matruh = yes } BUL = { controls_matruh = yes } JAP = { controls_matruh = yes } FIN = { controls_matruh = yes } }
+					NOT = { has_global_flag = matruh_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = matruh_controlled_ALLY
+					}
+					clr_global_flag = matruh_controlled_ALLY
+				}
+				set_global_flag = matruh_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### КАИР ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_cairo = yes } ENG = { controls_cairo = yes } CAN = { controls_cairo = yes } SAF = { controls_cairo = yes } RAJ = { controls_cairo = yes } AST = { controls_cairo = yes } FRA = { controls_cairo = yes } }
+					NOT = { has_global_flag = cairo_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = cairo_controlled_AXIS
+					}
+					clr_global_flag = cairo_controlled_AXIS
+				}
+				set_global_flag = cairo_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_cairo = yes } ITA = { controls_cairo = yes } HUN = { controls_cairo = yes } ROM = { controls_cairo = yes } BUL = { controls_cairo = yes } JAP = { controls_cairo = yes } FIN = { controls_cairo = yes } }
+					NOT = { has_global_flag = cairo_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = cairo_controlled_ALLY
+					}
+					clr_global_flag = cairo_controlled_ALLY
+				}
+				set_global_flag = cairo_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### НИЛ ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_nyle = yes } ENG = { controls_nyle = yes } CAN = { controls_nyle = yes } SAF = { controls_nyle = yes } RAJ = { controls_nyle = yes } AST = { controls_nyle = yes } FRA = { controls_nyle = yes } }
+					NOT = { has_global_flag = nyle_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = nyle_controlled_AXIS
+					}
+					clr_global_flag = nyle_controlled_AXIS
+				}
+				set_global_flag = nyle_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_nyle = yes } ITA = { controls_nyle = yes } HUN = { controls_nyle = yes } ROM = { controls_nyle = yes } BUL = { controls_nyle = yes } JAP = { controls_nyle = yes } FIN = { controls_nyle = yes } }
+					NOT = { has_global_flag = nyle_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = nyle_controlled_ALLY
+					}
+					clr_global_flag = nyle_controlled_ALLY
+				}
+				set_global_flag = nyle_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### ВЕРХНИЙ НИЛ ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_upnyle = yes } ENG = { controls_upnyle = yes } CAN = { controls_upnyle = yes } SAF = { controls_upnyle = yes } RAJ = { controls_upnyle = yes } AST = { controls_upnyle = yes } FRA = { controls_upnyle = yes } }
+					NOT = { has_global_flag = upnyle_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = upnyle_controlled_AXIS
+					}
+					clr_global_flag = upnyle_controlled_AXIS
+				}
+				set_global_flag = upnyle_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_upnyle = yes } ITA = { controls_upnyle = yes } HUN = { controls_upnyle = yes } ROM = { controls_upnyle = yes } BUL = { controls_upnyle = yes } JAP = { controls_upnyle = yes } FIN = { controls_upnyle = yes } }
+					NOT = { has_global_flag = upnyle_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = upnyle_controlled_ALLY
+					}
+					clr_global_flag = upnyle_controlled_ALLY
+				}
+				set_global_flag = upnyle_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### ПАЛЕСТИНА ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_palestine = yes } ENG = { controls_palestine = yes } CAN = { controls_palestine = yes } SAF = { controls_palestine = yes } RAJ = { controls_palestine = yes } AST = { controls_palestine = yes } FRA = { controls_palestine = yes } }
+					NOT = { has_global_flag = palestine_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = palestine_controlled_AXIS
+					}
+					clr_global_flag = palestine_controlled_AXIS
+				}
+				set_global_flag = palestine_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_palestine = yes } ITA = { controls_palestine = yes } HUN = { controls_palestine = yes } ROM = { controls_palestine = yes } BUL = { controls_palestine = yes } JAP = { controls_palestine = yes } FIN = { controls_palestine = yes } }
+					NOT = { has_global_flag = palestine_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = palestine_controlled_ALLY
+					}
+					clr_global_flag = palestine_controlled_ALLY
+				}
+				set_global_flag = palestine_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### ИРАК ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_iraq = yes } ENG = { controls_iraq = yes } CAN = { controls_iraq = yes } SAF = { controls_iraq = yes } RAJ = { controls_iraq = yes } AST = { controls_iraq = yes } FRA = { controls_iraq = yes } }
+					OR = {
+					    VIC = {
+						    controls_syria = yes
+						}
+						OR = { USA = { controls_syria = yes } ENG = { controls_syria = yes } CAN = { controls_syria = yes } SAF = { controls_syria = yes } RAJ = { controls_syria = yes } AST = { controls_syria = yes } FRA = { controls_syria = yes } }
+					}
+					NOT = { has_global_flag = iraq_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = iraq_controlled_AXIS
+					}
+					clr_global_flag = iraq_controlled_AXIS
+				}
+				set_global_flag = iraq_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_iraq = yes } ITA = { controls_iraq = yes } HUN = { controls_iraq = yes } ROM = { controls_iraq = yes } BUL = { controls_iraq = yes } JAP = { controls_iraq = yes } FIN = { controls_iraq = yes } }
+					OR = {
+					    VIC = {
+						    controls_syria = yes
+						}
+						OR = { GER = { controls_syria = yes } ITA = { controls_syria = yes } HUN = { controls_syria = yes } ROM = { controls_syria = yes } BUL = { controls_syria = yes } JAP = { controls_syria = yes } FIN = { controls_syria = yes } }
+					}
+					NOT = { has_global_flag = iraq_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = iraq_controlled_ALLY
+					}
+					clr_global_flag = iraq_controlled_ALLY
+				}
+				set_global_flag = iraq_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### ГИБРАЛТАР ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_state = 113 } ENG = { controls_state = 113 } CAN = { controls_state = 113 } SAF = { controls_state = 113 } RAJ = { controls_state = 113 } AST = { controls_state = 113 } FRA = { controls_state = 113 } }
+					NOT = { has_global_flag = gibraltar_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = gibraltar_controlled_AXIS
+					}
+					clr_global_flag = gibraltar_controlled_AXIS
+				}
+				set_global_flag = gibraltar_controlled_ALLY
+				africa_dm_gibraltar_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_state = 113 } ITA = { controls_state = 113 } HUN = { controls_state = 113 } ROM = { controls_state = 113 } BUL = { controls_state = 113 } JAP = { controls_state = 113 } FIN = { controls_state = 113 } }
+					NOT = { has_global_flag = gibraltar_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = gibraltar_controlled_ALLY
+					}
+					clr_global_flag = gibraltar_controlled_ALLY
+				}
+				set_global_flag = gibraltar_controlled_AXIS
+				africa_dm_gibraltar_step_add_effect = yes
+			}
+			### БАЛЕАРЫ ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_state = 162 } ENG = { controls_state = 162 } CAN = { controls_state = 162 } SAF = { controls_state = 162 } RAJ = { controls_state = 162 } AST = { controls_state = 162 } FRA = { controls_state = 162 } }
+					NOT = { has_global_flag = balearic_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = balearic_controlled_AXIS
+					}
+					clr_global_flag = balearic_controlled_AXIS
+				}
+				set_global_flag = balearic_controlled_ALLY
+				africa_dm_small_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_state = 162 } ITA = { controls_state = 162 } HUN = { controls_state = 162 } ROM = { controls_state = 162 } BUL = { controls_state = 162 } JAP = { controls_state = 162 } FIN = { controls_state = 162 } }
+					NOT = { has_global_flag = balearic_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = balearic_controlled_ALLY
+					}
+					clr_global_flag = balearic_controlled_ALLY
+				}
+				set_global_flag = balearic_controlled_AXIS
+				africa_dm_small_step_add_effect = yes
+			}
+			### САРДИНИЯ ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_sardinia = yes } ENG = { controls_sardinia = yes } CAN = { controls_sardinia = yes } SAF = { controls_sardinia = yes } RAJ = { controls_sardinia = yes } AST = { controls_sardinia = yes } FRA = { controls_sardinia = yes } }
+					NOT = { has_global_flag = sardinia_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = sardinia_controlled_AXIS
+					}
+					clr_global_flag = sardinia_controlled_AXIS
+				}
+				set_global_flag = sardinia_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_sardinia = yes } ITA = { controls_sardinia = yes } HUN = { controls_sardinia = yes } ROM = { controls_sardinia = yes } BUL = { controls_sardinia = yes } JAP = { controls_sardinia = yes } FIN = { controls_sardinia = yes } }
+					NOT = { has_global_flag = sardinia_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = sardinia_controlled_ALLY
+					}
+					clr_global_flag = sardinia_controlled_ALLY
+				}
+				set_global_flag = sardinia_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### СИЦИЛИЯ ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_state = 110 } ENG = { controls_state = 110 } CAN = { controls_state = 110 } SAF = { controls_state = 110 } RAJ = { controls_state = 110 } AST = { controls_state = 110 } FRA = { controls_state = 110 } }
+					NOT = { has_global_flag = sicily_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = sicily_controlled_AXIS
+					}
+					clr_global_flag = sicily_controlled_AXIS
+				}
+				set_global_flag = sicily_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_state = 110 } ITA = { controls_state = 110 } HUN = { controls_state = 110 } ROM = { controls_state = 110 } BUL = { controls_state = 110 } JAP = { controls_state = 110 } FIN = { controls_state = 110 } }
+					NOT = { has_global_flag = sicily_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = sicily_controlled_ALLY
+					}
+					clr_global_flag = sicily_controlled_ALLY
+				}
+				set_global_flag = sicily_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### МАЛЬТА ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_state = 111 } ENG = { controls_state = 111 } CAN = { controls_state = 111 } SAF = { controls_state = 111 } RAJ = { controls_state = 111 } AST = { controls_state = 111 } FRA = { controls_state = 111 } }
+					NOT = { has_global_flag = malta_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = malta_controlled_AXIS
+					}
+					clr_global_flag = malta_controlled_AXIS
+				}
+				set_global_flag = malta_controlled_ALLY
+				africa_dm_small_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_state = 111 } ITA = { controls_state = 111 } HUN = { controls_state = 111 } ROM = { controls_state = 111 } BUL = { controls_state = 111 } JAP = { controls_state = 111 } FIN = { controls_state = 111 } }
+					NOT = { has_global_flag = malta_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = malta_controlled_ALLY
+					}
+					clr_global_flag = malta_controlled_ALLY
+				}
+				set_global_flag = malta_controlled_AXIS
+				africa_dm_small_step_add_effect = yes
+			}
+			### КРИТ ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_state = 165 } ENG = { controls_state = 165 } CAN = { controls_state = 165 } SAF = { controls_state = 165 } RAJ = { controls_state = 165 } AST = { controls_state = 165 } FRA = { controls_state = 165 } }
+					NOT = { has_global_flag = crete_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = crete_controlled_AXIS
+					}
+					clr_global_flag = crete_controlled_AXIS
+				}
+				set_global_flag = crete_controlled_ALLY
+				africa_dm_medium_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_state = 165 } ITA = { controls_state = 165 } HUN = { controls_state = 165 } ROM = { controls_state = 165 } BUL = { controls_state = 165 } JAP = { controls_state = 165 } FIN = { controls_state = 165 } }
+					NOT = { has_global_flag = crete_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = crete_controlled_ALLY
+					}
+					clr_global_flag = crete_controlled_ALLY
+				}
+				set_global_flag = crete_controlled_AXIS
+				africa_dm_medium_step_add_effect = yes
+			}
+			### КИПР ###
+	        if = {
+			    limit = { 
+				    OR = { USA = { controls_state = 166 } ENG = { controls_state = 166 } CAN = { controls_state = 166 } SAF = { controls_state = 166 } RAJ = { controls_state = 166 } AST = { controls_state = 166 } FRA = { controls_state = 166 } }
+					NOT = { has_global_flag = cyprus_controlled_ALLY }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = cyprus_controlled_AXIS
+					}
+					clr_global_flag = cyprus_controlled_AXIS
+				}
+				set_global_flag = cyprus_controlled_ALLY
+				africa_dm_small_step_remove_effect = yes
+			}
+			if = {
+			    limit = { 
+				    OR = { GER = { controls_state = 166 } ITA = { controls_state = 166 } HUN = { controls_state = 166 } ROM = { controls_state = 166 } BUL = { controls_state = 166 } JAP = { controls_state = 166 } FIN = { controls_state = 166 } }
+					NOT = { has_global_flag = cyprus_controlled_AXIS }
+				}
+				if = {
+				    limit = {
+					    has_global_flag = cyprus_controlled_ALLY
+					}
+					clr_global_flag = cyprus_controlled_ALLY
+				}
+				set_global_flag = cyprus_controlled_AXIS
+				africa_dm_small_step_add_effect = yes
+			}
+		
+	}
+}
+
+ORIGION_check_city_fall_news = {
+	if = {
+		limit = { FROM.FROM = { state = 2 } }
+		if = {
+			limit = { 2 = { is_controlled_by = FRA } 2 = { is_owned_by = ITA } FRA = { has_war_with = ITA } NOT = { has_global_flag = fall_of_rome_fra } }
+			news_event = { id = news.133 }
+		}
+		if = {
+			limit = { 2 = { is_controlled_by = SOV } 2 = { is_owned_by = ITA } SOV = { has_war_with = ITA } NOT = { has_global_flag = fall_of_rome_sov } }
+			news_event = { id = news.141 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 9 } }
+		if = {
+			limit = { 9 = { is_controlled_by = SOV } 9 = { is_owned_by = POL } SOV = { has_war_with = POL } NOT = { has_global_flag = fall_of_warsaw_sov } }
+			news_event = { id = news.138 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 15 } }
+		if = {
+			limit = { 15 = { is_controlled_by = GER } 15 = { is_owned_by = FRA } FRA = { has_war_with = GER } NOT = { has_global_flag = fall_of_paris_ger } }
+			news_event = { id = news.101 }
+		}
+		if = {
+			limit = { 15 = { is_controlled_by = ITA } 15 = { is_owned_by = FRA } ITA = { has_war_with = FRA } NOT = { has_global_flag = fall_of_paris_ita } }
+			news_event = { id = news.114 }
+		}
+		if = {
+			limit = { 15 = { is_controlled_by = SOV } 15 = { is_owned_by = FRA } SOV = { has_war_with = FRA } NOT = { has_global_flag = fall_of_paris_sov } }
+			news_event = { id = news.142 }
+		}
+		if = {
+			limit = { 15 = { is_controlled_by = SOV } 15 = { is_owned_by = GER } NOT = { has_global_flag = liberation_of_paris_sov } has_global_flag = fall_of_france }
+			news_event = { id = news.143 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 61 } }
+		if = {
+			limit = { 61 = { is_controlled_by = USA } 61 = { is_owned_by = GER } USA = { has_war_with = GER } NOT = { has_global_flag = fall_of_berlin_usa } }
+			news_event = { id = news.128 }
+		}
+		if = {
+			limit = { 61 = { is_controlled_by = ENG } 61 = { is_owned_by = GER } ENG = { has_war_with = GER } NOT = { has_global_flag = fall_of_berlin_eng } }
+			news_event = { id = news.129 }
+		}
+		if = {
+			limit = { 61 = { is_controlled_by = FRA } 61 = { is_owned_by = GER } FRA = { has_war_with = GER } NOT = { has_global_flag = fall_of_berlin_fra } }
+			news_event = { id = news.130 }
+		}
+		if = {
+			limit = { 61 = { is_controlled_by = POL } 61 = { is_owned_by = GER } POL = { has_war_with = GER } NOT = { has_global_flag = fall_of_berlin_pol } }
+			news_event = { id = news.131 }
+		}
+		if = {
+			limit = { 61 = { is_controlled_by = SOV } 61 = { is_owned_by = GER } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_berlin_sov } }
+			news_event = { id = news.140 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 113 } }
+		if = {
+			limit = { 113 = { is_controlled_by = ITA } 113 = { is_owned_by = ENG } ITA = { has_war_with = ENG } NOT = { has_global_flag = fall_of_gibraltar_ita } }
+			news_event = { id = news.116 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 120 } }
+		if = {
+			limit = { 120 = { is_controlled_by = SOV } 120 = { is_owned_by = GER } NOT = { has_global_flag = liberation_of_london_sov } has_global_flag = fall_of_london_ger }
+			news_event = { id = news.145 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 130 } }
+		if = {
+			limit = { 130 = { is_controlled_by = GER } 130 = { is_owned_by = SOV } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_sevastopol } }
+			news_event = { id = news.107 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 178 } }
+		if = {
+			limit = { 178 = { is_controlled_by = GER } 178 = { is_owned_by = SOV } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_leningrad } }
+			news_event = { id = news.103 }
+		}
+		if = {
+			limit = { 178 = { is_controlled_by = FIN } 178 = { is_owned_by = SOV } SOV = { has_war_with = FIN } NOT = { has_global_flag = fall_of_leningrad_fin } }
+			news_event = { id = news.147 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 185 } }
+		if = {
+			limit = { 185 = { is_controlled_by = GER } 185 = { is_owned_by = SOV } SOV = { has_government = communism } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_kiev } }
+			news_event = { id = news.104 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 200 } }
+		if = {
+			limit = { 200 = { is_controlled_by = GER } 200 = { is_owned_by = SOV } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_stalingrad } }
+			news_event = { id = news.105 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 202 } }
+		if = {
+			limit = { 202 = { is_controlled_by = GER } 202 = { is_owned_by = SOV } SOV = { has_war_with = GER } NOT = { has_global_flag = fall_of_moscow } }
+			news_event = { id = news.106 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 212 } }
+		if = {
+			limit = { 212 = { is_controlled_by = GER } 212 = { is_owned_by = SOV } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_baku } }
+			news_event = { id = news.108 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 259 } }
+		if = {
+			limit = { 259 = { is_controlled_by = USA } 259 = { is_owned_by = JAP } USA = { has_war_with = JAP } NOT = { has_global_flag = fall_of_tokyo_usa } }
+			news_event = { id = news.135 }
+		}
+		if = {
+			limit = { 259 = { is_controlled_by = SOV } 259 = { is_owned_by = JAP } SOV = { has_war_with = JAP } NOT = { has_global_flag = fall_of_tokyo_sov } }
+			news_event = { id = news.146 }
+		}
+		if = {
+			limit = { 259 = { is_controlled_by = CHI } 259 = { is_owned_by = JAP } JAP = { has_war_with = CHI } NOT = { has_global_flag = fall_of_tokyo_chi } }
+			news_event = { id = news.148 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 261 } }
+		if = {
+			limit = { 261 = { is_controlled_by = JAP } 261 = { is_owned_by = AST } JAP = { has_war_with = AST } NOT = { has_global_flag = fall_of_sydney } }
+			news_event = { id = news.119 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 282 } }
+		if = {
+			limit = { 282 = { is_controlled_by = JAP } 282 = { is_owned_by = ENG } JAP = { has_war_with = ENG } NOT = { has_global_flag = fall_of_hong_kong } }
+			news_event = { id = news.123 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 291 } }
+		if = {
+			limit = { 291 = { is_controlled_by = JAP } 291 = { is_owned_by = ENG } JAP = { has_war_with = ENG } NOT = { has_global_flag = fall_of_singapore } }
+			news_event = { id = news.117 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 298 } }
+		if = {
+			limit = { 298 = { is_controlled_by = GER } 298 = { is_owned_by = USA } GER = { has_war_with = USA } NOT = { has_global_flag = fall_of_new_york } }
+			news_event = { id = news.111 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 301 } }
+		if = {
+			limit = { 301 = { is_controlled_by = GER } 301 = { is_owned_by = USA } GER = { has_war_with = USA } NOT = { has_global_flag = fall_of_washington } }
+			news_event = { id = news.110 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 318 } }
+		if = {
+			limit = { 318 = { is_controlled_by = JAP } 318 = { is_owned_by = USA } JAP = { has_war_with = USA } NOT = { has_global_flag = fall_of_los_angeles } }
+			news_event = { id = news.120 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 348 } }
+		if = {
+			limit = { 348 = { is_controlled_by = JAP } 348 = { is_owned_by = SOV } JAP = { has_war_with = SOV } NOT = { has_global_flag = fall_of_vladivostok } }
+			news_event = { id = news.122 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 370 } }
+		if = {
+			limit = { 370 = { is_controlled_by = JAP } 370 = { is_owned_by = ENG } JAP = { has_war_with = ENG } NOT = { has_global_flag = fall_of_calcutta } }
+			news_event = { id = news.125 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 378 } }
+		if = {
+			limit = { 378 = { is_controlled_by = JAP } 378 = { is_owned_by = ENG } JAP = { has_war_with = ENG } NOT = { has_global_flag = fall_of_new_delhi } }
+			news_event = { id = news.126 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 385 } }
+		if = {
+			limit = { 385 = { is_controlled_by = GER } 385 = { is_owned_by = ENG } GER = { has_war_with = ENG } NOT = { has_global_flag = fall_of_cairo } }
+			news_event = { id = news.109 }
+		}
+		if = {
+			limit = { 385 = { is_controlled_by = ITA } 385 = { is_owned_by = ENG } ITA = { has_war_with = ENG } NOT = { has_global_flag = fall_of_cairo_ita } }
+			news_event = { id = news.113 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 504 } }
+		if = {
+			limit = { 504 = { is_controlled_by = JAP } 504 = { is_owned_by = CHI } JAP = { has_war_with = CHI } NOT = { has_global_flag = fall_of_nanjing } }
+			news_event = { id = news.121 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 513 } }
+		if = {
+			limit = { 513 = { is_controlled_by = JAP } 513 = { is_owned_by = USA } JAP = { has_war_with = USA } NOT = { has_global_flag = fall_of_pearl_harbor } }
+			news_event = { id = news.118 }
+		}
+	}
+	else_if = {
+		limit = { FROM.FROM = { state = 566 } }
+		if = {
+			limit = { 566 = { is_controlled_by = JAP } 566 = { is_owned_by = USA } JAP = { has_war_with = USA } NOT = { has_global_flag = fall_of_panama } }
+			news_event = { id = news.127 }
+		}
+	}
+}
+
+ORIGION_check_pacific_fall_events = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = OST_FRONT_FLAG }
+			NOT = { has_global_flag = NO_ASIA_FLAG }
+			JAP = { exists = yes }
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = fall_of_okinawa }
+				424 = { is_fully_controlled_by_allies = yes }
+			}
+			news_event = { id = origion.20 }
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = fall_of_iwojima }
+				529 = { is_fully_controlled_by_allies = yes }
+			}
+			news_event = { id = origion.21 }
+		}
+		if = {
+			limit = {
+				NOT = { has_global_flag = operation_downfall }
+				422 = { is_fully_controlled_by_allies = yes }
+				424 = { is_fully_controlled_by_allies = yes }
+				529 = { is_fully_controlled_by_allies = yes }
+			}
+			news_event = { id = origion.16 }
+		}
+	}
+}
+
+ORIGION_check_north_africa_fallen = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = north_africa_fallen_flag }
+			NOT = { has_global_flag = OST_FRONT_FLAG }
+			544 = { is_controlled_by_allies = yes }
+			387 = { is_controlled_by_allies = yes }
+			388 = { is_controlled_by_allies = yes }
+			546 = { is_controlled_by_allies = yes }
+			389 = { is_controlled_by_allies = yes }
+			390 = { is_controlled_by_allies = yes }
+			545 = { is_controlled_by_allies = yes }
+			397 = { is_controlled_by_allies = yes }
+			548 = { is_controlled_by_allies = yes }
+			787 = { is_controlled_by_allies = yes }
+			786 = { is_controlled_by_allies = yes }
+			785 = { is_controlled_by_allies = yes }
+			788 = { is_controlled_by_allies = yes }
+			391 = { is_controlled_by_allies = yes }
+			386 = { is_controlled_by_allies = yes }
+			744 = { is_controlled_by_allies = yes }
+			385 = { is_controlled_by_allies = yes }
+			392 = { is_controlled_by_allies = yes }
+			393 = { is_controlled_by_allies = yes }
+			394 = { is_controlled_by_allies = yes }
+			450 = { is_controlled_by_allies = yes }
+			449 = { is_controlled_by_allies = yes }
+			560 = { is_controlled_by_allies = yes }
+			653 = { is_controlled_by_allies = yes }
+			561 = { is_controlled_by_allies = yes }
+			558 = { is_controlled_by_allies = yes }
+			559 = { is_controlled_by_allies = yes }
+			266 = { is_controlled_by_allies = yes }
+			539 = { is_controlled_by_allies = yes }
+			395 = { is_controlled_by_allies = yes }
+			396 = { is_controlled_by_allies = yes }
+		}
+		news_event = { id = origion.2 }
+	}
+}
+
+ORIGION_check_usa_invasion_unlock = {
+	if = {
+		limit = {
+			NOT = { has_global_flag = NO_ASIA_FLAG }
+			NOT = { has_global_flag = OST_FRONT_FLAG }
+			NOT = { has_global_flag = usa_sea_invasion_unlocked }
+			JAP = {
+				exists = yes
+				controls_malaya = yes
+				controls_phi = yes
+				controls_hawai = yes
+			}
+		}
+		set_global_flag = usa_sea_invasion_unlocked
+		every_state = {
+			limit = {
+				OR = {
+					is_core_of = CAN
+					is_core_of = USA
+					state = 402
+					state = 286
+					state = 287
+					state = 566
+					state = 609
+				}
+			}
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_dm }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_dm scope = GER }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_dm scope = JAP }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_dm scope = ITA }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_dm scope = HUN }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_dm scope = ROM }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_dm scope = BUL }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_2_dm scope = ENG }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_2_dm scope = USA }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_2_dm scope = CAN }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_2_dm scope = RAJ }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_2_dm scope = SAF }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_2_dm scope = AST }
+			remove_dynamic_modifier = { modifier = sea_invasion_prohibited_USA_hidden_2_dm scope = FRA }
+		}
+	}
+}

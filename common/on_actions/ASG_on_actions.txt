@@ -27,25 +27,25 @@ on_actions = {
 					GLOBAL.ASG_light_yellow_curve_tag = ROM.id
 				}
 				set_variable = {
-					GLOBAL.ASG_bulgary_curve_tag = BUL.id
+					GLOBAL.ASG_Bulgary_curve_tag = BUL.id
 				}
 				set_variable = {
-					GLOBAL.ASG_hungary_curve_tag = HUN.id
+					GLOBAL.ASG_Hungary_curve_tag = HUN.id
 				}
 				set_variable = {
-					GLOBAL.ASG_canada_curve_tag = CAN.id
+					GLOBAL.ASG_Canada_curve_tag = CAN.id
 				}
 				set_variable = {
-					GLOBAL.ASG_australia_curve_tag = AST.id
+					GLOBAL.ASG_Australia_curve_tag = AST.id
 				}
 				set_variable = {
-					GLOBAL.ASG_saf_curve_tag = SAF.id
+					GLOBAL.ASG_SAF_curve_tag = SAF.id
 				}
 				set_variable = {
-					GLOBAL.ASG_raj_curve_tag = RAJ.id
+					GLOBAL.ASG_RAJ_curve_tag = RAJ.id
 				}
 				set_variable = {
-					GLOBAL.ASG_fin_curve_tag = FIN.id
+					GLOBAL.ASG_FIN_curve_tag = FIN.id
 				}
 				set_variable = {
 					GLOBAL.ASG_number_of_executed_ticks = 0
@@ -85,33 +85,47 @@ on_actions = {
 				}
 
 				set_variable = {
+					GLOBAL.ASG_military_plotted_tick = -1
+				}
+				set_variable = {
+					GLOBAL.ASG_manpower_plotted_tick = -1
+				}
+				set_variable = {
+					GLOBAL.ASG_casualties_plotted_tick = -1
+				}
+				set_variable = {
 					GLOBAL.ASG_graph_pixel_y_maximum_value_corrected_by_offset = GLOBAL.ASG_graph_pixel_y_maximum_value
 				}
 				add_to_variable = {
-					GLOBAL.ASG_graph_pixel_y_maximum_value_corrected_by_offset = ASG_graph_pixel_y_offset_value
+					GLOBAL.ASG_graph_pixel_y_maximum_value_corrected_by_offset = GLOBAL.ASG_graph_pixel_y_offset_value
 				}
 				set_variable = {
 					GLOBAL.ASG_graph_pixel_y_minimum_value_corrected_by_offset = GLOBAL.ASG_graph_pixel_y_minimum_value
 				}
 				add_to_variable = {
-					GLOBAL.ASG_graph_pixel_y_minimum_value_corrected_by_offset = ASG_graph_pixel_y_offset_value
+					GLOBAL.ASG_graph_pixel_y_minimum_value_corrected_by_offset = GLOBAL.ASG_graph_pixel_y_offset_value
 				}
 				ASG_stats_update = yes
-				#military
-				ASG_calculate_initial_graph_point_military = yes
-				#manpower
-				ASG_calculate_initial_graph_point_manpower = yes
-				#casualties
-				ASG_calculate_initial_graph_point_casualties = yes
 			}
 		}
 	}
 	on_monthly_GER = {
 		effect = {
-			ASG_graphs_replot = yes
 			ASG_stats_update = yes
 			add_to_variable = {
 				GLOBAL.ASG_number_of_executed_ticks = 1
+			}
+			if = {
+				limit = { any_country = { is_ai = no has_country_flag = open_military_line_graph_gui } }
+				ASG_replot_military_graph = yes
+			}
+			if = {
+				limit = { any_country = { is_ai = no has_country_flag = open_manpower_line_graph_gui } }
+				ASG_replot_manpower_graph = yes
+			}
+			if = {
+				limit = { any_country = { is_ai = no has_country_flag = open_casualties_line_graph_gui } }
+				ASG_replot_casualties_graph = yes
 			}
 		}
 	}

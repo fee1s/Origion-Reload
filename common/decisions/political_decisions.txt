@@ -9,7 +9,6 @@ political_actions = {
                 original_tag = USA
                 original_tag = FRA
                 original_tag = CAN
-                original_tag = TUR
             }
         }
 
@@ -37,10 +36,6 @@ political_actions = {
             OR = {
                 GER = { has_government = ROOT }
                 AND = {
-                    country_exists = WGR
-                    WGR = { has_government = ROOT }
-                }
-                AND = {
                     country_exists = DDR
                     DDR = { has_government = ROOT }
                 }
@@ -67,7 +62,6 @@ political_actions = {
                 original_tag = USA
                 original_tag = FRA
                 original_tag = CAN
-                original_tag = TUR
             }
 		}
 
@@ -290,13 +284,6 @@ political_actions = {
 					has_dlc = "Battle for the Bosporus"	
 				}
 				NOT = { original_tag = GRE }
-			}
-			IF = {
-				limit = {
-					# TODO JA, change to the correct dlc target
-					has_dlc = "Arms Against Tyranny"
-				}
-				NOT = { original_tag = CHL }
 			}
 		}
 

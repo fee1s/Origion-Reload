@@ -1,7 +1,7 @@
-NDefines.NGame.GAME_SPEED_SECONDS = { 1000.0, 0.24, 0.2, 0.07, 0.0 } -- was { 2.0, 0.5, 0.2, 0.1, 0.0 } game speeds for each level. Must be 5 entries with last one 0 for unbound, 24.09.26 - { 1000.0, 0.25, 0.2, 0.07, 0.0 } -> { 1000.0, 0.24, 0.2, 0.07, 0.0 }
+NDefines.NGame.GAME_SPEED_SECONDS = { 1000.0, 0.22, 0.2, 0.07, 0.0 } -- was { 2.0, 0.5, 0.2, 0.1, 0.0 } game speeds for each level. Must be 5 entries with last one 0 for unbound, 24.09.26 - { 1000.0, 0.24, 0.2, 0.07, 0.0 }, 20.12.26 - { 1000.0, 0.22, 0.2, 0.07, 0.0 }
 NDefines.NGame.LAG_DAYS_FOR_LOWER_SPEED = 100;
 NDefines.NGame.LAG_DAYS_FOR_PAUSE = 30;
-NDefines.NGame.COMBAT_LOG_MAX_MONTHS = 12 -- WAS 48 | drastically cuts down on save file sizes after WW2 starts and well into barbarossa
+NDefines.NGame.COMBAT_LOG_MAX_MONTHS = 3 -- WAS 48 | drastically cuts down on save file sizes after WW2 starts and well into barbarossa
 NDefines.NGame.MESSAGE_TIMEOUT_DAYS = 14 -- WAS 60 	| less messages lying around at the top of your screen
 NDefines.NGame.MISSION_REMOVE_FROM_INTERFACE_DEFAULT = 3 -- Default days before a mission is removed from the interface after having failed or completed
 
@@ -47,7 +47,6 @@ NDefines.NCountry.SPECIAL_FORCES_CAP_MIN = 100000; -- Нет лимита спе
 
 NDefines.NCountry.BASE_MOBILIZATION_SPEED = 0.02 -- Скорость мобилизации
 
-NDefines.NDeployment.BASE_DEPLOYMENT_TRAINING = 0; -- Модификатор треньки (меньше - меньше опыта)
 NDefines.NMilitary.UNIT_EXPERIENCE_PER_TRAINING_DAY = 0 -- Бафф треньки (По умолчанию - 0.0015)
 
 NDefines.NMilitary.UNIT_EXPERIENCE_PER_COMBAT_HOUR = 0.00015; -- Опыт дивизии, получаемый за один час боев
@@ -66,6 +65,7 @@ NDefines.NMilitary.ARMY_LEADER_XP_GAIN_PER_UNIT_IN_COMBAT = 0.00
 
 NDefines.NMilitary.UNIT_LEADER_MODIFIER_COOLDOWN_ON_GROUP_CHANGE = 0 -- Скорость перевода генерала в другую армию
 NDefines.NMilitary.UNIT_LEADER_ASSIGN_TRAIT_COST = 0 -- Cтоимость трейтов генералов
+NDefines.NMilitary.GENERATE_AI_DIV_COMMAND_HISTORY_ENTRIES = false
 
 NDefines.NMilitary.SHORE_BOMBARDMENT_COLLATERAL_DAMAGE_MULTIPLIER = 40.0 -- Флот ломает укрепления (ТЕСТОВЫЙ ДЕФАЙН 1.17!)
 NDefines.NMilitary.SHORE_BOMBARDMENT_COLLATERAL_DAMAGE_CRIT_CHANCE_FACTOR = 0.0025
@@ -186,8 +186,7 @@ NDefines.NMilitary.ANTI_AIR_ATTACK_TO_AMOUNT = 0.0001 -- шанс попадан
 NDefines.NAir.AIR_DEPLOYMENT_DAYS = 0 -- Моментальная развертка авиа-крыльев
 NDefines.NAir.AIR_WING_FLIGHT_SPEED_MULT = 5.0 -- Скорость перелета авиа-крыльев между филдами (увеличено, ванила - 0.02)
 
-NDefines.NAir.AIR_WING_ATTACK_LOGISTICS_RAILWAY_DAMAGE_SPILL_FACTOR = 0 
-NDefines.NAir.AIR_WING_ATTACK_LOGISTICS_RAILWAY_DAMAGE_SPILL_FACTOR	= 0
+NDefines.NAir.AIR_WING_ATTACK_LOGISTICS_RAILWAY_DAMAGE_SPILL_FACTOR = 0
 
 NDefines.NAir.AIR_WING_ATTACK_LOGISTICS_INFRA_DAMAGE_SPILL_FACTOR	= 0
 NDefines.NAir.AIR_WING_ATTACK_LOGISTICS_TRAIN_DAMAGE_FACTOR = 0 
@@ -203,7 +202,7 @@ NDefines.NAir.ESCORT_FACTOR = 3 -- (2 -> 3) to make sure that escorted planes ar
 
 NDefines.NAir.DISRUPTION_DEFENCE_SPEED_FACTOR = 170
 
-NDefines.NMilitary.ANTI_AIR_ATTACK_TO_DAMAGE_REDUCTION_FACTOR = 1.0 -- возвращение к стандартному значению
+NDefines.NAir.ANTI_AIR_ATTACK_TO_DAMAGE_REDUCTION_FACTOR = 1.0 -- возвращение к стандартному значению
 
 -- Единственный лвл обученности у авиации
 
@@ -242,8 +241,6 @@ NDefines.NMilitary.MAX_NAVY_EXPERIENCE = 9999;
 NDefines.NMilitary.MAX_AIR_EXPERIENCE  = 9999;
 
 NDefines.NMilitary.ENCIRCLED_DISBAND_MANPOWER_FACTOR = 0;
-
-NDefines.NMilitary.DEPLOY_TRAINING_MAX_LEVEL = 2;
 
 NDefines.NMilitary.TRAINING_EXPERIENCE_SCALE = 105.0 -- Скорость развертки дивизий, ванила 62
 
@@ -453,6 +450,9 @@ NDefines.NNavy.SUPPORT_SHIP_RECOVERY_BASE_STRENGTH_FACTOR = 0.00 -- Корабл
 NDefines.NNavy.NAVAL_INVASION_PREPARE_DAYS = 7 -- Возвращаемся к старому значению (1.17 -> 1.16.10)
 NDefines.NNavy.NAVAL_INVASION_PLAN_CAP = 0 -- Стартовое доступное количество стрелочек-дропов
 NDefines.NNavy.BASE_NAVAL_INVASION_DIVISION_CAP = 999 -- Стартовое доступное количество дивизий на один дроп
+NDefines.NNavy.NAVAL_COMBAT_RESULT_TIMEOUT_YEARS = 1
+NDefines.NNavy.CONVOY_LOSS_HISTORY_TIMEOUT_MONTHS = 12
+NDefines.NNavy.NAVAL_ACCIDENTS_DAYS_TO_LIVE = 1
 
 -- Продакшен и постройки
 
@@ -490,10 +490,8 @@ NDefines.NProduction.POWERED_FACTORY_SPEED_NAV = 2.5
 
 -- Дипломатия
 
-NDefines.NDiplomacy.PEACE_SCORE_PER_PASS = 1.0
 NDefines.NDiplomacy.DIPLOMACY_HOURS_BETWEEN_REQUESTS = 12
 NDefines.NDiplomacy.GUARANTEE_COST = 25
-NDefines.NDiplomacy.PEACE_SCORE_PER_PASS = 2.0
 NDefines.NDiplomacy.TRUCE_PERIOD_AFTER_KICKING_FROM_FACTION = 0
 NDefines.NDiplomacy.NUM_DAYS_TO_ENABLE_KICKING_NEW_MEMBERS_OF_FACTION = 0
 NDefines.NDiplomacy.NUM_DAYS_TO_ENABLE_REINVITE_KICKED_NATIONS = 0
@@ -515,16 +513,16 @@ NDefines.NFactions.FACTION_DOCTRINE_SHARING_UNLOCK_COST = 9999
 
 -- Автономия марионеток
 
-NDefines.NCountry.RESOURCE_SENT_AUTONOMY_DAILY_FACTOR = 0
-NDefines.NCountry.LL_TO_OVERLORD_AUTONOMY_DAILY_FACTOR = 0
-NDefines.NCountry.AUTONOMY_FREEDOM_FROM_CAPITULATE = 0
-NDefines.NCountry.ATTACHE_TO_OVERLORD_EFFECT = 0
-NDefines.NCountry.ATTACHE_TO_SUBJECT_EFFECT = 0
-NDefines.NCountry.MASTER_BUILD_AUTONOMY_FACTOR = 0
+NDefines.NDiplomacy.RESOURCE_SENT_AUTONOMY_DAILY_FACTOR = 0
+NDefines.NDiplomacy.LL_TO_OVERLORD_AUTONOMY_DAILY_FACTOR = 0
+NDefines.NDiplomacy.AUTONOMY_FREEDOM_FROM_CAPITULATE = 0
+NDefines.NDiplomacy.ATTACHE_TO_OVERLORD_EFFECT = 0
+NDefines.NDiplomacy.ATTACHE_TO_SUBJECT_EFFECT = 0
+NDefines.NDiplomacy.MASTER_BUILD_AUTONOMY_FACTOR = 0
 
-NDefines.NCountry.AUTONOMY_LEVEL_CHANGE_PP_FREE = 9999
-NDefines.NCountry.AUTONOMY_LEVEL_CHANGE_PP_ANNEX = 9999
-NDefines.NCountry.AUTONOMY_LEVEL_CHANGE_PP_COST_BASE = 9999
+NDefines.NDiplomacy.AUTONOMY_LEVEL_CHANGE_PP_FREE = 9999
+NDefines.NDiplomacy.AUTONOMY_LEVEL_CHANGE_PP_ANNEX = 9999
+NDefines.NDiplomacy.AUTONOMY_LEVEL_CHANGE_PP_COST_BASE = 9999
 
 -- иишник
 
@@ -534,6 +532,25 @@ NDefines.NAI.DIPLOMACY_ACCEPT_ATTACHE_OPINION_PENALTY = 0
 NDefines.NAI.GIVE_STATE_CONTROL_MIN_CONTROLLED = 0
 NDefines.NAI.GIVE_STATE_CONTROL_MIN_CONTROL_DIFF = 0
 NDefines.NAI.EQUIPMENT_MARKET_UPDATE_FREQUENCY_DAYS = 9999
+NDefines.NAI.AI_UPDATE_ROLES_FREQUENCY_HOURS = 9999
+NDefines.NAI.AI_NAVAL_GOALS_UPDATE_FREQUENCY_DAYS = 9999
+NDefines.NAI.AI_CONVOY_COUNT_CACHE_REBUILD_INTERVAL_HOURS = 9999
+NDefines.NAI.UPDATE_SUPPLY_BOTTLENECKS_FREQUENCY_HOURS = 9999
+NDefines.NAI.UPDATE_SUPPLY_MOTORIZATION_FREQUENCY_HOURS = 9999
+NDefines.NAI.AIFC_UPDATE_FREQUENCY_DAYS = 9999
+NDefines.NAI.AIFC_UNIT_NUDGE_FREQUENCY_DAYS = 9999
+NDefines.NAI.DAYS_BETWEEN_CHECK_BEST_DOCTRINE = 9999
+NDefines.NAI.DAYS_BETWEEN_CHECK_BEST_TEMPLATE = 9999
+NDefines.NAI.DAYS_BETWEEN_CHECK_BEST_EQUIPMENT = 9999
+NDefines.NAI.RESEARCH_DAYS_BETWEEN_WEIGHT_UPDATE = 9999
+NDefines.NAI.DAYS_BETWEEN_AIR_PRIORITIES_UPDATE = 9999
+NDefines.NAI.RAIDS_CREATE_FREQUENCY_DAYS = 9999
+NDefines.NAI.CONVOY_RAIDING_TARGET_RECALC_DAYS = 9999
+NDefines.NAI.STRIKE_FORCE_TARGET_RECALC_DAYS = 9999
+NDefines.NAI.AI_OBJECTIVE_DEFAULT_TARGET_RECALC_DAYS = 9999
+NDefines.NAI.HOURS_BETWEEN_ENCIRCLEMENT_DISCOVERY = 9999
+NDefines.NAI.REMOVE_OBSOLETE_TEMPLATE_DAYS = -1
+NDefines.NAI.MAX_PORT_STRIKE_HISTORY_TO_REMEMBER = 1000
 
 -- Сисирион графикс
 
@@ -545,7 +562,6 @@ NDefines_Graphics.NGraphics.MAP_ICONS_STATE_GROUP_CAM_DISTANCE = 325.0		--group 
 NDefines_Graphics.NGraphics.MAP_ICONS_STRATEGIC_GROUP_CAM_DISTANCE = 400		--group units into air regions
 NDefines_Graphics.NGraphics.MAP_ICONS_STRATEGIC_AREA_HUGE = 220					--size limit for air region grouping
 NDefines_Graphics.NGraphics.MAP_ICONS_STATE_HUGE = 100							--size limit for state grouping
-NDefines_Graphics.NGraphics.MAPICON_GROUP_STRATEGIC_SIZE = 1000
 NDefines_Graphics.NGraphics.MAP_ICONS_GROUP_SPLIT_SELECTED_LIMIT = 10
 NDefines_Graphics.NGraphics.MAP_ICONS_COARSE_COUNTRY_GROUPING_DISTANCE = 200
 NDefines_Graphics.NGraphics.MAP_ICONS_COARSE_COUNTRY_GROUPING_DISTANCE_STRATEGIC = 0
@@ -580,10 +596,11 @@ NDefines_Graphics.NGraphics.RESISTANCE_COLOR_GOOD = {0.0, 0.65, 0, 1}
 NDefines_Graphics.NGraphics.RESISTANCE_COLOR_AVERAGE = {0.65, 0.65, 0, 1}
 NDefines_Graphics.NGraphics.RESISTANCE_COLOR_BAD = {0.65, 0, 0, 1}
 	
-NDefines_Graphics.NGraphics.STRATEGIC_NAVY_COLOR_MISSION = {0.65, 0.65, 0.0, 1}
 NDefines_Graphics.NGraphics.STRATEGIC_NAVY_COLOR_NEUTRAL = {130.0/255, 130.0/255, 130.0/255, 1}
 
 NDefines_Graphics.NGraphics.ROOT_FRONT_OFFSET = 2
+NDefines_Graphics.NGraphics.COUNTRY_FLAG_MEDIUM_TEX_MAX_SIZE = 256
+NDefines_Graphics.NGraphics.COUNTRY_FLAG_SMALL_TEX_MAX_SIZE = 64
 
 -- Агенство и комплаенс (нож)
 
@@ -591,10 +608,7 @@ NDefines.NOperatives.AGENCY_CREATION_DAYS = 30
 NDefines.NOperatives.AGENCY_UPGRADE_DAYS = 30
 NDefines.NOperatives.AGENCY_CREATION_FACTORIES = 9999
 
-NDefines.NCountry.surrender_limit_reduction_per_collaboration = 0.3 -- Лимит капитуляции из-за коллабы (используется Гермой над Совком, т.к со старта вписана коллаба)
-
 NDefines.NIntel.ARMY_INTEL_COMBAT_BONUS_MAX_BONUS = 0.0
-NDefines.NIntel.NAVAL_SUPREMACY_INTEL_LOW = 0.0
 
 NDefines.NResistance.RESISTANCE_TARGET_MODIFIER_POP_LOW = 0.0
 NDefines.NResistance.RESISTANCE_TARGET_MODIFIER_POP_VERY_LOW = 0.0
@@ -619,8 +633,6 @@ NDefines.NResistance.COMPLIANCE_GROWTH_BASE = 20.0
 NDefines.NResistance.COMPLIANCE_GROWTH_MIN = 0.0
 NDefines.NResistance.COMPLIANCE_GROWTH_MAX = 100.0
 
-	
-NDefines.NResistance.INITIAL_STATE_RESISTANCE = 0
 NDefines.NResistance.RESISTANCE_TARGET_MODIFIER_HAS_CLAIM = 0
 
 NDefines.NResistance.RESISTANCE_TARGET_MODIFIER_PER_STABILITY_LOSS = 0
@@ -639,9 +651,6 @@ NDefines.NResistance.RESISTANCE_TARGET_MODIFIER_OCCUPIED_CAPITULATED = 0.0
 NDefines.NResistance.RESISTANCE_TARGET_MODIFIER_OCCUPIED_IS_EXILE_MIN = 0.0
 NDefines.NResistance.RESISTANCE_TARGET_MODIFIER_OCCUPIED_IS_EXILE_MAX = 0.0
 
-NDefines.NCountry.RESISTANCE_STRENGTH_FROM_VP = 0.00
-NDefines.NCountry.RESISTANCE_STRENGTH_FROM_UNIT = 0.0 
-
 NDefines.NResistance.GARRISON_LOG_MAX_MONTHS = 0
 
 NDefines.NTechnology.BASE_TECH_COST = 100
@@ -655,3 +664,4 @@ NDefines.NRaids.RAID_MEDIUM_RISK_SETTING_SUCCESS_MODIFIER = 0
 NDefines.NRaids.RAID_HIGH_RISK_SETTING_SUCCESS_MODIFIER = 0
 
 NDefines.NRaids.NUCLEAR_BOMB_MIN_DAMAGE_PERCENT = 0.5 -- Минимальный урон по юнитам от атомной бомбы, увеличено с ванильного 0.1
+NDefines.NRaids.MAX_STATE_TARGETS_TO_EVALUATE_PER_HOUR = 10

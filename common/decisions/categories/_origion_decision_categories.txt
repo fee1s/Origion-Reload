@@ -11,12 +11,21 @@ origion_rerol_dec_cat = {
 	}
 }
 Origion_fast_templates = { #авто-шаблоны сисикал
+	allowed = {
+		ORIGION_is_playable_country = yes
+	}
+	visible = {
+		is_ai = no
+	}
 }
 Epsilon_decions = {
 	icon =  generic_propaganda
 
 	allowed = {
-		
+		OR = {
+			ORIGION_is_playable_country = yes
+			original_tag = COL
+		}
 	}
 }
 axis_dec_cat = {

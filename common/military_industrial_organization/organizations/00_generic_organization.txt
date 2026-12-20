@@ -20,17 +20,77 @@ axis_tank_organization = {
 		name = generic_mio_initial_trait_standardized_production
 	}
 	
-	equipment_type = { armor }
-	research_categories = { mio_cat_tech_light_armor_and_modules mio_cat_tech_medium_armor_and_modules mio_cat_tech_heavy_armor_and_modules }
-
-	tree_header_text = {
-		text = mio_header_tank_construction_medium
-		x = 3
+	equipment_type = {
+		armor
+		motorized_equipment
+		mechanized_equipment
+		amphibious_mechanized_equipment
+	}
+	research_categories = {
+		mio_cat_tech_light_armor_and_modules
+		mio_cat_tech_medium_armor_and_modules
+		mio_cat_tech_heavy_armor_and_modules
+		motorized_equipment
+		cat_mechanized_equipment
 	}
 
 	tree_header_text = {
-		text = mio_header_tank_construction_heavy
+		text = mio_header_mechanized
+		x = 1
+	}
+
+	tree_header_text = {
+		text = mio_header_tank_construction
+		x = 4
+	}
+
+	tree_header_text = {
+		text = mio_header_production
 		x = 7
+	}
+
+	trait = {
+		token = generic_mio_trait_open_chassi
+		name = generic_mio_trait_open_chassi
+		icon = GFX_generic_mio_department_icon_mechanized_production
+
+		position = { x=1 y=0 }
+		limit_to_equipment_type = { mechanized_equipment amphibious_mechanized_equipment }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_bulletproof_panels
+		name = generic_mio_trait_bulletproof_panels
+		icon = GFX_generic_mio_trait_icon_hardness
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_open_chassi
+		all_parents = { generic_mio_trait_open_chassi }
+		limit_to_equipment_type = { mechanized_equipment amphibious_mechanized_equipment }
+
+		equipment_bonus = {
+			hardness = 0.05
+			defense = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_light_flame_projectors
+		name = generic_mio_trait_light_flame_projectors
+		icon = GFX_generic_mio_trait_icon_breakthrough
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_bulletproof_panels
+		all_parents = { generic_mio_trait_bulletproof_panels }
+		limit_to_equipment_type = { mechanized_equipment amphibious_mechanized_equipment }
+
+		equipment_bonus = {
+			breakthrough = 0.05
+		}
 	}
 
 	trait = {
@@ -38,41 +98,55 @@ axis_tank_organization = {
 		name = generic_mio_trait_simplified_suspension
 		icon = GFX_generic_mio_trait_icon_reliability
 
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
-		
+		position = { x=3 y=0 }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			reliability = 0.05
 			maximum_speed = 0.05
 		}
 	}
-	
+
 	trait = {
 		token = generic_mio_trait_crew_ergonomics
 		name = generic_mio_trait_crew_ergonomics
 		icon = GFX_generic_mio_trait_icon_maximum_speed
 
 		position = { x=2 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_simplified_suspension
-		
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			maximum_speed = 0.02
 			defense = 0.02
 		}
 	}
-	
+
+	trait = {
+		token = generic_mio_trait_improved_engine_output
+		name = generic_mio_trait_improved_engine_output
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_simplified_suspension
+		all_parents = { generic_mio_trait_simplified_suspension generic_mio_trait_crew_ergonomics }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
+		equipment_bonus = {
+			maximum_speed = 0.03
+			fuel_consumption = -0.05
+		}
+	}
+
 	trait = {
 		token = generic_mio_trait_improved_tracks
 		name = generic_mio_trait_improved_tracks
 		icon = GFX_generic_mio_trait_icon_maximum_speed
 
-		
 		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_simplified_suspension
-		
 		any_parent = { generic_mio_trait_simplified_suspension }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
 
 		equipment_bonus = {
 			reliability = 0.05
@@ -84,46 +158,28 @@ axis_tank_organization = {
 		token = generic_mio_trait_command_upgrades
 		name = generic_mio_trait_command_upgrades
 		icon = GFX_generic_mio_trait_icon_breakthrough
-		
+
 		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_crew_ergonomics
-		
 		any_parent = { generic_mio_trait_crew_ergonomics }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
 
 		equipment_bonus = {
-		    defense = 0.02
+			defense = 0.02
 			breakthrough = 0.05
-		}
-	}
-	
-	trait = {
-		token = generic_mio_trait_standardized_components
-		name = generic_mio_trait_standardized_components
-		icon = GFX_generic_mio_department_icon_tank_general_line_efficiency
-		
-		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
-		relative_position_id = generic_mio_trait_simplified_suspension
-		
-		all_parents = { generic_mio_trait_simplified_suspension generic_mio_trait_crew_ergonomics }
-
-		production_bonus = {
-			production_efficiency_gain_factor = 0.15
-			production_resource_need_factor = -0.15
 		}
 	}
 
 	trait = {
 		token = generic_mio_trait_long_barreled_guns
 		name = generic_mio_trait_long_barreled_guns
-		icon = GFX_generic_mio_trait_icon_ap_attack
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
 
 		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
-		relative_position_id = generic_mio_trait_standardized_components
-		
-		all_parents = { generic_mio_trait_improved_tracks generic_mio_trait_standardized_components generic_mio_trait_command_upgrades }
+		relative_position_id = generic_mio_trait_improved_engine_output
+		all_parents = { generic_mio_trait_improved_tracks generic_mio_trait_improved_engine_output generic_mio_trait_command_upgrades }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			ap_attack = 0.05
 			hard_attack = 0.05
@@ -135,15 +191,13 @@ axis_tank_organization = {
 		token = generic_mio_trait_anti_tank_specialization
 		name = generic_mio_trait_anti_tank_specialization
 		icon = GFX_generic_mio_trait_icon_hard_attack
-		
+
 		position = { x=-1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_long_barreled_guns
-		
 		any_parent = { generic_mio_trait_long_barreled_guns }
-		
 		mutually_exclusive = { generic_mio_trait_infantry_support_tanks }
-		
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			hard_attack = 0.1
 			hardness = 0.05
@@ -154,173 +208,75 @@ axis_tank_organization = {
 		token = generic_mio_trait_infantry_support_tanks
 		name = generic_mio_trait_infantry_support_tanks
 		icon = GFX_generic_mio_trait_icon_soft_attack
-		
+
 		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_long_barreled_guns
-		
 		any_parent = { generic_mio_trait_long_barreled_guns }
-		
 		mutually_exclusive = { generic_mio_trait_anti_tank_specialization }
-		
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			soft_attack = 0.1
 			breakthrough = 0.05
 		}
 	}
-	
-	trait = {
-		token = generic_mio_trait_wide_tracks
-		name = generic_mio_trait_wide_tracks
-		icon = GFX_generic_mio_trait_icon_reliability
-
-		position = { x=5 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		
-		equipment_bonus = {
-			reliability = 0.05
-		}
-	}
 
 	trait = {
-		token = generic_mio_trait_fire_extinguishers
-		name = generic_mio_trait_fire_extinguishers
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_quality
+		token = generic_mio_trait_standardized_components
+		name = generic_mio_trait_standardized_components
+		icon = GFX_generic_mio_department_icon_tank_general
 
-		position = { x=0 y=4 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_wide_tracks
+		position = { x=7 y=0 }
 
-		all_parents = { generic_mio_trait_wide_tracks }
-		
-		equipment_bonus = {
-			reliability = 0.05
-			breakthrough = 0.02
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_one_piece_hull_side_coverings
-		name = generic_mio_trait_one_piece_hull_side_coverings
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_technology
-
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_wide_tracks
-		
-		production_bonus = {
-			production_efficiency_cap_factor = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_simplified_transmission_system
-		name = generic_mio_trait_simplified_transmission_system
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_line_efficiency
-
-		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_wide_tracks
-		
 		available = { has_mio_size > 4 }
 
-		all_parents = { generic_mio_trait_wide_tracks generic_mio_trait_one_piece_hull_side_coverings }
-	
-		production_bonus = {
-			production_efficiency_gain_factor = 0.1
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.1
 		}
 	}
 
 	trait = {
-		token = generic_mio_trait_sloping_armor
-		name = generic_mio_trait_sloping_armor
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-
-		position = { x=0 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_one_piece_hull_side_coverings
-
-		all_parents = { generic_mio_trait_one_piece_hull_side_coverings }
-		
-		equipment_bonus = {
-			armor_value = 0.05
-			breakthrough = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_improved_crew_ergonomics
-		name = generic_mio_trait_improved_crew_ergonomics
-		icon = GFX_generic_mio_trait_icon_breakthrough
+		token = generic_mio_trait_locally_sourced_alloys
+		name = generic_mio_trait_locally_sourced_alloys
+		icon = GFX_generic_mio_department_icon_tank_general_materials
 
 		position = { x=-1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_sloping_armor
+		relative_position_id = generic_mio_trait_standardized_components
+		all_parents = { generic_mio_trait_standardized_components }
+		limit_to_equipment_type = { armor }
 
-		all_parents = { generic_mio_trait_sloping_armor }
-
-		mutually_exclusive = { generic_mio_trait_reinforced_construction }
-		
-		equipment_bonus = {
-			breakthrough = 0.05
-			reliability = 0.05
+		production_bonus = {
+			production_resource_need_factor = -0.15
 		}
 	}
 
 	trait = {
-		token = generic_mio_trait_reinforced_construction
-		name = generic_mio_trait_reinforced_construction
-		icon = GFX_generic_mio_trait_icon_armor_value
+		token = generic_mio_trait_armor_steel_working
+		name = generic_mio_trait_armor_steel_working
+		icon = GFX_generic_mio_department_icon_tank_general_line_efficiency
 
 		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_sloping_armor
+		relative_position_id = generic_mio_trait_standardized_components
+		all_parents = { generic_mio_trait_standardized_components }
+		limit_to_equipment_type = { armor }
 
-		all_parents = { generic_mio_trait_sloping_armor }
-
-		mutually_exclusive = { generic_mio_trait_improved_crew_ergonomics }
-		
-		equipment_bonus = {
-			hardness = 0.05
-			reliability = -0.1
+		production_bonus = {
+			production_efficiency_gain_factor = 0.15
 		}
 	}
 
 	trait = {
-		token = generic_mio_trait_high_explosive_shells
-		name = generic_mio_trait_high_explosive_shells
-		icon = GFX_generic_mio_department_icon_tank_general_weapons
+		token = generic_mio_trait_multi_plant_cooperation
+		name = generic_mio_trait_multi_plant_cooperation
+		icon = GFX_generic_mio_department_icon_tank_general_quality
 
 		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_improved_crew_ergonomics
+		relative_position_id = generic_mio_trait_standardized_components
+		all_parents = { generic_mio_trait_standardized_components }
+		limit_to_equipment_type = { armor }
 
-		any_parent = { generic_mio_trait_reinforced_construction generic_mio_trait_improved_crew_ergonomics }
-
-		mutually_exclusive = { generic_mio_trait_apcr_hvap_shells }
-		
-		equipment_bonus = {
-			soft_attack = 0.05
-			breakthrough = 0.03
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_apcr_hvap_shells
-		name = generic_mio_trait_apcr_hvap_shells
-		icon = GFX_generic_mio_trait_icon_ap_attack
-
-		position = { x=2 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_improved_crew_ergonomics
-
-		any_parent = { generic_mio_trait_reinforced_construction generic_mio_trait_improved_crew_ergonomics }
-
-		mutually_exclusive = { generic_mio_trait_high_explosive_shells }
-		
-		equipment_bonus = {
-			hardness = 0.03
-			hard_attack = 0.05
+		production_bonus = {
+			production_capacity_factor = 0.05
 		}
 	}
 }
@@ -336,17 +292,77 @@ allied_tank_organization = {
 		name = generic_mio_initial_trait_standardized_production
 	}
 
-	equipment_type = { armor }
-	research_categories = { mio_cat_tech_light_armor_and_modules mio_cat_tech_medium_armor_and_modules mio_cat_tech_heavy_armor_and_modules }
-
-	tree_header_text = {
-		text = mio_header_tank_construction_medium
-		x = 3
+	equipment_type = {
+		armor
+		motorized_equipment
+		mechanized_equipment
+		amphibious_mechanized_equipment
+	}
+	research_categories = {
+		mio_cat_tech_light_armor_and_modules
+		mio_cat_tech_medium_armor_and_modules
+		mio_cat_tech_heavy_armor_and_modules
+		motorized_equipment
+		cat_mechanized_equipment
 	}
 
 	tree_header_text = {
-		text = mio_header_tank_construction_heavy
+		text = mio_header_mechanized
+		x = 1
+	}
+
+	tree_header_text = {
+		text = mio_header_tank_construction
+		x = 4
+	}
+
+	tree_header_text = {
+		text = mio_header_production
 		x = 7
+	}
+
+	trait = {
+		token = generic_mio_trait_open_chassi
+		name = generic_mio_trait_open_chassi
+		icon = GFX_generic_mio_department_icon_mechanized_production
+
+		position = { x=1 y=0 }
+		limit_to_equipment_type = { mechanized_equipment amphibious_mechanized_equipment }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_bulletproof_panels
+		name = generic_mio_trait_bulletproof_panels
+		icon = GFX_generic_mio_trait_icon_hardness
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_open_chassi
+		all_parents = { generic_mio_trait_open_chassi }
+		limit_to_equipment_type = { mechanized_equipment amphibious_mechanized_equipment }
+
+		equipment_bonus = {
+			hardness = 0.05
+			defense = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_light_flame_projectors
+		name = generic_mio_trait_light_flame_projectors
+		icon = GFX_generic_mio_trait_icon_breakthrough
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_bulletproof_panels
+		all_parents = { generic_mio_trait_bulletproof_panels }
+		limit_to_equipment_type = { mechanized_equipment amphibious_mechanized_equipment }
+
+		equipment_bonus = {
+			breakthrough = 0.05
+		}
 	}
 
 	trait = {
@@ -354,40 +370,54 @@ allied_tank_organization = {
 		name = generic_mio_trait_simplified_suspension
 		icon = GFX_generic_mio_trait_icon_reliability
 
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
-		
+		position = { x=3 y=0 }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			reliability = 0.05
 		}
 	}
-	
+
 	trait = {
 		token = generic_mio_trait_crew_ergonomics
 		name = generic_mio_trait_crew_ergonomics
 		icon = GFX_generic_mio_trait_icon_maximum_speed
 
 		position = { x=2 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_simplified_suspension
-		
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			maximum_speed = 0.02
 			defense = 0.02
 		}
 	}
-	
+
+	trait = {
+		token = generic_mio_trait_improved_engine_output
+		name = generic_mio_trait_improved_engine_output
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_simplified_suspension
+		all_parents = { generic_mio_trait_simplified_suspension generic_mio_trait_crew_ergonomics }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
+		equipment_bonus = {
+			maximum_speed = 0.03
+			fuel_consumption = -0.05
+		}
+	}
+
 	trait = {
 		token = generic_mio_trait_improved_tracks
 		name = generic_mio_trait_improved_tracks
 		icon = GFX_generic_mio_trait_icon_maximum_speed
 
-		
 		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_simplified_suspension
-		
 		any_parent = { generic_mio_trait_simplified_suspension }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
 
 		equipment_bonus = {
 			reliability = 0.05
@@ -399,46 +429,28 @@ allied_tank_organization = {
 		token = generic_mio_trait_command_upgrades
 		name = generic_mio_trait_command_upgrades
 		icon = GFX_generic_mio_trait_icon_breakthrough
-		
+
 		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_crew_ergonomics
-		
 		any_parent = { generic_mio_trait_crew_ergonomics }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
 
 		equipment_bonus = {
 			defense = 0.02
 			breakthrough = 0.05
 		}
 	}
-	
-	trait = {
-		token = generic_mio_trait_standardized_components
-		name = generic_mio_trait_standardized_components
-		icon = GFX_generic_mio_department_icon_tank_general_line_efficiency
-		
-		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
-		relative_position_id = generic_mio_trait_simplified_suspension
-		
-		all_parents = { generic_mio_trait_simplified_suspension generic_mio_trait_crew_ergonomics }
-
-		production_bonus = {
-			production_efficiency_gain_factor = 0.15
-			production_resource_need_factor = -0.15
-		}
-	}
 
 	trait = {
 		token = generic_mio_trait_long_barreled_guns
 		name = generic_mio_trait_long_barreled_guns
-		icon = GFX_generic_mio_trait_icon_ap_attack
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
 
 		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
-		relative_position_id = generic_mio_trait_standardized_components
-		
-		all_parents = { generic_mio_trait_improved_tracks generic_mio_trait_standardized_components generic_mio_trait_command_upgrades }
+		relative_position_id = generic_mio_trait_improved_engine_output
+		all_parents = { generic_mio_trait_improved_tracks generic_mio_trait_improved_engine_output generic_mio_trait_command_upgrades }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			hard_attack = 0.05
 			soft_attack = 0.05
@@ -449,15 +461,13 @@ allied_tank_organization = {
 		token = generic_mio_trait_anti_tank_specialization
 		name = generic_mio_trait_anti_tank_specialization
 		icon = GFX_generic_mio_trait_icon_hard_attack
-		
+
 		position = { x=-1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_long_barreled_guns
-		
 		any_parent = { generic_mio_trait_long_barreled_guns }
-		
 		mutually_exclusive = { generic_mio_trait_infantry_support_tanks }
-		
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			hard_attack = 0.05
 			hardness = 0.03
@@ -468,205 +478,111 @@ allied_tank_organization = {
 		token = generic_mio_trait_infantry_support_tanks
 		name = generic_mio_trait_infantry_support_tanks
 		icon = GFX_generic_mio_trait_icon_soft_attack
-		
+
 		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_long_barreled_guns
-		
 		any_parent = { generic_mio_trait_long_barreled_guns }
-		
 		mutually_exclusive = { generic_mio_trait_anti_tank_specialization }
-		
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			soft_attack = 0.05
 			breakthrough = 0.03
 		}
 	}
-	
+
+	trait = {
+		token = generic_mio_trait_standardized_components
+		name = generic_mio_trait_standardized_components
+		icon = GFX_generic_mio_department_icon_tank_general
+
+		position = { x=7 y=0 }
+
+		available = { has_mio_size > 4 }
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_locally_sourced_alloys
+		name = generic_mio_trait_locally_sourced_alloys
+		icon = GFX_generic_mio_department_icon_tank_general_materials
+
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_standardized_components
+		all_parents = { generic_mio_trait_standardized_components }
+		limit_to_equipment_type = { armor }
+
+		production_bonus = {
+			production_resource_need_factor = -0.15
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_armor_steel_working
+		name = generic_mio_trait_armor_steel_working
+		icon = GFX_generic_mio_department_icon_tank_general_line_efficiency
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_standardized_components
+		all_parents = { generic_mio_trait_standardized_components }
+		limit_to_equipment_type = { armor }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.15
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_multi_plant_cooperation
+		name = generic_mio_trait_multi_plant_cooperation
+		icon = GFX_generic_mio_department_icon_tank_general_quality
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_standardized_components
+		all_parents = { generic_mio_trait_standardized_components }
+		limit_to_equipment_type = { armor }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
 	trait = {
 		token = generic_mio_trait_allied_production
 		name = generic_mio_trait_allied_production
-		icon = GFX_generic_mio_trait_icon_production_capacity
-		
+		icon = GFX_generic_mio_department_icon_tank_general_production
+
 		available = { date > 1939.9.1 }
 		special_trait_background = yes
 
-		position = { x=-1 y=1 }
-		relative_position_id = generic_mio_trait_wide_tracks
-		
-		any_parent = { generic_mio_trait_wide_tracks generic_mio_trait_crew_ergonomics }
+		position = { x=0 y=1 }
+		relative_position_id = generic_mio_trait_multi_plant_cooperation
+		all_parents = { generic_mio_trait_multi_plant_cooperation }
+		limit_to_equipment_type = { armor }
+
 		production_bonus = {
 			production_cost_factor = -0.05
 		}
 	}
-	
+
 	trait = {
 		token = generic_mio_trait_allied_production_2
 		name = generic_mio_trait_allied_production_2
-		icon = GFX_generic_mio_trait_icon_production_capacity
-		
+		icon = GFX_generic_mio_department_icon_tank_general_line_efficiency
+
 		available = { date > 1940.6.1 }
 		special_trait_background = yes
 
-		position = { x=0 y=2 }
+		position = { x=0 y=1 }
 		relative_position_id = generic_mio_trait_allied_production
-		
 		all_parents = { generic_mio_trait_allied_production }
+		limit_to_equipment_type = { armor }
+
 		production_bonus = {
 			production_efficiency_gain_factor = 0.1
-		}
-	}
-	
-	trait = {
-		token = generic_mio_trait_wide_tracks
-		name = generic_mio_trait_wide_tracks
-		icon = GFX_generic_mio_trait_icon_reliability
-
-		position = { x=5 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		
-		equipment_bonus = {
-			reliability = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_fire_extinguishers
-		name = generic_mio_trait_fire_extinguishers
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_quality
-
-		position = { x=0 y=4 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_wide_tracks
-
-		all_parents = { generic_mio_trait_wide_tracks }
-		
-		equipment_bonus = {
-			reliability = 0.05
-			breakthrough = 0.02
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_one_piece_hull_side_coverings
-		name = generic_mio_trait_one_piece_hull_side_coverings
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_technology
-
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_wide_tracks
-		
-		production_bonus = {
-			production_efficiency_cap_factor = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_simplified_transmission_system
-		name = generic_mio_trait_simplified_transmission_system
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_line_efficiency
-
-		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_wide_tracks
-		available = { has_mio_size > 4 }
-
-		all_parents = { generic_mio_trait_wide_tracks generic_mio_trait_one_piece_hull_side_coverings }
-		
-		production_bonus = {
-			production_efficiency_cap_factor = 0.05
-			production_cost_factor = -0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_sloping_armor
-		name = generic_mio_trait_sloping_armor
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-
-		position = { x=0 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_one_piece_hull_side_coverings
-
-		all_parents = { generic_mio_trait_one_piece_hull_side_coverings }
-		
-		equipment_bonus = {
-			armor_value = 0.05
-			breakthrough = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_improved_crew_ergonomics
-		name = generic_mio_trait_improved_crew_ergonomics
-		icon = GFX_generic_mio_trait_icon_breakthrough
-
-		position = { x=-1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_sloping_armor
-
-		all_parents = { generic_mio_trait_sloping_armor }
-
-		mutually_exclusive = { generic_mio_trait_reinforced_construction }
-		
-		equipment_bonus = {
-			breakthrough = 0.05
-			reliability = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_reinforced_construction
-		name = generic_mio_trait_reinforced_construction
-		icon = GFX_generic_mio_trait_icon_armor_value
-
-		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_sloping_armor
-
-		all_parents = { generic_mio_trait_sloping_armor }
-
-		mutually_exclusive = { generic_mio_trait_improved_crew_ergonomics }
-		
-		equipment_bonus = {
-			hardness = 0.05
-			reliability = -0.1
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_high_explosive_shells
-		name = generic_mio_trait_high_explosive_shells
-		icon = GFX_generic_mio_department_icon_tank_general_weapons
-
-		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_improved_crew_ergonomics
-
-		any_parent = { generic_mio_trait_reinforced_construction generic_mio_trait_improved_crew_ergonomics }
-
-		mutually_exclusive = { generic_mio_trait_apcr_hvap_shells }
-		
-		equipment_bonus = {
-			soft_attack = 0.03
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_apcr_hvap_shells
-		name = generic_mio_trait_apcr_hvap_shells
-		icon = GFX_generic_mio_trait_icon_ap_attack
-
-		position = { x=2 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_improved_crew_ergonomics
-
-		any_parent = { generic_mio_trait_reinforced_construction generic_mio_trait_improved_crew_ergonomics }
-
-		mutually_exclusive = { generic_mio_trait_high_explosive_shells }
-		
-		equipment_bonus = {
-			hard_attack = 0.03
 		}
 	}
 }
@@ -681,17 +597,77 @@ soviet_tank_organization = {
 		name = generic_mio_initial_trait_standardized_production
 	}
 	
-	equipment_type = { armor }
-	research_categories = { mio_cat_tech_light_armor_and_modules mio_cat_tech_medium_armor_and_modules mio_cat_tech_heavy_armor_and_modules }
-
-	tree_header_text = {
-		text = mio_header_tank_construction_medium
-		x = 3
+	equipment_type = {
+		armor
+		motorized_equipment
+		mechanized_equipment
+		amphibious_mechanized_equipment
+	}
+	research_categories = {
+		mio_cat_tech_light_armor_and_modules
+		mio_cat_tech_medium_armor_and_modules
+		mio_cat_tech_heavy_armor_and_modules
+		motorized_equipment
+		cat_mechanized_equipment
 	}
 
 	tree_header_text = {
-		text = mio_header_tank_construction_heavy
+		text = mio_header_mechanized
+		x = 1
+	}
+
+	tree_header_text = {
+		text = mio_header_tank_construction
+		x = 4
+	}
+
+	tree_header_text = {
+		text = mio_header_production
 		x = 7
+	}
+
+	trait = {
+		token = generic_mio_trait_open_chassi
+		name = generic_mio_trait_open_chassi
+		icon = GFX_generic_mio_department_icon_mechanized_production
+
+		position = { x=1 y=0 }
+		limit_to_equipment_type = { mechanized_equipment amphibious_mechanized_equipment }
+
+		equipment_bonus = {
+			build_cost_ic = -0.03
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_bulletproof_panels
+		name = generic_mio_trait_bulletproof_panels
+		icon = GFX_generic_mio_trait_icon_hardness
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_open_chassi
+		all_parents = { generic_mio_trait_open_chassi }
+		limit_to_equipment_type = { mechanized_equipment amphibious_mechanized_equipment }
+
+		equipment_bonus = {
+			hardness = 0.05
+			defense = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_light_flame_projectors
+		name = generic_mio_trait_light_flame_projectors
+		icon = GFX_generic_mio_trait_icon_breakthrough
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_bulletproof_panels
+		all_parents = { generic_mio_trait_bulletproof_panels }
+		limit_to_equipment_type = { mechanized_equipment amphibious_mechanized_equipment }
+
+		equipment_bonus = {
+			breakthrough = 0.05
+		}
 	}
 
 	trait = {
@@ -699,40 +675,54 @@ soviet_tank_organization = {
 		name = generic_mio_trait_simplified_suspension
 		icon = GFX_generic_mio_trait_icon_reliability
 
-		position = { x=1 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
-		
+		position = { x=3 y=0 }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			reliability = 0.05
 		}
 	}
-	
+
 	trait = {
 		token = generic_mio_trait_crew_ergonomics
 		name = generic_mio_trait_crew_ergonomics
 		icon = GFX_generic_mio_trait_icon_maximum_speed
 
 		position = { x=2 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_simplified_suspension
-		
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			maximum_speed = 0.02
 			defense = 0.02
 		}
 	}
-	
+
+	trait = {
+		token = generic_mio_trait_improved_engine_output
+		name = generic_mio_trait_improved_engine_output
+		icon = GFX_generic_mio_department_icon_tank_general_engine
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_simplified_suspension
+		all_parents = { generic_mio_trait_simplified_suspension generic_mio_trait_crew_ergonomics }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
+		equipment_bonus = {
+			maximum_speed = 0.03
+			fuel_consumption = -0.05
+		}
+	}
+
 	trait = {
 		token = generic_mio_trait_improved_tracks
 		name = generic_mio_trait_improved_tracks
 		icon = GFX_generic_mio_trait_icon_maximum_speed
 
-		
 		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_simplified_suspension
-		
 		any_parent = { generic_mio_trait_simplified_suspension }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
 
 		equipment_bonus = {
 			reliability = 0.05
@@ -744,46 +734,28 @@ soviet_tank_organization = {
 		token = generic_mio_trait_command_upgrades
 		name = generic_mio_trait_command_upgrades
 		icon = GFX_generic_mio_trait_icon_breakthrough
-		
+
 		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_crew_ergonomics
-		
 		any_parent = { generic_mio_trait_crew_ergonomics }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
 
 		equipment_bonus = {
 			breakthrough = 0.05
 			defense = 0.02
 		}
 	}
-	
-	trait = {
-		token = generic_mio_trait_standardized_components
-		name = generic_mio_trait_standardized_components
-		icon = GFX_generic_mio_department_icon_tank_general_line_efficiency
-		
-		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
-		relative_position_id = generic_mio_trait_simplified_suspension
-		
-		all_parents = { generic_mio_trait_simplified_suspension generic_mio_trait_crew_ergonomics }
-
-		production_bonus = {
-			production_efficiency_gain_factor = 0.1
-			production_efficiency_cap_factor = 0.1
-		}
-	}
 
 	trait = {
 		token = generic_mio_trait_long_barreled_guns
 		name = generic_mio_trait_long_barreled_guns
-		icon = GFX_generic_mio_trait_icon_ap_attack
+		icon = GFX_generic_mio_department_icon_tank_general_weapons
 
 		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
-		relative_position_id = generic_mio_trait_standardized_components
-		
-		all_parents = { generic_mio_trait_improved_tracks generic_mio_trait_standardized_components generic_mio_trait_command_upgrades }
+		relative_position_id = generic_mio_trait_improved_engine_output
+		all_parents = { generic_mio_trait_improved_tracks generic_mio_trait_improved_engine_output generic_mio_trait_command_upgrades }
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			ap_attack = 0.05
 			hard_attack = 0.05
@@ -795,15 +767,13 @@ soviet_tank_organization = {
 		token = generic_mio_trait_anti_tank_specialization
 		name = generic_mio_trait_anti_tank_specialization
 		icon = GFX_generic_mio_trait_icon_hard_attack
-		
+
 		position = { x=-1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_long_barreled_guns
-		
 		any_parent = { generic_mio_trait_long_barreled_guns }
-		
 		mutually_exclusive = { generic_mio_trait_infantry_support_tanks }
-		
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			hard_attack = 0.05
 			hardness = 0.03
@@ -814,225 +784,159 @@ soviet_tank_organization = {
 		token = generic_mio_trait_infantry_support_tanks
 		name = generic_mio_trait_infantry_support_tanks
 		icon = GFX_generic_mio_trait_icon_soft_attack
-		
+
 		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank }
 		relative_position_id = generic_mio_trait_long_barreled_guns
-		
 		any_parent = { generic_mio_trait_long_barreled_guns }
-		
 		mutually_exclusive = { generic_mio_trait_anti_tank_specialization }
-		
+		limit_to_equipment_type = { mio_cat_eq_all_light_tank mio_cat_eq_all_medium_tank mio_cat_eq_all_heavy_tank }
+
 		equipment_bonus = {
 			soft_attack = 0.05
 			breakthrough = 0.03
 		}
 	}
-	
+
+	trait = {
+		token = generic_mio_trait_standardized_components
+		name = generic_mio_trait_standardized_components
+		icon = GFX_generic_mio_department_icon_tank_general
+
+		position = { x=7 y=0 }
+		
+		available = { has_mio_size > 4 }
+
+		organization_modifier = {
+			military_industrial_organization_research_bonus = 0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_mass_production
+		name = generic_mio_trait_mass_production
+		icon = GFX_generic_mio_department_icon_tank_general_line_efficiency
+
+		position = { x=-1 y=1 }
+		relative_position_id = generic_mio_trait_standardized_components
+		all_parents = { generic_mio_trait_standardized_components }
+		limit_to_equipment_type = { armor }
+
+		production_bonus = {
+			production_efficiency_cap_factor = 0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_armor_steel_working
+		name = generic_mio_trait_armor_steel_working
+		icon = GFX_generic_mio_department_icon_tank_general_line_efficiency
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_standardized_components
+		all_parents = { generic_mio_trait_standardized_components }
+		limit_to_equipment_type = { armor }
+
+		production_bonus = {
+			production_efficiency_gain_factor = 0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_multi_plant_cooperation
+		name = generic_mio_trait_multi_plant_cooperation
+		icon = GFX_generic_mio_department_icon_tank_general_quality
+
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_standardized_components
+		all_parents = { generic_mio_trait_standardized_components }
+		limit_to_equipment_type = { armor }
+
+		production_bonus = {
+			production_capacity_factor = 0.05
+		}
+	}
+
 	trait = {
 		token = generic_mio_trait_soviet_production
 		name = generic_mio_trait_soviet_production
-		icon = GFX_generic_mio_trait_icon_production_capacity
-		
+		icon = GFX_generic_mio_department_icon_tank_general_production
+
 		available = { FROM = { has_completed_focus = SOV_merge_tank_plants } }
 		special_trait_background = yes
 
 		position = { x=-1 y=1 }
-		relative_position_id = generic_mio_trait_wide_tracks
-		
-		any_parent = { generic_mio_trait_wide_tracks generic_mio_trait_crew_ergonomics }
+		relative_position_id = generic_mio_trait_multi_plant_cooperation
+		all_parents = { generic_mio_trait_multi_plant_cooperation }
+		limit_to_equipment_type = { armor }
+
 		production_bonus = {
 			production_cost_factor = -0.1
 			production_efficiency_gain_factor = 0.05
 		}
 	}
-	
+
 	trait = {
-		token = generic_mio_trait_soviet_production_2
-		name = generic_mio_trait_soviet_production_2
-		icon = GFX_generic_mio_trait_icon_production_capacity
-		
-		available = { FROM = { has_completed_focus = SOV_form_the_stavka } }
+		token = SOV_mio_trait_merge_automobile_tool_plant
+		name = SOV_merge_materiel_plant_1_motorized
+		icon = GFX_generic_mio_department_icon_motorized_mechanized_production
 		special_trait_background = yes
 
 		position = { x=0 y=1 }
-		relative_position_id = generic_mio_trait_soviet_production
-		
-		all_parents = { generic_mio_trait_soviet_production }
+		relative_position_id = generic_mio_trait_multi_plant_cooperation
+		all_parents = { generic_mio_trait_multi_plant_cooperation }
+
+		visible = {
+			FROM = { original_tag = SOV }
+		}
+
+		available = {
+			FROM = {
+				has_completed_focus = SOV_merge_materiel_plants
+			}
+		}
+
+		limit_to_equipment_type = { motorized_equipment mechanized_equipment amphibious_mechanized_equipment }
+
+		production_bonus = {
+			production_cost_factor = -0.1
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_soviet_production_2
+		name = generic_mio_trait_soviet_production_2
+		icon = GFX_generic_mio_department_icon_tank_general_materials
+
+		available = { FROM = { has_completed_focus = SOV_form_the_stavka } }
+		special_trait_background = yes
+
+		position = { x=1 y=1 }
+		relative_position_id = generic_mio_trait_multi_plant_cooperation
+		all_parents = { generic_mio_trait_multi_plant_cooperation }
+		limit_to_equipment_type = { armor }
+
 		production_bonus = {
 			production_cost_factor = -0.05
 			production_resource_need_factor = -0.05
 		}
 	}
-	
+
 	trait = {
 		token = generic_mio_trait_soviet_production_3
 		name = generic_mio_trait_soviet_production_3
-		icon = GFX_generic_mio_trait_icon_production_capacity
-		
+		icon = GFX_generic_mio_department_icon_tank_general_quality
+
 		available = { FROM = { has_completed_focus = SOV_lessons_of_war } }
 		special_trait_background = yes
 
-		position = { x=0 y=1 }
-		relative_position_id = generic_mio_trait_soviet_production_2
-		
-		all_parents = { generic_mio_trait_soviet_production_2 }
+		position = { x=0 y=2 }
+		relative_position_id = generic_mio_trait_multi_plant_cooperation
+		all_parents = { generic_mio_trait_soviet_production generic_mio_trait_soviet_production_2 }
+		limit_to_equipment_type = { armor }
+
 		production_bonus = {
 			production_capacity_factor = 0.05
 			production_efficiency_cap_factor = 0.05
-		}
-	}
-	
-	trait = {
-		token = generic_mio_trait_wide_tracks
-		name = generic_mio_trait_wide_tracks
-		icon = GFX_generic_mio_trait_icon_reliability
-
-		position = { x=5 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		
-		equipment_bonus = {
-			reliability = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_fire_extinguishers
-		name = generic_mio_trait_fire_extinguishers
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_quality
-
-		position = { x=0 y=4 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_wide_tracks
-
-		all_parents = { generic_mio_trait_wide_tracks }
-		
-		equipment_bonus = {
-			reliability = 0.05
-			breakthrough = 0.02
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_one_piece_hull_side_coverings
-		name = generic_mio_trait_one_piece_hull_side_coverings
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_technology
-
-		position = { x=2 y=0 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_wide_tracks
-		
-		production_bonus = {
-			production_efficiency_cap_factor = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_simplified_transmission_system
-		name = generic_mio_trait_simplified_transmission_system
-		icon = GFX_generic_mio_department_icon_tank_heavy_tank_line_efficiency
-
-		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_wide_tracks
-		
-		available = { has_mio_size > 4 }
-
-		all_parents = { generic_mio_trait_wide_tracks generic_mio_trait_one_piece_hull_side_coverings }
-	
-		production_bonus = {
-			production_efficiency_gain_factor = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_sloping_armor
-		name = generic_mio_trait_sloping_armor
-		icon = GFX_generic_mio_department_icon_tank_general_armor
-
-		position = { x=0 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_one_piece_hull_side_coverings
-
-		all_parents = { generic_mio_trait_one_piece_hull_side_coverings }
-		
-		equipment_bonus = {
-			armor_value = 0.05
-			defense = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_improved_crew_ergonomics
-		name = generic_mio_trait_improved_crew_ergonomics
-		icon = GFX_generic_mio_trait_icon_breakthrough
-
-		position = { x=-1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_sloping_armor
-
-		all_parents = { generic_mio_trait_sloping_armor }
-
-		mutually_exclusive = { generic_mio_trait_reinforced_construction }
-		
-		equipment_bonus = {
-			breakthrough = 0.05
-			reliability = 0.05
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_reinforced_construction
-		name = generic_mio_trait_reinforced_construction
-		icon = GFX_generic_mio_trait_icon_armor_value
-
-		position = { x=1 y=1 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_sloping_armor
-
-		all_parents = { generic_mio_trait_sloping_armor }
-
-		mutually_exclusive = { generic_mio_trait_improved_crew_ergonomics }
-		
-		equipment_bonus = {
-			hardness = 0.05
-			reliability = -0.1
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_high_explosive_shells
-		name = generic_mio_trait_high_explosive_shells
-		icon = GFX_generic_mio_department_icon_tank_general_weapons
-
-		position = { x=0 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_improved_crew_ergonomics
-
-		any_parent = { generic_mio_trait_reinforced_construction generic_mio_trait_improved_crew_ergonomics }
-
-		mutually_exclusive = { generic_mio_trait_apcr_hvap_shells }
-		
-		equipment_bonus = {
-			soft_attack = 0.03
-		}
-	}
-
-	trait = {
-		token = generic_mio_trait_apcr_hvap_shells
-		name = generic_mio_trait_apcr_hvap_shells
-		icon = GFX_generic_mio_trait_icon_ap_attack
-
-		position = { x=2 y=2 }
-		limit_to_equipment_type = { mio_cat_eq_all_heavy_tank }
-		relative_position_id = generic_mio_trait_improved_crew_ergonomics
-
-		any_parent = { generic_mio_trait_reinforced_construction generic_mio_trait_improved_crew_ergonomics }
-
-		mutually_exclusive = { generic_mio_trait_high_explosive_shells }
-		
-		equipment_bonus = {
-			hard_attack = 0.03
 		}
 	}
 }
@@ -3056,69 +2960,7 @@ generic_escort_ship_organization = {
 	icon = GFX_idea_generic_naval_manufacturer_1
 
 	allowed = {
-		NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = BEL tag = CAN tag = SWE tag = HUN tag = CZE tag = ROM tag = YUG tag = POR tag = GRE tag = TUR tag = LAT tag = EST tag = SAF } }
-		NOT = { OR = { tag = SPR tag = SPA tag = SPB tag = SPC tag = SPD } }
-		NOT = {
-			AND = {
-				tag = POL
-				OR = {
-					has_dlc = "Poland: United and Ready"
-					has_dlc = "No Step Back"
-				}
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = AST tag = NZL tag = RAJ }
-				has_dlc = "Together for Victory"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = CHI tag = PRC tag = MAN tag = SHX tag = XSM tag = GXC tag = YUN tag = SIK tag = MEN }
-				has_dlc = "Waking the Tiger"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = MEX tag = HOL }
-				has_dlc = "Man the Guns"
-			}
-		}
-		NOT = {
-			AND = {
-				tag = BUL
-				has_dlc = "Battle for the Bosporus"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = EST  tag = LAT }
-				has_dlc = "No Step Back"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = ETH tag = SWI }
-				has_dlc = "By Blood Alone"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { original_tag = FIN tag = NOR tag = DEN tag = SWE tag = ICE }
-				has_dlc = "Arms Against Tyranny"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = {
-					original_tag = BRA 
-					original_tag = CHL
-					original_tag = ARG
-				}
-				has_dlc = "Trial of Allegiance"
-			}
-		}
+		always = no
 	}
 
 	equipment_type = {
@@ -3326,11 +3168,7 @@ generic_raider_ship_organization = {
 	icon = GFX_idea_generic_naval_manufacturer_3
 
 	allowed = {
-		AND = {
-			has_dlc = "Arms Against Tyranny"
-			original_tag = ICE
-		}
-		#always = no # Archetype only - countries using it have their own versions
+		always = no
 	}
 
 	equipment_type = {
@@ -4503,63 +4341,7 @@ generic_general_aircraft_organization = {
 	icon = GFX_idea_generic_air_manufacturer_1
 
 	allowed = {
-		NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = BEL tag = CAN tag = YUG tag = ROM tag = CZE tag = HUN tag = CHI tag = MAN tag = HOL tag = BUL tag = GRE tag = TUR tag = LAT tag = LIT tag = SAF } }
-		NOT = { tag = SPR tag = SPA tag = SPB tag = SPC tag = SPD }
-		NOT = {
-			AND = {
-				tag = POL
-				OR = {
-					has_dlc = "Poland: United and Ready"
-					has_dlc = "No Step Back"
-				}
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = AST tag = RAJ }
-				has_dlc = "Together for Victory"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = PRC tag = SHX tag = XSM tag = GXC tag = YUN tag = SIK }
-				has_dlc = "Waking the Tiger"
-			}
-		}
-		NOT = {
-			AND = {
-				tag = MEX
-				has_dlc = "Man the Guns"
-			}
-		}
-		NOT = {
-			AND = {
-				tag = POR
-				has_dlc = "La Resistance"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = ETH tag = SWI }
-				has_dlc = "By Blood Alone"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { original_tag = FIN tag = NOR tag = DEN  tag = SWE }
-				has_dlc = "Arms Against Tyranny"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = {
-					original_tag = BRA 
-					original_tag = CHL
-					original_tag = ARG
-				} 
-				has_dlc = "Trial of Allegiance"
-			}
-		}
+		always = no
 	}
 
 	equipment_type = {
@@ -7321,67 +7103,10 @@ generic_artillery_organization = {
 	icon = GFX_idea_generic_artillery_manufacturer_2
 
 	allowed = {
-		NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = USA tag = JAP tag = CZE tag = ROM tag = MEX tag = HUN } }
-		NOT = {
-			AND = {
-				tag = POL
-				OR = {
-					has_dlc = "Poland: United and Ready"
-					has_dlc = "No Step Back"
-				}
-			}
-		}
-		NOT = {
-			AND = {
-				tag = RAJ
-				has_dlc = "Together for Victory"
-			}
-		}
-		NOT = {
-			AND = {
-				tag = HOL
-				has_dlc = "Man the Guns"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = SPR tag = POR}
-				has_dlc = "La Resistance"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = BUL tag = GRE tag = TUR }
-				has_dlc = "Battle for the Bosporus"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = EST tag = LAT tag = LIT }
-				has_dlc = "No Step Back"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = ETH tag = SWI }
-				has_dlc = "By Blood Alone"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { original_tag = FIN tag = NOR tag = DEN tag = SWE }
-				has_dlc = "Arms Against Tyranny"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = {
-					original_tag = BRA 
-					original_tag = CHL
-					original_tag = ARG
-				}
-				has_dlc = "Trial of Allegiance"
-			}
+		OR = {
+			tag = CAN
+			tag = AST
+			tag = SAF
 		}
 	}
 
@@ -7694,17 +7419,7 @@ generic_infantry_equipment_organization = {
 	icon = GFX_idea_generic_infantry_equipment_manufacturer_2
 
 	allowed = {
-		NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = USA tag = JAP tag = ROM } }
-		NOT = {
-		    OR = {
-			    tag = AST
-				tag = HUN
-				tag = CAN
-				tag = BUL
-				tag = FIN
-				tag = RAJ
-			}
-		}
+		tag = SAF
 	}
 
 	equipment_type = { infantry_equipment support_equipment }
@@ -8002,74 +7717,7 @@ generic_motorized_mechanized_organization = {
 	icon = GFX_idea_generic_motorized_equipment_manufacturer_3
 
 	allowed = {
-		NOT = { OR = { tag = GER tag = ENG tag = SOV tag = FRA tag = ITA tag = JAP tag = USA tag = CZE tag = ROM tag = MEX tag = HUN} }
-		NOT = {
-			AND = {
-				tag = POL
-				OR = {
-					has_dlc = "Poland: United and Ready"
-					has_dlc = "No Step Back"
-				}
-			}
-		}
-		NOT = {
-			AND = {
-				tag = NZL
-				has_dlc = "Together for Victory"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = CHI tag = PRC tag = MAN tag = SHX tag = XSM tag = GXC tag = YUN tag = SIK tag = MEN }
-				has_dlc = "Waking the Tiger"
-			}
-		}
-		NOT = {
-			AND = {
-				tag = HOL
-				has_dlc = "Man the Guns"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = SPR tag = SPA tag = SPB tag = SPC tag = SPD tag = POR }
-				has_dlc = "La Resistance"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = BUL tag = GRE tag = TUR }
-				has_dlc = "Battle for the Bosporus"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = EST tag = LAT tag = LIT }
-				has_dlc = "No Step Back"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { tag = ETH tag = SWI }
-				has_dlc = "By Blood Alone"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = { original_tag = FIN tag = NOR tag = DEN tag = SWE }
-				has_dlc = "Arms Against Tyranny"
-			}
-		}
-		NOT = {
-			AND = {
-				OR = {
-					original_tag = BRA 
-					original_tag = CHL
-					original_tag = ARG
-				}
-				has_dlc = "Trial of Allegiance"
-			}
-		}
+		always = no
 	}
 
 	equipment_type = {

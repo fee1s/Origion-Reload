@@ -4,9 +4,13 @@ ASG_category = {
 	priority = 100
 
 	allowed = {
-		always = yes 
+		OR = {
+			ORIGION_is_playable_country = yes
+			original_tag = DDR
+			original_tag = COL
+		}
 	}
 	visible = {
-		always = yes 
+		is_ai = no
 	}
 }

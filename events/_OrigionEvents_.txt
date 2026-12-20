@@ -8,12 +8,11 @@ news_event = { # Аида
 	
 	major = yes
 	fire_only_once = yes
+	is_triggered_only = yes
 	
 	option = {
 		name = origion.1.a
 	}
-
-	mean_time_to_happen = { days = 1 }
 }
 
 news_event = { # ось сдает африку до мая 1941
@@ -24,41 +23,7 @@ news_event = { # ось сдает африку до мая 1941
 	
 	major = yes
 	fire_only_once = no
-
-	trigger = {
-		NOT = { has_global_flag = north_africa_fallen_flag }
-		544 = { is_controlled_by_allies = yes }
-		387 = { is_controlled_by_allies = yes }
-		388 = { is_controlled_by_allies = yes }
-		546 = { is_controlled_by_allies = yes }
-		389 = { is_controlled_by_allies = yes }
-		390 = { is_controlled_by_allies = yes }		
-		545 = { is_controlled_by_allies = yes }
-		397 = { is_controlled_by_allies = yes }
-		548 = { is_controlled_by_allies = yes }
-		787 = { is_controlled_by_allies = yes }
-		786 = { is_controlled_by_allies = yes }
-		785 = { is_controlled_by_allies = yes }
-		788 = { is_controlled_by_allies = yes }
-		391 = { is_controlled_by_allies = yes }
-		386 = { is_controlled_by_allies = yes }
-		744 = { is_controlled_by_allies = yes }
-		385 = { is_controlled_by_allies = yes }
-		392 = { is_controlled_by_allies = yes }
-		393 = { is_controlled_by_allies = yes }
-		394 = { is_controlled_by_allies = yes }
-		450 = { is_controlled_by_allies = yes }
-		449 = { is_controlled_by_allies = yes }
-		560 = { is_controlled_by_allies = yes }
-		653 = { is_controlled_by_allies = yes }
-		561 = { is_controlled_by_allies = yes }
-		558 = { is_controlled_by_allies = yes }
-		559 = { is_controlled_by_allies = yes }
-		266 = { is_controlled_by_allies = yes }
-		539 = { is_controlled_by_allies = yes }
-		395 = { is_controlled_by_allies = yes }
-		396 = { is_controlled_by_allies = yes }
-	}
+	is_triggered_only = yes
 	
 	immediate = {
 		# ITA = {
@@ -149,8 +114,6 @@ news_event = { # ось сдает африку до мая 1941
 	option = {
 		name = origion.2.a
 	}
-	
-	mean_time_to_happen = { days = 2 }
 }
 
 news_event = { # Начало Африканской кампании
@@ -186,6 +149,7 @@ news_event = { # Начало Африканской кампании
 				}
 			}
 			set_global_flag = africa_started
+			ORIGION_update_africa_gui = yes
 			
 			ENG = { 
 				every_state = {
@@ -224,10 +188,7 @@ news_event = { # -тнп за продажу самолетов Югослави
 	hidden = yes
 	major = yes
 	fire_only_once = yes
-	trigger = {
-		date > 1937.12.30
-		NOT = { has_global_flag = OST_FRONT_FLAG }
-	}
+	is_triggered_only = yes
 	
 	immediate = {
 		if = {
@@ -282,8 +243,6 @@ news_event = { # -тнп за продажу самолетов Югослави
 			}
 		}
 	}
-	
-	mean_time_to_happen = { days = 1 }
 }	
 
 news_event = { # начало блау новости
@@ -310,11 +269,7 @@ news_event = { # напряга за марко поло в ноу азии
 	hidden = yes
 	major = yes
 	fire_only_once = yes
-	trigger = {
-		date > 1937.07.22
-		JAP = { exists = no }
-		NOT = { has_global_flag = OST_FRONT_FLAG }
-	}
+	is_triggered_only = yes
 	
 	immediate = {
 		add_named_threat = {
@@ -322,8 +277,6 @@ news_event = { # напряга за марко поло в ноу азии
 			name = news.1.t
 		}
 	}
-	
-	mean_time_to_happen = { days = 1 }
 }
 
 news_event = { # напряга за конец аннекса китая в ноу азии
@@ -331,11 +284,7 @@ news_event = { # напряга за конец аннекса китая в н�
 	hidden = yes
 	major = yes
 	fire_only_once = yes
-	trigger = {
-		date > 1938.07.22
-		JAP = { exists = no }
-		NOT = { has_global_flag = OST_FRONT_FLAG }
-	}
+	is_triggered_only = yes
 	
 	immediate = {
 		add_named_threat = {
@@ -343,8 +292,6 @@ news_event = { # напряга за конец аннекса китая в н�
 			name = JAP_secure_china
 		}
 	}
-	
-	mean_time_to_happen = { days = 1 }
 }
 
 news_event = { # авиационный опыт за Испанию (не используется)
@@ -369,8 +316,6 @@ news_event = { # авиационный опыт за Испанию (не ис�
 			air_experience = 300
 		}
 	}	
-	
-	mean_time_to_happen = { days = 1 }
 }
 
 country_event = { # передача стейтов на ост-фронте от румына в германию автоматически (кд в десижене на влет)
@@ -404,25 +349,13 @@ news_event = { # авто-вступление юсы в войну, если у
 	picture = GFX_news_event_soldiers_marching
 	
 	major = yes
-	
-	trigger = {
-		120 = { 
-		    controller = {
-			    ORIGION_is_in_faction_with_axis = yes
-			}
-		}
-		NOT = { has_global_flag = fall_of_london }
-	}
+	is_triggered_only = yes
 	
 	immediate = {
 		set_global_flag = fall_of_london
 		hidden_effect = {
 		    USA_join_to_war = yes
 		}
-	}
-	
-	mean_time_to_happen = {
-		days = 2
 	}
 	
 	option = {
@@ -483,6 +416,7 @@ news_event = { # Начало войны
 				}
 				set_country_flag  = pacific_war_started_dd_flag
 			}
+			ORIGION_update_pacific_gui = yes
 		    JAP = {
 		        declare_war_on = {
 		 	    	target = USA
@@ -514,13 +448,7 @@ news_event = { # Downfall
 	picture = GFX_news_event_downfall
 	
 	major = yes
-	
-	trigger = {
-		NOT = { has_global_flag = operation_downfall }
-		422 = { is_fully_controlled_by_allies = yes }
-		424 = { is_fully_controlled_by_allies = yes }
-		529 = { is_fully_controlled_by_allies = yes }
-	}
+	is_triggered_only = yes
 	
 	immediate = { 
 		hidden_effect = { 
@@ -540,8 +468,6 @@ news_event = { # Downfall
 	option = {
 		name = origion.16.a
 	}
-	
-	mean_time_to_happen = { days = 3 }
 }
 
 country_event = { # Подозрительная активность в Пасифике..
@@ -570,12 +496,7 @@ news_event = { # Технологии 1938 года доступны
 	picture = GFX_news_event_komet
 	
 	major = yes
-	
-	trigger = { 
-	    date > 1937.12.30 
-		NOT = { has_global_flag = tech_1938 }
-		NOT = { has_global_flag = OST_FRONT_FLAG }
-	}
+	is_triggered_only = yes
 	
 	immediate = {
 	    set_global_flag = tech_1938
@@ -584,8 +505,6 @@ news_event = { # Технологии 1938 года доступны
 	option = {
 		name = origion.18.a
 	}
-	
-	mean_time_to_happen = { days = 2 }
 }
 
 news_event = { # Технологии 1941 года доступны
@@ -595,12 +514,7 @@ news_event = { # Технологии 1941 года доступны
 	picture = GFX_news_event_komet
 	
 	major = yes
-	
-	trigger = { 
-	    date > 1940.12.30 
-		NOT = { has_global_flag = tech_1941 }
-		NOT = { has_global_flag = OST_FRONT_FLAG }
-	}
+	is_triggered_only = yes
 	
 	immediate = {
 	    set_global_flag = tech_1941
@@ -609,8 +523,6 @@ news_event = { # Технологии 1941 года доступны
 	option = {
 		name = origion.19.a
 	}
-
-	mean_time_to_happen = { days = 2 }
 }
 
 news_event = { # Падение Окинавы
@@ -620,18 +532,7 @@ news_event = { # Падение Окинавы
 	picture = GFX_news_event_okinawa
 	
 	major = yes
-	
-	mean_time_to_happen = {
-		days = 2
-	}
-	
-	trigger = {
-	    any_country = {
-		    ORIGION_is_in_faction_with_allies = yes
-		    has_full_control_of_state = 424
-		}
-		NOT = { has_global_flag = fall_of_okinawa }
-	}
+	is_triggered_only = yes
 	
 	immediate = {
 	    hidden_effect = {
@@ -651,18 +552,7 @@ news_event = { # Падение Иводзимы
 	picture = GFX_news_event_iwojima
 	
 	major = yes
-	
-	mean_time_to_happen = {
-		days = 2
-	}
-	
-	trigger = {
-	    any_country = {
-		    ORIGION_is_in_faction_with_allies = yes
-		    has_full_control_of_state = 529
-		}
-		NOT = { has_global_flag = fall_of_iwojima }
-	}
+	is_triggered_only = yes
 	
 	immediate = {
 	    hidden_effect = {
@@ -701,24 +591,18 @@ news_event = { # заморозки на восточном фронте
 	picture = GFX_news_event_freeze
 	
 	major = yes
-	
-	trigger = {
-		date > 1941.12.01
-		NOT = { has_global_flag = freeze_on_eastern_front }
-	}
+	is_triggered_only = yes
 	
 	immediate = {
 		set_global_flag = freeze_on_eastern_front
 
 		## НОВОГОДНЕЕ ОБНОВЛЕНИЕ
-		# hidden_effect = { sound_effect = psi_christmas }
+		hidden_effect = { sound_effect = psi_christmas }
 	}
 	
 	option = {
 		name = origion.23.a
 	}
-	
-	mean_time_to_happen = { days = 2 }
 }
 
 news_event = { # совок взрывает гэс (REST IN PEACE, 28.05.26)
@@ -734,8 +618,6 @@ news_event = { # совок взрывает гэс (REST IN PEACE, 28.05.26)
 	option = {
 		name = origion.24.a
 	}
-	
-	mean_time_to_happen = { days = 1 }
 }
 
 news_event = { # Цитадель
@@ -780,8 +662,6 @@ news_event = { # удалялка складов франции, прокает 
 	immediate = {
 	   	FRA = {	set_equipment_fraction = 0.0 add_manpower = -9999999 }
 	}
-	
-	mean_time_to_happen = { days = 1 }
 }
 
 news_event = { # скрытый ивент вспомогательный по поводу капитуляции франции
@@ -1011,18 +891,7 @@ country_event = { # Италия запрашивает поддержку (РЕ
 
 	fire_only_once = no
 
-	is_triggered_only = no
-
-	trigger = { 
-		has_global_flag = OST_FRONT_FLAG
-		original_tag = GER
-		OR = { 
-			AND = { NOT = { has_global_flag = ITA_ask_for_help_1941_flag } date > 1941.11.29 } 
-			AND = { NOT = { has_global_flag = ITA_ask_for_help_1942_flag } has_global_flag = ITA_ask_for_help_1941_completed date > 1942.11.29 } 
-			AND = { NOT = { has_global_flag = ITA_ask_for_help_1943_flag } has_global_flag = ITA_ask_for_help_1942_completed date > 1943.11.29 } 
-		}
-		NOT = { has_global_flag = GER_east_mode_africa_fall_flag }
-	}
+	is_triggered_only = yes
 	
 	immediate = { 	
 		hidden_effect = {	
@@ -1046,8 +915,6 @@ country_event = { # Италия запрашивает поддержку (РЕ
 		name = origion.37.b
 		trigger = { date > 1942.1.1 NOT = { has_global_flag = ITA_ask_for_help_1941_completed } }
 	}
-	
-	mean_time_to_happen = { days = 2 }
 }
 
 news_event = { # Операция «Крусейдер»
@@ -1079,13 +946,7 @@ country_event = { # Симуляция НА
 
 	fire_only_once = no
 
-	is_triggered_only = no
-
-	trigger = { 
-		NOT = { has_global_flag = impending_indian_retreat_flag }
-		has_global_flag = NO_ASIA_FLAG
-		date > 1941.1.1
-	}
+	is_triggered_only = yes
 	
 	immediate = { 	 
 		hidden_effect = { set_global_flag = impending_indian_retreat_flag SAF = { country_event = { id = origion.40 days = 30 } } } 
@@ -1094,8 +955,6 @@ country_event = { # Симуляция НА
 	option = {
 		name = origion.39.a
 	}
-	
-	mean_time_to_happen = { days = 2 }
 }
 
 news_event = { # Технический ивент на симуляцию НА (origion.39)
@@ -1106,8 +965,6 @@ news_event = { # Технический ивент на симуляцию НА 
 	immediate = {
 	   	SAF = {	set_equipment_fraction = 0.44 }
 	}
-	
-	mean_time_to_happen = { days = 1 }
 }
 
 news_event = { # Капитуляция СССР
@@ -1338,20 +1195,11 @@ news_event = { # Капитуляция Японии
 				add_ideas = BAN_BAN 
 				remove_dynamic_modifier = { modifier = pacific_warfare_dm }
 			}
-			SIA = {
+			COL = {
 				transfer_state = 709
 				transfer_state = 708
 				transfer_state = 264
 				transfer_state = 603
-				add_ideas = BAN_BAN
-			}
-			FRA = {
-				transfer_state = 553
-				transfer_state = 554
-				transfer_state = 620
-				transfer_state = 262
-			}
-			PRC = {
 				transfer_state = 495
 				transfer_state = 490
 				transfer_state = 487
@@ -1379,18 +1227,20 @@ news_event = { # Капитуляция Японии
 				transfer_state = 623
 				transfer_state = 595
 				transfer_state = 594
-				transfer_state = 595
 				transfer_state = 593
 				transfer_state = 596
 				transfer_state = 284
 				transfer_state = 422
 				transfer_state = 625
-				add_ideas = BAN_BAN
-			}
-			KOR = {
 				transfer_state = 425
 				transfer_state = 423
-				add_ideas = BAN_BAN
+			}
+			ORIGION_update_allies_ll_cap = yes
+			FRA = {
+				transfer_state = 553
+				transfer_state = 554
+				transfer_state = 620
+				transfer_state = 262
 			}
 			
 			USA = {

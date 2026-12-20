@@ -600,7 +600,7 @@ create_equipment_variant = {
 
 create_equipment_variant = {
 	type = motorized_equipment_1
-	design_team = mio:SOV_gaz_organization
+	design_team = mio:SOV_okmo_organization
 	mark_older_equipment_obsolete = yes
 }
 
@@ -1020,13 +1020,21 @@ create_equipment_variant = {
 	mio:SOV_okmo_organization = {
 		complete_mio_trait = generic_mio_trait_simplified_suspension
 		complete_mio_trait = generic_mio_trait_crew_ergonomics
+		complete_mio_trait = generic_mio_trait_improved_engine_output
 		complete_mio_trait = generic_mio_trait_improved_tracks
 		complete_mio_trait = generic_mio_trait_command_upgrades
-		complete_mio_trait = generic_mio_trait_standardized_components
 		complete_mio_trait = generic_mio_trait_long_barreled_guns
 		complete_mio_trait = generic_mio_trait_anti_tank_specialization
+		complete_mio_trait = generic_mio_trait_standardized_components
+		complete_mio_trait = generic_mio_trait_mass_production
+		complete_mio_trait = generic_mio_trait_armor_steel_working
+		complete_mio_trait = generic_mio_trait_multi_plant_cooperation
 
 		complete_mio_trait = generic_mio_trait_soviet_production
+		complete_mio_trait = SOV_mio_trait_merge_automobile_tool_plant
+		complete_mio_trait = generic_mio_trait_open_chassi
+		complete_mio_trait = generic_mio_trait_bulletproof_panels
+		complete_mio_trait = generic_mio_trait_light_flame_projectors
 	}
 
 	mio:SOV_mig_design_bureau_organization = {
@@ -1092,14 +1100,6 @@ create_equipment_variant = {
 		complete_mio_trait = generic_mio_trait_production_capital_first
 		complete_mio_trait = generic_mio_trait_production_capital_third
 		complete_mio_trait = generic_mio_trait_production_capital_fourth
-	}
-
-	mio:SOV_gaz_organization = {
-		complete_mio_trait = generic_mio_trait_open_chassi
-		complete_mio_trait = generic_mio_trait_bulletproof_panels
-		complete_mio_trait = generic_mio_trait_mounted_light_anti_tank_gun
-
-		complete_mio_trait = SOV_mio_trait_merge_automobile_tool_plant
 	}
 
 	## ШАБЛОНЫ СНАРЯЖЕНИЯ
@@ -1441,7 +1441,7 @@ create_equipment_variant = {
 	create_equipment_variant = {
 		name = "BRT-1941" 	
 		type = mechanized_equipment_1
-		design_team = mio:SOV_gaz_organization
+		design_team = mio:SOV_okmo_organization
 		upgrades = { mech_cost_upgrade = 5 }
 		mark_older_equipment_obsolete = yes
 	}	
@@ -1479,7 +1479,7 @@ create_equipment_variant = {
 	create_equipment_variant = {
 		name = "ZIS-5" 	
 		type = motorized_equipment_1
-		design_team = mio:SOV_gaz_organization
+		design_team = mio:SOV_okmo_organization
 		parent_version = 0
 		mark_older_equipment_obsolete = yes
 	}

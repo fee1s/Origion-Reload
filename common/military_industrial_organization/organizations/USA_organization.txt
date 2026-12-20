@@ -16,6 +16,13 @@ USA_chrysler_organization = {
 	allowed = {	
 		tag = USA 
 	}
+
+	initial_trait = {
+		limit_to_equipment_type = { motorized_equipment mechanized_equipment amphibious_mechanized_equipment }
+		equipment_bonus = {
+			build_cost_ic = -0.05
+		}
+	}
 }
 
 #####################
@@ -92,49 +99,6 @@ USA_springfield_armory_organization = {
 		tag = USA 
 	}
 }
-
-USA_ford_motor_company_organization = {
-	include = generic_motorized_mechanized_organization
-	icon = GFX_idea_ford_motor_company
-	
-	allowed = {	 
-		tag = USA 
-	}
-	
-	visible = {
-		IF = { 
-			limit = {
-				FROM = { tag = POL }
-			}
-			FROM = {
-				has_country_flag = POL_ford_motors
-			}
-		}
-	}
-	
-	available = {
-		# When in a Foreign MIO, countries need to be at peace with original country
-		IF = {
-			limit = {
-				FROM = { NOT = { original_tag = USA } }
-			}
-			FROM = { NOT = { has_war_with = USA } }
-		}
-
-		IF = {
-			limit = { FROM = { original_tag = ROM } }
-			FROM = { has_country_flag = USA_mot_chosen }
-		}
-	}
-	
-	initial_trait = {
-		equipment_bonus = {
-			build_cost_ic = -0.05
-		}
-	}
-}
-
-
 
 USA_rock_island_arsenal_organization = {
 	include = generic_artillery_organization

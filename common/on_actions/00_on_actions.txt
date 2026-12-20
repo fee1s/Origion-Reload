@@ -51,6 +51,15 @@ on_actions = {
 				}
 				news_event = { id = country_capitulated.0 days = 0 }
 			}
+			if = {
+				limit = { NOT = { has_global_flag = OST_FRONT_FLAG } }
+				ORIGION_update_allies_ll_cap = yes
+			}
+			ORIGION_update_pacific_gui = yes
+			ORIGION_update_africa_gui = yes
+			ORIGION_check_north_africa_fallen = yes
+			ORIGION_check_pacific_fall_events = yes
+			ORIGION_check_usa_invasion_unlock = yes
 		}
 	}
 

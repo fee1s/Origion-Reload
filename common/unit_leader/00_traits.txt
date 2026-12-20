@@ -523,10 +523,7 @@ leader_traits = {
 
 		allowed = {
 			FROM = {
-				OR = {
-					original_tag = ITA
-					original_tag = ETH
-				}
+				original_tag = ITA
 			}
 		}
 
@@ -543,10 +540,7 @@ leader_traits = {
 				division_has_majority_template = irregular_infantry
 			}
 			owner = {
-				OR = {
-					original_tag = ITA
-					original_tag = ETH
-				}
+				original_tag = ITA
 				NOT = {
 					OR = {
 						has_idea = best_of_the_best_spirit
@@ -571,10 +565,7 @@ leader_traits = {
 			modifier = {
 				add = 0.5
 				FROM = { #Looks like the allowed parameter is doing NOTHING :D 
-					OR = {
-						original_tag = ITA
-						original_tag = ETH
-					}
+					original_tag = ITA
 				}
 			}
 		}
@@ -643,9 +634,7 @@ leader_traits = {
 			FROM = {
 				OR = {
 					original_tag = ITA
-					original_tag = SWI
 					original_tag = SWE
-					original_tag = BRA
 				}
 			}
 		}
@@ -659,9 +648,7 @@ leader_traits = {
 			owner = {
 				OR = {
 					original_tag = ITA
-					original_tag = SWI
 					original_tag = SWE
-					original_tag = BRA
 				}
 				NOT = {
 					OR = {
@@ -683,10 +670,7 @@ leader_traits = {
 			modifier = {
 				add = 0.5
 				FROM = { #Looks like the allowed parameter is doing NOTHING :D 
-					OR = {
-						original_tag = ITA
-						original_tag = SWI
-					}
+					original_tag = ITA
 				}
 			}
 		}
@@ -2319,7 +2303,7 @@ leader_traits = {
 		trait_type = personality_trait
 
 		allowed = {
-			FROM = { original_tag = TUR }
+			always = no
 		}
 
 		new_commander_weight = {

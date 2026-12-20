@@ -69,13 +69,6 @@ political_actions = {
 	visible = {
 		if = {
 			limit = {
-				has_dlc = "By Blood Alone"
-			}
-			NOT = { original_tag = SWI }
-			NOT = { has_country_flag = SWI_can_use_political_actions }
-		}
-		if = {
-			limit = {
 				has_dlc = "Arms Against Tyranny"
 			}
 			NOT = {
@@ -101,7 +94,7 @@ prospect_for_resources = {
 	icon = generic_prospect_for_resources
 
 	allowed = {
-		has_dlc = "Waking the Tiger"
+		ORIGION_is_playable_country = yes
 	}
 }
 
@@ -148,39 +141,12 @@ generic_purchase_old_ships_category = {
 	allowed = {
 		OR = {
 			AND = {
-				original_tag = ETH
-				has_dlc = "By Blood Alone"
-			}
-			AND = {
 				original_tag = SWE
 				has_dlc = "Arms Against Tyranny"
 			}
 			AND = {
 				original_tag = DEN
 				has_dlc = "Arms Against Tyranny"
-			}
-			# TODO JUNO: Add dlc checks
-			AND = {
-				original_tag = BRA
-				has_dlc = "Trial of Allegiance"
-			}
-			AND = {
-				original_tag = CHL
-				has_dlc = "Trial of Allegiance"
-			}
-			AND = {
-				original_tag = ARG
-				has_dlc = "Trial of Allegiance"
-			}
-
-			AND = {
-				original_tag = URG
-				has_dlc = "Trial of Allegiance"
-			}
-
-			AND = {
-				original_tag = PAR
-				has_dlc = "Trial of Allegiance"
 			}
 		}
 	}
@@ -202,7 +168,6 @@ generic_refit_civilian_ships_category = {
 		OR = {
 			original_tag = DEN
 			original_tag = FIN
-			original_tag = ICE
 		}
 		has_dlc = "Arms Against Tyranny"
 	}

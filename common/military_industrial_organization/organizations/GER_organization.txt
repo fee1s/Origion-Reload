@@ -121,13 +121,7 @@ GER_junkers_organization = {
 	icon = GFX_idea_junkers
 	
 	allowed = {	 
-		OR = {
-			tag = GER 
-			AND = {
-				tag = ETH
-				has_dlc = "By Blood Alone"
-			}
-		}
+		tag = GER
 	}
 }
 
@@ -171,13 +165,7 @@ GER_mauser_organization = {
 	icon = GFX_idea_mauser
 	
 	allowed = {	 
-		OR = {
-			tag = GER 
-			AND = {
-				tag = ETH
-				has_dlc = "By Blood Alone"
-			}
-		}
+		tag = GER
 	}
 	
 	available = {
@@ -200,24 +188,5 @@ GER_mauser_organization = {
 				}
 			}
 		}
-	}
-}
-
-GER_opel_organization = {
-	include = generic_motorized_mechanized_organization
-	icon = GFX_idea_opel
-	
-	allowed = {	
-		tag = GER
-	}
-	
-	available = {
-		# When in a Foreign MIO, countries need to be at peace with original country
-		IF = {
-			limit = {
-				FROM = { NOT = { original_tag = GER } }
-			}
-			FROM = { NOT = { has_war_with = GER } }
-		}	
 	}
 }

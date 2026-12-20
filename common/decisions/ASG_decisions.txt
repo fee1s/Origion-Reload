@@ -8,8 +8,13 @@ ASG_category = {
 
 		fire_only_once = no
 		cost = 0
+		ai_will_do = { base = 0 }
 
 		complete_effect = {
+			if = {
+				limit = { NOT = { check_variable = { GLOBAL.ASG_military_plotted_tick = GLOBAL.ASG_number_of_executed_ticks } } }
+				ASG_replot_military_graph = yes
+			}
 			set_country_flag = open_military_line_graph_gui
 		}
 	}
@@ -22,8 +27,13 @@ ASG_category = {
 
 		fire_only_once = no
 		cost = 0
+		ai_will_do = { base = 0 }
 
 		complete_effect = {
+			if = {
+				limit = { NOT = { check_variable = { GLOBAL.ASG_manpower_plotted_tick = GLOBAL.ASG_number_of_executed_ticks } } }
+				ASG_replot_manpower_graph = yes
+			}
 			set_country_flag = open_manpower_line_graph_gui
 		}
 	}
@@ -36,8 +46,13 @@ ASG_category = {
 
 		fire_only_once = no
 		cost = 0
+		ai_will_do = { base = 0 }
 
 		complete_effect = {
+			if = {
+				limit = { NOT = { check_variable = { GLOBAL.ASG_casualties_plotted_tick = GLOBAL.ASG_number_of_executed_ticks } } }
+				ASG_replot_casualties_graph = yes
+			}
 			set_country_flag = open_casualties_line_graph_gui
 		}
 	}

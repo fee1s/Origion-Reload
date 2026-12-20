@@ -375,8 +375,6 @@ focus_tree = {
 			
 			hidden_effect = {
 				annex_country = { target = EST }
-				annex_country = { target = LAT }
-				annex_country = { target = LIT }
 
 				transfer_state = 630
 				transfer_state = 75
@@ -2816,6 +2814,13 @@ focus_tree = {
 				custom_effect_tooltip = generic_skip_one_line_tt
 				unlock_mio_trait_tooltip = SOV_mio_trait_merge_plant_no_172
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			every_military_industrial_organization = {
+				limit = {
+					has_mio_trait = SOV_mio_trait_merge_automobile_tool_plant
+				}
+				unlock_mio_trait_tooltip = SOV_mio_trait_merge_automobile_tool_plant
+			}
 		}
 	}
 
@@ -3130,7 +3135,7 @@ focus_tree = {
         x = -1
         y = 3
 		relative_position_id = SOV_form_the_stavka
-		cost = 10
+		cost = 5
 		
 		completion_reward = {		
 			custom_effect_tooltip = SOV_expand_supplies_tt   
