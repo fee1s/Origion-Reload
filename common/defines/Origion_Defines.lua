@@ -90,7 +90,7 @@ NDefines.NMilitary.ENEMY_AIR_SUPERIORITY_IMPACT = -0.2 -- Дебафф от кр
 NDefines.NMilitary.ENEMY_AIR_SUPERIORITY_SPEED_IMPACT = -0.075 -- Дебафф на скорость от красного воздуха (уменьшено)
 
 NDefines.NMilitary.ENEMY_AIR_SUPERIORITY_DEFENSE = 0.7 -- Одно из значений в формуле рассчета дебаффа на защиту от цвета воздуха (используются значения из версии 1.17.3)
-NDefines.NMilitary.ENEMY_AIR_SUPERIORITY_DEFENSE_STEEPNESS = 112 -- Скорость получения дебаффа (используются значения из версии 1.17.3)
+NDefines.NMilitary.ENEMY_AIR_SUPERIORITY_DEFENSE_STEEPNESS = 42 -- Скорость получения дебаффа (--используются значения из версии 1.17.3--), 21.12.26 - 42 (важное исправление логики роста сокращения урона штурмовиков, максимальный резист вновь при 65)
 
 NDefines.NMilitary.LAND_COMBAT_FORT_DAMAGE_CHANCE = 15 -- Шанс нанести урон укреплению
 
@@ -202,7 +202,7 @@ NDefines.NAir.ESCORT_FACTOR = 3 -- (2 -> 3) to make sure that escorted planes ar
 
 NDefines.NAir.DISRUPTION_DEFENCE_SPEED_FACTOR = 170
 
-NDefines.NAir.ANTI_AIR_ATTACK_TO_DAMAGE_REDUCTION_FACTOR = 1.0 -- возвращение к стандартному значению
+NDefines.NAir.ANTI_AIR_ATTACK_TO_DAMAGE_REDUCTION_FACTOR = 1.16 -- Ключевая переменная на множителе рассчета сокращения урона от штурмовиков в зависимости от воздушной атаки дивизии (ORIGION LONG STORY, HI SPQR)
 
 -- Единственный лвл обученности у авиации
 
