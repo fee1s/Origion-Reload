@@ -377,6 +377,18 @@ on_actions = {
 				}
 				ORIGION_check_city_fall_news = yes
 			}
+			#if = {
+			#	limit = {
+			#		FROM.FROM = {
+			#			OR = {
+			#				state = ...
+			#				state = ...
+			#			}
+			#			NOT = { any_state_division = { OWNER = { has_war_with = ROOT } } }
+			#		}
+			#	}
+			#	ROOT = { transfer_state = FROM.FROM }
+			#}
 		}
 	}
     on_startup = {
