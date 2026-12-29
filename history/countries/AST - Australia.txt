@@ -28,15 +28,14 @@ set_stability = 0.8
 set_war_support = 0.3
 set_research_slots = 3
 
-add_dynamic_modifier = {
-    modifier = AST_economy_1_dm
-}
-set_variable = { AST_economy_dm_stability_factor = -0.15 }
+add_dynamic_modifier = { modifier = AST_economy_1_dm }
+set_variable = { AST_economy_dm_stability_factor = -0.2 }
 set_variable = { AST_economy_dm_consumer_goods_expected_value = 0.15 }
-set_variable = { AST_economy_dm_industrial_capacity_factory = -0.15 }
-set_variable = { AST_economy_dm_industrial_capacity_dockyard = -0.15 }
+set_variable = { AST_economy_dm_industrial_capacity_factory = -0.2 }
+set_variable = { AST_economy_dm_production_factory_max_efficiency_factor = -0.05 }
 # army
-set_variable = { AST_army_dm_conscription_factor = 0.1 }
+add_dynamic_modifier = { modifier = AST_army_dm }
+set_variable = { AST_army_dm_conscription_factor = -0.5 }
 
 # Starting tech
 set_technology = {

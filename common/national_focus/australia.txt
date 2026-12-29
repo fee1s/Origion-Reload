@@ -14,8 +14,6 @@
 	
 	continuous_focus_position = { x = 50 y = 1100 }
 	
-	#shared_focus = bracing_for_the_inevitable
-	
 	focus = {
 		id = AST_support_the_policy_of_appeasement
 		icon = GFX_focus_AST_a_democratic_bulwark
@@ -31,7 +29,7 @@
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-            add_political_power = 50		
+            add_political_power = 60		
 			modify_tech_sharing_bonus = {
  				id = commonwealth_research
  				bonus = 0.05
@@ -54,14 +52,6 @@
 		y = 1
 
 		cost = 5
-
-		ai_will_do = {
-			factor = 4
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
@@ -69,6 +59,173 @@
 			add_to_variable = { 
 			    AST_economy_dm_production_speed_infrastructure_factor = 0.15
 				tooltip = production_speed_infrastructure_factor_tt
+			}
+		}
+	}
+
+	focus = {
+		id = AST_national_roads_board
+		icon = GFX_focus_generic_road_investment
+		relative_position_id = AST_standard_gauge_railway
+		prerequisite = { focus = AST_standard_gauge_railway }
+		x = -1
+		y = 1
+
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			415 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			261 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			419 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AST_bureau_of_industry
+		icon = GFX_focus_AST_new_south_wales_government_railways
+		prerequisite = { focus = AST_national_roads_board }
+		x = -1
+		y = 1
+		relative_position_id = AST_national_roads_board
+
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					can_construct_building = industrial_complex
+					is_core_of = ROOT
+				}
+				prioritize = { 261 415 417 419 }
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 3
+			}
+		}
+	}
+
+	focus = {
+		id = AST_industrial_conscription
+		icon = GFX_focus_AST_riling_veterans
+		prerequisite = { focus = AST_bureau_of_industry }
+		prerequisite = { focus = AST_south_australian_housing_trust }
+		x = 1
+		y = 1
+		relative_position_id = AST_bureau_of_industry
+
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					can_construct_building = arms_factory
+					is_core_of = ROOT
+				}
+				prioritize = { 261 415 417 419 }
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 3
+			}
+		}
+	}
+
+	focus = {
+		id = AST_national_defense_institute
+		icon = GFX_focus_research
+		prerequisite = { focus = AST_industrial_conscription }
+		x = 0
+		y = 1
+		relative_position_id = AST_industrial_conscription
+
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1.0
+				uses = 1
+				technology = concentrated_industry5
+				technology = dispersed_industry5
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_research_slot = 1
+		}
+	}
+	
+	focus = {
+		id = AST_new_zealand_steel
+		icon = GFX_focus_generic_steel
+		prerequisite = { focus = AST_national_defense_institute }
+		x = -1
+		y = 1
+		relative_position_id = AST_national_defense_institute
+
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available = {
+			controls_state = 712
+		}
+
+		completion_reward = {
+			712 = {
+				add_resource = {
+					type = steel
+					amount = 12
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AST_taranaki_oil
+		icon = GFX_goal_generic_oil_refinery
+		prerequisite = { focus = AST_national_defense_institute }
+		x = 1
+		y = 1
+		relative_position_id = AST_national_defense_institute
+
+		cost = 5
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		available = {
+			controls_state = 712
+		}
+
+		completion_reward = {
+			712 = {
+				add_resource = {
+					type = oil
+					amount = 12
+				}
 			}
 		}
 	}
@@ -82,23 +239,27 @@
 		relative_position_id = AST_standard_gauge_railway
 
 		cost = 5
-
-		ai_will_do = {
-			factor = 5
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			every_owned_state = {
+			random_owned_controlled_state = {
 				limit = {
-					OR = {
-						state = 420 state = 711
-					}
+					can_construct_building = infrastructure
+					is_core_of = ROOT
 				}
+				prioritize = { 711 }
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					can_construct_building = infrastructure
+					is_core_of = ROOT
+				}
+				prioritize = { 420 }
 				add_building_construction = {
 					type = infrastructure
 					level = 1
@@ -117,34 +278,21 @@
 		relative_position_id = AST_western_australian_government_railways
 
 		cost = 10
-
-		ai_will_do = {
-			factor = 5
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			every_core_state = {
+			random_owned_controlled_state = {
 				limit = {
-					is_fully_controlled_by = ROOT
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
+					can_construct_building = industrial_complex
+					is_core_of = ROOT
 				}
-				display_individual_scopes = yes
-				random_select_amount = 2
-				add_extra_state_shared_building_slots = 2
+				prioritize = { 261 415 417 419 }
 				add_building_construction = {
 					type = industrial_complex
 					level = 2
 					instant_build = yes
 				}
+				add_extra_state_shared_building_slots = 3
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			416 = {
@@ -164,23 +312,16 @@
 		x = 5
 		y = 0
 
-		cost = 5
-
-		ai_will_do = {
-			factor = 3
-		}
-
 		available = {
-			date > 1937.8.1
+			date > 1937.10.1
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
+		cost = 5
 		search_filters = { FOCUS_FILTER_POLITICAL }
 
 		completion_reward = {
-			add_political_power = 120
+			add_political_power = 100
+			add_stability = 0.05
 			add_war_support = 0.05
 		}
 	}
@@ -194,30 +335,12 @@
 		relative_position_id = AST_establish_advisory_war_council
 
 		cost = 10
-
-		ai_will_do = {
-			factor = 8
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
 			custom_effect_tooltip = AST_modify_economy_dm_tt
-			add_to_variable = { 
-			    AST_economy_dm_consumer_goods_expected_value = -0.025
-				tooltip = consumer_goods_expected_tt
-			}
-			add_to_variable = { 
-			    AST_economy_dm_stability_factor = 0.05
-				tooltip = stability_factor_tt
-			}
-			add_to_variable = { 
-			    AST_economy_dm_industrial_capacity_factory = 0.05
-				tooltip = industrial_capacity_factory_tt
-			}
+			add_to_variable = { AST_economy_dm_consumer_goods_expected_value = -0.025 tooltip = consumer_goods_expected_tt }
+			add_to_variable = {  AST_economy_dm_stability_factor = 0.05 tooltip = stability_factor_tt }
 		}
 	}
 	
@@ -230,30 +353,12 @@
 		relative_position_id = AST_national_security_act
 
 		cost = 10
-
-		ai_will_do = {
-			factor = 10
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
 			custom_effect_tooltip = AST_modify_economy_dm_tt
-			add_to_variable = { 
-			    AST_economy_dm_consumer_goods_expected_value = -0.025
-				tooltip = consumer_goods_expected_tt
-			}
-			add_to_variable = { 
-			    AST_economy_dm_stability_factor = 0.05
-				tooltip = stability_factor_tt
-			}
-			add_to_variable = { 
-			    AST_economy_dm_industrial_capacity_factory = 0.05
-				tooltip = industrial_capacity_factory_tt
-			}
+			add_to_variable = { AST_economy_dm_consumer_goods_expected_value = -0.025 tooltip = consumer_goods_expected_tt }
+			add_to_variable = { AST_economy_dm_stability_factor = 0.05 tooltip = stability_factor_tt }
 		}
 	}
 	
@@ -266,71 +371,34 @@
 		relative_position_id = AST_civil_construction_corps
 
 		cost = 10
-
-		ai_will_do = {
-			factor = 5
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			every_core_state = {
+			random_owned_controlled_state = {
 				limit = {
-					is_fully_controlled_by = ROOT
-					free_building_slots = {
-						building = arms_factory
-						size > 0
-						include_locked = yes
-					}
+					can_construct_building = arms_factory
+					is_core_of = ROOT
 				}
-				display_individual_scopes = yes
-				random_select_amount = 2
-				add_extra_state_shared_building_slots = 2
+				prioritize = { 261 415 417 419 }
 				add_building_construction = {
 					type = arms_factory
 					level = 2
 					instant_build = yes
 				}
+				add_extra_state_shared_building_slots = 2
 			}
-			
-			
-		}
-	}
-	
-	focus = {
-		id = AST_Papya_cicvilian_expand
-		icon = GFX_focus_AST_hand_in_glove
-		prerequisite = { focus = AST_south_australian_housing_trust }
-		x = -1
-		y = 1
-		relative_position_id = AST_south_australian_housing_trust
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-
-		completion_reward = {
-			every_owned_state = {
+			random_owned_controlled_state = {
 				limit = {
-					OR = {
-						state = 616 state = 782 state = 421
-					}
+					can_construct_building = arms_factory
+					is_core_of = ROOT
 				}
+				prioritize = { 261 415 417 419 }
 				add_building_construction = {
-					type = infrastructure
+					type = arms_factory
 					level = 2
 					instant_build = yes
 				}
+				add_extra_state_shared_building_slots = 2
 			}
 		}
 	}
@@ -345,243 +413,37 @@
 		relative_position_id = AST_allied_works_council
 
 		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			every_core_state = {
-				limit = {
-					is_fully_controlled_by = ROOT
-					free_building_slots = {
-						building = arms_factory
-						size > 0
-						include_locked = yes
-					}
-				}
-				display_individual_scopes = yes
-				random_select_amount = 3
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = arms_factory
-					level = 2
-					instant_build = yes
-				}
-			}
-		}
-	}
-	
-	focus = {
-		id = AST_national_roads_board
-		icon = GFX_focus_generic_road_investment
-		relative_position_id = AST_standard_gauge_railway
-		prerequisite = { focus = AST_standard_gauge_railway }
-		x = -1
-		y = 1
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 8
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-
-		completion_reward = {
-			every_owned_state = {
-				limit = {
-					OR = {
-						state = 260 state = 602
-					}
-				}
-				add_building_construction = {
-					type = infrastructure
-					level = 2
-					instant_build = yes
-				}
-			}
-		}
-	}
-
-	focus = {
-		id = AST_bureau_of_industry
-		icon = GFX_focus_AST_new_south_wales_government_railways
-		prerequisite = { focus = AST_national_roads_board }
-		x = -1
-		y = 1
-		relative_position_id = AST_national_roads_board
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-
-		completion_reward = {
-			random_owned_controlled_state = {
-				prioritize = { 260 602 }
-				limit = {				
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = industrial_complex
-					level = 2
-					instant_build = yes
-				}
-				set_state_flag = AST_bureau_of_industry_IC1
-			}
-		}
-	}
-
-	focus = {
-		id = AST_industrial_conscription
-		icon = GFX_focus_AST_riling_veterans
-		prerequisite = { focus = AST_bureau_of_industry }
-		x = -1
-		y = 1
-		relative_position_id = AST_bureau_of_industry
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no		
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-
-		completion_reward = {
-			every_core_state = {
-				limit = {
-					is_fully_controlled_by = ROOT
-					free_building_slots = {
-						building = arms_factory
-						size > 1
-						include_locked = yes
-					}
-				}
-				display_individual_scopes = yes
-				random_select_amount = 2
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = arms_factory
-					level = 2
-					instant_build = yes
-				}
-			}
-		}
-	}
-
-	focus = {
-		id = AST_national_defense_institute
-		icon = GFX_focus_research
-		prerequisite = { focus = AST_industrial_conscription }
-		prerequisite = { focus = AST_Papya_cicvilian_expand }
-		x = 1
-		y = 1
-		relative_position_id = AST_industrial_conscription
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 35
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			add_tech_bonus = {
-				name = industrial_bonus
-				bonus = 1.0
-				uses = 1
-				technology = concentrated_industry5
-				technology = dispersed_industry5
-			}
-			
+			custom_effect_tooltip = AST_modify_economy_dm_tt
+			add_to_variable = { AST_economy_dm_production_factory_max_efficiency_factor = 0.05 tooltip = production_factory_max_efficiency_factor_tt }
 			custom_effect_tooltip = generic_skip_one_line_tt
-			
-			add_research_slot = 1
-		}
-	}
-	
-	focus = {
-		id = AST_new_zealand_steel
-		icon = GFX_focus_generic_steel
-		prerequisite = { focus = AST_national_defense_institute }
-		x = -1
-		y = 1
-		relative_position_id = AST_national_defense_institute
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-
-		completion_reward = {
-			260 = {
-				add_resource = {
-					type = steel
-					amount = 18
+			random_owned_controlled_state = {
+				limit = {
+					can_construct_building = arms_factory
+					is_core_of = ROOT
 				}
+				prioritize = { 261 415 417 419 }
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 3
 			}
-		}
-	}
-
-	focus = {
-		id = AST_taranaki_oil
-		icon = GFX_goal_generic_oil_refinery
-		prerequisite = { focus = AST_national_defense_institute }
-		x = 1
-		y = 1
-		relative_position_id = AST_national_defense_institute
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_INDUSTRY }
-
-		completion_reward = {
-			260 = {
-				add_resource = {
-					type = oil
-					amount = 18
+			random_owned_controlled_state = {
+				limit = {
+					can_construct_building = arms_factory
+					is_core_of = ROOT
 				}
+				prioritize = { 261 415 417 419 }
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 3
 			}
 		}
 	}
@@ -598,30 +460,16 @@
 		y = 1
 		relative_position_id = AST_establish_advisory_war_council
 
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
 		available = {
 		    date > 1939.9.1
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
+		cost = 10
 		completion_reward = {
 			custom_effect_tooltip = AST_modify_economy_dm_tt
-			add_to_variable = { 
-			    AST_economy_dm_stability_factor = 0.05
-				tooltip = stability_factor_tt
-			}
-			add_to_variable = { 
-			    AST_economy_dm_production_factory_max_efficiency_factor = 0.05
-				tooltip = production_factory_max_efficiency_factor_tt
-			}
+			add_to_variable = { AST_economy_dm_stability_factor = 0.05 tooltip = stability_factor_tt }
+			add_to_variable = { AST_army_dm_conscription_factor = 0.3 tooltip = conscription_factor_tt }
+			add_to_variable = { AST_army_dm_mobilization_speed = 0.25 tooltip = mobilization_speed_tt }
 		}
 	}
 	
@@ -633,51 +481,12 @@
 		y = 1
 		relative_position_id = AST_volunteer_defence_corps
 
-		cost = 5
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {  }
+		cost = 10
 
 		completion_reward = {
-			custom_effect_tooltip = AST_modify_army_dm_tt
-			add_to_variable = { 
-			    AST_army_dm_conscription = 0.005
-				tooltip = conscription_tt
-			}
-			add_to_variable = { 
-			    AST_army_dm_mobilization_speed = 0.25
-				tooltip = mobilization_speed_tt
-			}
-			
-			custom_effect_tooltip = generic_skip_one_line_tt
-			
 			add_war_support = 0.1
-		}
-	}
-	
-	focus = {
-		id = AST_defending_the_papua
-		icon = GFX_focus_AST_until_the_tide_of_battle_swings
-		prerequisite = { focus = AST_swpa_protector }
-		x = 1
-		y = 1
-		relative_position_id = AST_swpa_protector
-
-		cost = 5
-
-		ai_will_do = {
-			
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {  }
-
-		completion_reward = {
-		    custom_effect_tooltip = AST_defending_the_papua_tt
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = AST_defending_the_papua_tt
 		    hidden_effect = {
 			    261 = {
 				    set_building_level = {
@@ -762,29 +571,20 @@
 	focus = {
 		id = AST_preparing_for_the_isolation
 		icon = GFX_focus_generic_central_planning
-		prerequisite = { focus = AST_swpa_protector }
 		prerequisite = { focus = AST_rationing_and_recycling }
 		x = 0
 		y = 2
-		relative_position_id = AST_swpa_protector
+		relative_position_id = AST_rationing_and_recycling
 
 		cost = 10
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {  }
-
 		completion_reward = {
 			custom_effect_tooltip = AST_modify_economy_dm_tt
-			add_to_variable = { 
-			    AST_economy_dm_local_resources_factor = 0.1
-				tooltip = local_resources_factor_tt
-			}
-			
+			add_to_variable = { AST_economy_dm_stability_factor = 0.05 tooltip = stability_factor_tt }
+			add_to_variable = { AST_economy_dm_local_resources_factor = 0.1 tooltip = local_resources_factor_tt }
 			custom_effect_tooltip = generic_skip_one_line_tt
-			
 			add_tech_bonus = {
+				name = AST_preparing_for_the_isolation
 				bonus = 1.00
 				uses = 2
 				category = excavation_tech
@@ -795,28 +595,20 @@
 	focus = {
 		id = AST_hes_going_south
 		icon = GFX_focus_jap_strike_south
-		prerequisite = { focus = AST_preparing_for_the_isolation }
-		prerequisite = { focus = AST_defending_the_papua }
+		prerequisite = { focus = AST_swpa_protector}
+		prerequisite = { focus = AST_citizen_military_forces }
 		x = 1
-		y = 3
+		y = 1
 		relative_position_id = AST_swpa_protector
 
-		cost = 5
 		available = {
 		    date > 1941.5.1
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {  }
-
-		completion_reward = {		
-			custom_effect_tooltip = AST_modify_economy_dm_tt
-			add_to_variable = { 
-			    AST_economy_dm_local_resources_factor = 0.1
-				tooltip = local_resources_factor_tt
-			}
+		cost = 10
+		completion_reward = {
+			custom_effect_tooltip = AST_modify_army_dm_tt
+			add_to_variable = { AST_army_dm_conscription_factor = 0.1 tooltip = conscription_factor_tt }
 		}
 	}
 	
@@ -829,12 +621,6 @@
 		relative_position_id = AST_hes_going_south
 
 		cost = 10
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {  }
-
 		completion_reward = {
 			if = {
 			    limit = {
@@ -849,12 +635,12 @@
 			}
 			if = {
 			    limit = {
-				    has_full_control_of_state = 418
+				    has_full_control_of_state = 417
 				}
-				418 = {
+				417 = {
 				    add_resource = {
 				    	type = steel
-				    	amount = 12
+				    	amount = 8
 				    }
 			    }
 			}
@@ -865,18 +651,11 @@
 				419 = {
 				    add_resource = {
 				    	type = steel
-				    	amount = 12
+				    	amount = 6
 				    }
-			    }
-			}
-			if = {
-			    limit = {
-				    has_full_control_of_state = 419
-				}
-				419 = {
-				    add_resource = {
+					add_resource = {
 				    	type = tungsten
-				    	amount = 16
+				    	amount = 8
 				    }
 			    }
 			}
@@ -887,12 +666,9 @@
 		id = AST_operation_cartwheel
 		icon = GFX_focus_AST_ringed_by_embrace
 		prerequisite = { focus = AST_hes_going_south }
+		relative_position_id = AST_hes_going_south
 		x = 1
 		y = 1
-		relative_position_id = AST_hes_going_south
-
-		cost = 2
-		
 		available = {
 		    custom_trigger_tooltip = {
 			    tooltip = AST_operation_cartwheel_tt
@@ -902,16 +678,51 @@
 			    }
 			}
 		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {  }
-
+		cost = 2.2
 		completion_reward = {
 			add_timed_idea = {
 			    idea = AST_operation_cartwheel_idea
-				days = 60
+				days = 30
+			}
+		}
+	}
+
+	focus = {
+		id = AST_protect_the_homeland
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = AST_steeL_minings }
+		prerequisite = { focus = AST_operation_cartwheel }
+		relative_position_id = AST_steeL_minings
+		x = 1
+		y = 1
+		cost = 10
+		available = {
+			NOT = {
+				custom_trigger_tooltip = {
+					tooltip = AST_operation_cartwheel_tt
+					any_state = {
+						is_controlled_by = JAP
+						is_australian_main_state = yes
+					}
+				}
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = AST_modify_economy_dm_tt
+			add_to_variable = { AST_economy_dm_production_factory_max_efficiency_factor = 0.025 tooltip = production_factory_max_efficiency_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				limit = {
+					can_construct_building = arms_factory
+					is_core_of = ROOT
+				}
+				prioritize = { 261 415 417 419 }
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
 			}
 		}
 	}
@@ -925,29 +736,12 @@
 		relative_position_id = AST_volunteer_defence_corps
 
 		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
 		completion_reward = {
 			custom_effect_tooltip = AST_modify_army_dm_tt
-			add_to_variable = { 
-			    AST_army_dm_conscription = 0.005
-				tooltip = conscription_tt
-			}
-			add_to_variable = { 
-			    AST_army_dm_mobilization_speed = 0.25
-				tooltip = mobilization_speed_tt
-			}
-			
-			custom_effect_tooltip = generic_skip_one_line_tt
-			
-			add_war_support = 0.05
+			add_to_variable = { AST_army_dm_conscription_factor = 0.3 tooltip = conscription_factor_tt }
+			add_to_variable = { AST_army_dm_mobilization_speed = 0.25 tooltip = mobilization_speed_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt	
+			add_war_support = 0.1
 		}
 	}
 	
@@ -955,54 +749,47 @@
 		id = AST_preparation_for_the_crusader
 		icon = GFX_focus_AST_crusader
 		prerequisite = { focus = AST_citizen_military_forces }
-		x = 0
-		y = 2
-		relative_position_id = AST_citizen_military_forces
-
-		cost = 5
-		
-		available = {
-		    date > 1941.8.1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			add_timed_idea = {
-			    idea = AST_preparation_for_the_crusader_idea
-				days = 120
-			}
-		}
-	}
-	
-	focus = {
-		id = AST_lessons_of_the_war
-		icon = GFX_focus_AST_rats_tobruk
-		prerequisite = { focus = AST_citizen_military_forces }
 		x = 1
 		y = 1
 		relative_position_id = AST_citizen_military_forces
 
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
+		available = {
+		    date > 1941.9.1
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {  }
-
+		cost = 10
 		completion_reward = {
-			add_tech_bonus = {
-				bonus = 1.0
-				uses = 1
-				technology = advanced_medium_tank_chassis
-				technology = advanced_heavy_tank_chassis
+			add_timed_idea = {
+			    idea = AST_preparation_for_the_crusader_idea
+				days = 90
 			}
+		}
+	}
+
+	focus = {
+		id = AST_help_in_europe
+		icon = GFX_focus_AST_australia_first
+		prerequisite = { focus = AST_preparation_for_the_crusader }
+		prerequisite = { focus = AST_CSIR }
+		relative_position_id = AST_preparation_for_the_crusader
+		x = 1
+		y = 1
+		cost = 10
+		available = {
+			date > 1942.5.1
+			NOT = {
+				custom_trigger_tooltip = {
+					tooltip = AST_operation_cartwheel_tt
+					any_state = {
+						is_controlled_by = JAP
+						is_australian_main_state = yes
+					}
+				}
+			}
+		}
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			
 		}
 	}
 
@@ -1014,42 +801,20 @@
 		y = 1
 		relative_position_id = AST_national_security_act
 
-		cost = 5
-
-		ai_will_do = {
-			factor = 5
-		}
-
 		available = {
 			date > 1939.9.1
 		}
 
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
+		cost = 5
 		search_filters = { FOCUS_FILTER_STABILITY FOCUS_FILTER_INDUSTRY }
-
 		completion_reward = {
 			custom_effect_tooltip = AST_swap_economy_dm_tt
-			add_to_variable = { 
-			    AST_economy_dm_consumer_goods_expected_value = -0.05
-				tooltip = consumer_goods_expected_tt
-			}
-			add_to_variable = { 
-			    AST_economy_dm_stability_factor = 0.05
-				tooltip = stability_factor_tt
-			}
-			add_to_variable = { 
-			    AST_economy_dm_industrial_capacity_factory = 0.1
-				tooltip = industrial_capacity_factory_tt
-			}
+			add_to_variable = { AST_economy_dm_consumer_goods_expected_value = -0.05 tooltip = consumer_goods_expected_tt }
+			add_to_variable = { AST_economy_dm_stability_factor = 0.05 tooltip = stability_factor_tt }
+			add_to_variable = { AST_economy_dm_industrial_capacity_factory = 0.1 tooltip = industrial_capacity_factory_tt }
 			hidden_effect = {
-			    remove_dynamic_modifier = {
-			        modifier = AST_economy_1_dm
-			    }
-				add_dynamic_modifier = {
-			        modifier = AST_economy_2_dm
-			    }
+			    remove_dynamic_modifier = { modifier = AST_economy_1_dm }
+				add_dynamic_modifier = { modifier = AST_economy_2_dm }
 			}
 		}
 	}
@@ -1058,30 +823,22 @@
 		id = AST_rationing_and_recycling
 		icon = GFX_focus_AST_rural_concessions
 		prerequisite = { focus = AST_invest_in_victory }
+		prerequisite = { focus = AST_swpa_protector }
 		x = 1
 		y = 1
 		relative_position_id = AST_invest_in_victory
 
 		cost = 10
-
-		ai_will_do = {
-			factor = 5
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_INDUSTRY }
-
 		completion_reward = {
 			418 = {
 				add_resource = {
 					type = steel
-					amount = 24
+					amount = 12
 				}
 				add_resource = {
 					type = aluminium
-					amount = 16
+					amount = 8
 				}
 			}
 			419 = {
@@ -1105,34 +862,62 @@
 		y = 1
 		relative_position_id = AST_invest_in_victory
 
-		cost = 10
-
-		ai_will_do = {
-			factor = 15
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
+		cost = 5
 		search_filters = { FOCUS_FILTER_INDUSTRY }
-
 		completion_reward = {
 			custom_effect_tooltip = AST_modify_economy_dm_tt
-			add_to_variable = { 
-			    AST_economy_dm_consumer_goods_expected_value = -0.05
-				tooltip = consumer_goods_expected_tt
-			}
-			add_to_variable = { 
-			    AST_economy_dm_stability_factor = 0.05
-				tooltip = stability_factor_tt
-			}
-			add_to_variable = { 
-			    AST_economy_dm_production_factory_max_efficiency_factor = 0.05
-				tooltip = production_factory_max_efficiency_factor_tt
-			}
-			add_to_variable = { 
-			    AST_economy_dm_industrial_capacity_factory = 0.1
-				tooltip = industrial_capacity_factory_tt
+			add_to_variable = { AST_economy_dm_consumer_goods_expected_value = -0.05 tooltip = consumer_goods_expected_tt }
+			add_to_variable = { AST_economy_dm_stability_factor = 0.05 tooltip = stability_factor_tt }
+			add_to_variable = { AST_economy_dm_industrial_capacity_factory = 0.1 tooltip = industrial_capacity_factory_tt }
+		}
+	}
+
+	focus = {
+		id = AST_department_of_supply_and_development
+		icon = GFX_focus_generic_reinforcing_the_supply_network
+		prerequisite = { focus = AST_fight_work_or_perish focus = AST_rationing_and_recycling }
+		relative_position_id = AST_fight_work_or_perish
+		x = 1
+		y = 1
+
+		cost = 10
+		completion_reward = {
+			custom_effect_tooltip = AST_modify_economy_dm_tt
+			add_to_variable = { AST_economy_dm_local_resources_factor = 0.1 tooltip = local_resources_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = AST_modify_army_dm_tt
+			add_to_variable = { AST_army_dm_supply_consumption_factor = -0.025 tooltip = supply_consumption_factor_tt }
+		}
+	}
+
+	focus = {
+		id = AST_australian_arms_production
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = AST_means_of_war }
+		prerequisite = { focus = AST_department_of_supply_and_development }
+		x = 1
+		y = 1
+		relative_position_id = AST_means_of_war
+		available = {
+			date > 1942.5.1
+		}
+		cost = 10
+		completion_reward = {
+			custom_effect_tooltip = AST_modify_economy_dm_tt
+			add_to_variable = { AST_economy_dm_production_factory_max_efficiency_factor = 0.025 tooltip = production_factory_max_efficiency_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				limit = {
+					can_construct_building = arms_factory
+					is_core_of = ROOT
+				}
+				prioritize = { 261 415 417 419 }
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
 			}
 		}
 	}
@@ -1150,14 +935,9 @@
 		y = 1
 
 		cost = 5
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
-
 		completion_reward = {
-			add_political_power = 100
+			add_political_power = 60
 			add_stability = 0.05
 	    }
 	}
@@ -1171,14 +951,9 @@
 		relative_position_id = AST_dominion_australia
 
 		cost = 5
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
-
 		completion_reward = {
-			add_political_power = 75
+			add_political_power = 60
 		}
 	}
 
@@ -1191,18 +966,9 @@
 		relative_position_id = AST_dominion_australia
 
 		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_TFV_AUTONOMY }
-
 		completion_reward = {
-			add_political_power = 75
+			add_political_power = 60
 		}
 	}
 	
@@ -1210,29 +976,35 @@
 		id = AST_social_programs
 		icon = GFX_focus_AST_australia_first
 		prerequisite = { focus = AST_adopt_westminster focus = AST_strengthen_ties_with_uk }
+		relative_position_id = AST_dominion_australia
 		x = 0
 		y = 2
-		relative_position_id = AST_dominion_australia
-
 		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
 		completion_reward = {
 			custom_effect_tooltip = AST_modify_economy_dm_tt
-			add_to_variable = { 
-			    AST_economy_dm_stability_factor = 0.1
-				tooltip = stability_factor_tt
+			add_to_variable = { AST_economy_dm_stability_factor = 0.05 tooltip = stability_factor_tt }
+		}
+	}
+
+	focus = {
+		id = AST_CSIR
+		icon = GFX_focus_AST_australia_first
+		prerequisite = { focus = AST_social_programs }
+		relative_position_id = AST_social_programs
+		x = 1
+		y = 1
+		cost = 10
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_political_power = 60
+			modify_tech_sharing_bonus = {
+				id = commonwealth_research
+				bonus = 0.03
 			}
 		}
 	}
+
+
 	############################
 	####### ARMY SECTION #######
 	############################
@@ -1247,22 +1019,9 @@
 		prerequisite = { focus = AST_support_the_policy_of_appeasement }
 
 		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_RESEARCH }
-
 		completion_reward = {
 			army_experience = 150
-			custom_effect_tooltip = generic_skip_one_line_tt
-			add_dynamic_modifier = {
-                modifier = AST_army_dm
-            }
 		}
 	}
 	
@@ -1275,16 +1034,7 @@
 		relative_position_id = AST_additional_militia_training
 		
 		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_RESEARCH  }
-
 		completion_reward = {
 			add_tech_bonus = {
 				name = AST_fund_owen_gun_research
@@ -1298,6 +1048,27 @@
 	}
 
 	focus = {
+		id = AST_airborne_defence
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = AST_fund_owen_gun_research }
+		prerequisite = { focus = AST_expand_northern_presence }
+		relative_position_id = AST_fund_owen_gun_research
+		x = 1
+		y = 1
+		cost = 10
+		completion_reward = {
+			mio:AST_lithgow_saf_organization = { add_mio_size = 1 }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_tech_bonus = {
+				name = AST_royal_australian_artillery
+				bonus = 1
+				uses = 1
+                technology = antiair5
+			}
+		}
+	}
+
+	focus = {
 		id = AST_royal_australian_artillery
 		icon = GFX_focus_generic_anti_tank_guns
 		prerequisite = { focus = AST_fund_owen_gun_research }
@@ -1306,16 +1077,7 @@
 		relative_position_id = AST_fund_owen_gun_research
 
 		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_RESEARCH }
-
 		completion_reward = {
 			add_tech_bonus = {
 				name = AST_royal_australian_artillery
@@ -1336,17 +1098,8 @@
 		y = 1
 		relative_position_id = AST_additional_militia_training
 
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
+		cost = 10
 		search_filters = { FOCUS_FILTER_RESEARCH  }
-
 		completion_reward = {
 			add_tech_bonus = {
 				name = AST_sentinel_tank_project
@@ -1374,26 +1127,35 @@
 		relative_position_id = AST_sentinel_tank_project
 
 		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_RESEARCH }
-
 		completion_reward = {
 			add_tech_bonus = {
-				name = motorized_bonus
+				name = AST_daimler_dingo
 				bonus = 1.00
 				technology = mechanised_infantry
 			}
 			add_tech_bonus = {
-			    bonus = 1
+			    name = AST_daimler_dingo
+				bonus = 1
 			    uses = 1
 				technology = tech_maintenance_company2
+			}
+		}
+	}
+
+	focus = {
+		id = AST_specialize_equipment
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = { focus = AST_daimler_dingo }
+		x = -1
+		y = 1
+		relative_position_id = AST_daimler_dingo
+		cost = 10
+		completion_reward = {
+			add_tech_bonus = {
+				name = AST_daimler_dingo
+				bonus = 1.00
+				technology = mechanised_infantry2
 			}
 		}
 	}
@@ -1406,43 +1168,37 @@
 		y = 2
 		relative_position_id = AST_additional_militia_training
 
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
+		cost = 10
 		search_filters = { FOCUS_FILTER_RESEARCH }
-
 		completion_reward = {
-			army_experience = 25
+			mio:AST_lithgow_saf_organization = { add_mio_size = 2 }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_tech_bonus = {
+				name = AST_hmas_assault
+				bonus = 0.5
+				uses = 2
+                technology = tech_military_police
+				technology = tech_military_police2
+			}
 		}
 	}
 
 	focus = {
 		id = AST_introduce_unconventional_warfare
 		icon = GFX_focus_AST_from_picket_line_to_front_line
-		prerequisite = { focus = AST_daimler_dingo focus = AST_royal_australian_artillery focus = AST_hmas_assault}
+		prerequisite = { focus = AST_hmas_assault }
+		prerequisite = { focus = AST_daimler_dingo }
+		prerequisite = { focus = AST_royal_australian_artillery }
+		relative_position_id = AST_daimler_dingo
 		x = 1
 		y = 1
-		relative_position_id = AST_daimler_dingo
-
 		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_RESEARCH  }
-
 		completion_reward = {
-			army_experience = 25
+			mio:AST_new_south_wales_rc_organization = { add_mio_size = 2 }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = AST_modify_army_dm_tt
+			add_to_variable = { AST_army_dm_conscription_factor = 0.1 tooltip = conscription_factor_tt }
 		}
 	}
 
@@ -1450,49 +1206,63 @@
 		id = AST_z_special_unit
 		icon = GFX_goal_generic_amphibious_assault
 		prerequisite = { focus = AST_introduce_unconventional_warfare }
-		x = -1
+		x = -2
 		y = 1
 		relative_position_id = AST_introduce_unconventional_warfare
 
 		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_RESEARCH  }
-
 		completion_reward = {
 			add_tech_bonus = {
+				name = AST_z_special_unit
 				bonus = 1
 				uses = 2
 				technology = marines
 				technology = marines2
 			}
+			add_tech_bonus = {
+				name = AST_z_special_unit
+				bonus = 1
+				uses = 2
+				technology = tech_mountaineers
+				technology = tech_mountaineers2
+			}
+		}
+	}
+
+	focus = {
+		id = AST_lessons_of_the_war
+		icon = GFX_focus_AST_rats_tobruk
+		prerequisite = { focus = AST_introduce_unconventional_warfare }
+		x = 0
+		y = 1
+		relative_position_id = AST_introduce_unconventional_warfare
+		available = {
+			date > 1940.9.1
+		}
+		cost = 10
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.0
+				uses = 1
+				technology = advanced_medium_tank_chassis
+				technology = advanced_heavy_tank_chassis
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = AST_modify_army_dm_tt
+			add_to_variable = { AST_army_dm_supply_consumption_factor = -0.05 tooltip = supply_consumption_factor_tt }
 		}
 	}
 	focus = {
 		id = AST_m_special_unit
 		icon = GFX_focus_AST_all_for_one_one_for_all
 		prerequisite = { focus = AST_introduce_unconventional_warfare }
-		x = 1
+		x = 2
 		y = 1
 		relative_position_id = AST_introduce_unconventional_warfare
 
 		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_RESEARCH  }
-
 		completion_reward = {
 			add_tech_bonus = {
 				name = AST_m_special_unit
@@ -1513,32 +1283,42 @@
 	focus = {
 		id = AST_expand_the_raaf
 		icon = GFX_focus_AST_no1_flying_training_school
+		relative_position_id = AST_additional_militia_training
+		prerequisite = { focus = AST_support_the_policy_of_appeasement }
 		x = 3
 		y = 0
 		cost = 5
-		
-		relative_position_id = AST_additional_militia_training
-		prerequisite = { focus = AST_support_the_policy_of_appeasement }
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
 		search_filters = { FOCUS_FILTER_RESEARCH  }
-
 		completion_reward = {
-			air_experience = 100
+			air_experience = 50
 			custom_effect_tooltip = generic_skip_one_line_tt
 			419 = {
-				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory
 					level = 1
 					instant_build = yes
 				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+
+	focus = {
+		id = AST_expand_the_nzpaf
+		icon = GFX_goal_generic_air_doctrine
+		relative_position_id = AST_expand_the_raaf
+		prerequisite = { focus = AST_expand_the_raaf }
+		x = 2
+		y = 1
+		cost = 5
+		completion_reward = {
+			602 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
 			}
 		}
 	}
@@ -1552,26 +1332,14 @@
 		relative_position_id = AST_expand_the_raaf
 
 		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_RESEARCH  }
-
 		completion_reward = {
-			air_experience = 25
-			custom_effect_tooltip = generic_skip_one_line_tt
 			712 = {
-				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = arms_factory
 					level = 1
 					instant_build = yes
 				}
+				add_extra_state_shared_building_slots = 2
 			}
 		}
 	}
@@ -1579,52 +1347,12 @@
 	focus = {
 		id = AST_cac_woomera
 		icon = GFX_focus_AST_commonwealth_aircraft_corporation_taog
-		prerequisite = { focus = AST_expand_the_raaf }
+		prerequisite = { focus = AST_expand_northern_presence }
+		prerequisite = { focus = AST_expand_the_nzpaf }
 		relative_position_id = AST_expand_the_raaf
-
 		x = 1
 		y = 2
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_RESEARCH  }
-
-		completion_reward = {
-			416 = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = arms_factory
-					level = 1
-					instant_build = yes
-				}
-			}
-		}
-	}
-
-	focus = {
-		id = AST_volunteer_air_observers_corps
-		icon = GFX_focus_AST_coast_watchers
-		prerequisite = { focus = AST_cac_woomera focus = AST_expand_northern_presence }
-		relative_position_id = AST_expand_the_raaf
-
-		x = 0
-		y = 3
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
+		cost = 10
 		completion_reward = {
 			add_tech_bonus = {
 				name = AST_volunteer_air_observers_corps
@@ -1633,6 +1361,46 @@
 				technology = centimetric_radar
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
+			416 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+
+	focus = {
+		id = AST_bomber_focus
+		icon = GFX_goal_generic_occupy_start_war
+		prerequisite = { focus = AST_cac_woomera }
+		relative_position_id = AST_cac_woomera
+		x = 1
+		y = 1
+		cost = 10
+		completion_reward = {
+			416 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+
+	focus = {
+		id = AST_volunteer_air_observers_corps
+		icon = GFX_focus_AST_coast_watchers
+		prerequisite = { focus = AST_cac_woomera }
+		relative_position_id = AST_expand_the_raaf
+		x = 0
+		y = 3
+		cost = 10
+		completion_reward = {
 			420 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
@@ -1647,25 +1415,12 @@
 	focus = {
 		id = AST_death_from_down_under
 		icon = GFX_focus_AST_death_from_down_under_taog
-		prerequisite = { focus = AST_volunteer_air_observers_corps }
-		x = 0
-		y = 4
-		relative_position_id = AST_expand_the_raaf
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_RESEARCH  }
-
+		prerequisite = { focus = AST_volunteer_air_observers_corps focus = AST_bomber_focus }
+		relative_position_id = AST_volunteer_air_observers_corps
+		x = 1
+		y = 1
+		cost = 10
 		completion_reward = {
-			air_experience = 50
-			custom_effect_tooltip = generic_skip_one_line_tt
 			417 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
@@ -1685,44 +1440,13 @@
 	focus = {
 		id = AST_cockatoo_island_shipyards
 		icon = GFX_focus_AST_royal_australian_navy
+		prerequisite = { focus = AST_support_the_policy_of_appeasement }
+		relative_position_id = AST_additional_militia_training
 		x = 6
 		y = 0
-		
-		relative_position_id = AST_additional_militia_training
-		prerequisite = { focus = AST_support_the_policy_of_appeasement }
-
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {  FOCUS_FILTER_INDUSTRY }
-			
+		cost = 5	
 		completion_reward = {
 			navy_experience = 150
-			custom_effect_tooltip = generic_skip_one_line_tt
-			every_core_state = {
-				limit = {
-					is_fully_controlled_by = ROOT
-					is_coastal = yes
-					free_building_slots = {
-						building = dockyard
-						size > 1
-						include_locked = yes
-					}
-				}
-				random_select_amount = 1
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = dockyard
-					level = 2
-					instant_build = yes
-				}
-			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			416 = {
 				add_resource = {
@@ -1736,42 +1460,13 @@
 	focus = {
 		id = AST_kangaroo_point_shipyards
 		icon = GFX_focus_AST_eureka_stockade_monument_rally
+		prerequisite = { focus = AST_support_the_policy_of_appeasement }
+		relative_position_id = AST_cockatoo_island_shipyards
 		x = 2
 		y = 0
-		relative_position_id = AST_cockatoo_island_shipyards
-		prerequisite = { focus = AST_support_the_policy_of_appeasement }
-		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {  FOCUS_FILTER_INDUSTRY }
-
+		cost = 5
 		completion_reward = {
 			navy_experience = 25
-			custom_effect_tooltip = generic_skip_one_line_tt
-			every_core_state = {
-				limit = {
-					is_fully_controlled_by = ROOT
-					is_coastal = yes
-					free_building_slots = {
-						building = dockyard
-						size > 1
-						include_locked = yes
-					}
-				}
-				random_select_amount = 1
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = dockyard
-					level = 2
-					instant_build = yes
-				}
-			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			416 = {
 				add_resource = {
@@ -1786,29 +1481,10 @@
 		id = AST_pacific_area_navy
 		icon = GFX_focus_AST_british_pacific_fleet
 		prerequisite = { focus = AST_cockatoo_island_shipyards focus = AST_kangaroo_point_shipyards }
+		relative_position_id = AST_cockatoo_island_shipyards
 		x = 1
 		y = 1
-		relative_position_id = AST_cockatoo_island_shipyards
-
 		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH  }
-
 		completion_reward = {
 			navy_experience = 15
 			518 = {
@@ -1823,6 +1499,43 @@
 					amount = 8
 				}
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				limit = {
+					is_fully_controlled_by = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				prioritize = { 261 415 417 419 711 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_fully_controlled_by = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				prioritize = { 261 415 417 419 711 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 	
@@ -1830,21 +1543,10 @@
 		id = AST_scrap_iron_flotilla
 		icon = GFX_focus_AST_stretch_the_fleet
 		prerequisite = { focus = AST_pacific_area_navy }
+		relative_position_id = AST_pacific_area_navy
 		x = -1
 		y = 1
-		relative_position_id = AST_pacific_area_navy
-
 		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_RESEARCH  }
-
 		completion_reward = {
 			add_tech_bonus = {
 				name = AST_scrap_iron_flotilla
@@ -1856,7 +1558,7 @@
 			261 = {
 				add_resource = {
 					type = steel
-					amount = 3
+					amount = 6
 				}
 			}
 		}
@@ -1866,21 +1568,10 @@
 		id = AST_royal_australian_submarine_service
 		icon = GFX_focus_AST_dalfram_dispute
 		prerequisite = { focus = AST_pacific_area_navy }
+		relative_position_id = AST_pacific_area_navy
 		x = 1
 		y = 1
-		relative_position_id = AST_pacific_area_navy
-
 		cost = 10
-
-		ai_will_do = {
-			factor = 1
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = { FOCUS_FILTER_RESEARCH  }
-
 		completion_reward = {
 			add_tech_bonus = {
 				name = AST_royal_australian_submarine_service
@@ -1892,7 +1583,57 @@
 			261 = {
 				add_resource = {
 					type = steel
-					amount = 3
+					amount = 6
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AST_naval_auxiliary_patrol
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = AST_scrap_iron_flotilla }
+		prerequisite = { focus = AST_royal_australian_submarine_service }
+		x = 1
+		y = 1
+		relative_position_id = AST_scrap_iron_flotilla
+
+		cost = 10
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_fully_controlled_by = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				prioritize = { 261 415 417 419 711 }
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					is_fully_controlled_by = ROOT
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 1
+						include_locked = yes
+					}
+				}
+				prioritize = { 261 415 417 419 711 }
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
 				}
 			}
 		}
