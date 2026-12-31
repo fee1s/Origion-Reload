@@ -144,6 +144,8 @@ focus_tree = {
 		
 		search_filters = {FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MANPOWER}
 		completion_reward = {
+			army_experience = 125
+			custom_effect_tooltip = generic_skip_one_line_tt
 		    custom_effect_tooltip = BUL_modify_national_industry_tt
 			add_to_variable = { 
 			    BUL_national_industry_dm_industrial_capacity_factory = 0.25
@@ -154,13 +156,13 @@ focus_tree = {
 				tooltip = industrial_capacity_dockyard_tt
 			}
 			
-			custom_effect_tooltip = generic_skip_one_line_tt
+			# custom_effect_tooltip = generic_skip_one_line_tt
 			
-			army_experience = 100
+			# army_experience = 125
 
-			custom_effect_tooltip = generic_skip_one_line_tt
+			# custom_effect_tooltip = generic_skip_one_line_tt
 			
-			add_ideas = state_serves_the_military_spirit
+			# add_ideas = state_serves_the_military_spirit
 		}
 	}
 	
@@ -618,7 +620,7 @@ focus_tree = {
 				add_dynamic_modifier = { modifier = BUL_military_dictatorship_dm }
 			}
 			add_to_variable = { 
-			    BUL_military_dictatorship_dm_conscription = 0.025
+			    BUL_military_dictatorship_dm_conscription = 0.015
 				tooltip = conscription_tt
 			}
 			add_to_variable = { 
@@ -684,7 +686,7 @@ focus_tree = {
 		relative_position_id = BUL_military_dictatorship
 		x = 2
 		y = 1
-		cost = 5
+		cost = 10
 
 		available = {
 			date > 1942.1.1
@@ -1113,9 +1115,9 @@ focus_tree = {
 				tooltip = production_factory_efficiency_gain_factor_tt
 			}
 			
-			custom_effect_tooltip = generic_skip_one_line_tt
+			# custom_effect_tooltip = generic_skip_one_line_tt
 			
-			add_research_slot = 1
+			# add_research_slot = 1
 		}
 	}
 
@@ -1211,7 +1213,7 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			
 			add_tech_bonus = {
-				name = BUL_mineral_extraction_in_the_rhodopes
+				name = BUL_steel_plant_in_pernik
 				ahead_reduction = 2
 			    bonus = 1.0
 			    uses = 1
@@ -1242,7 +1244,8 @@ focus_tree = {
 				name = BUL_mineral_extraction_in_the_rhodopes
 			    bonus = 1.0
 			    uses = 1
-			    technology = streamlined_line
+				technology = flexible_line
+				technology = streamlined_line
 			}
 		}
 	}
