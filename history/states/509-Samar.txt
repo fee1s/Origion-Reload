@@ -1,35 +1,27 @@
-state=
-{
+state={
 	id=509
 	name="STATE_509"
-	manpower = 1138724
-	
-	resources={
-		oil = 5
-		rubber = 7
-		chromium = 4
-		aluminium = 3
+	manpower=1
+
+	state_category=wasteland
+	impassable=yes
+	force_link_ownership_to=511
+	impassable_ignored_links={ 508 }
+
+	history={
+		owner=USA
+		add_core_of=COL
+		1936.1.1.13={
+			owner=COL
+			add_core_of=COL
+		}
+		1941.3.1.12={
+			owner=COL
+			add_core_of=COL
+		}
 	}
-	
-	state_category = rural
-	history= {
-		owner = USA
-		buildings = {
-			infrastructure = 2
 
-		}
-		add_core_of = COL
-		1936.1.1.13 = {
-			owner = COL
-			add_core_of = COL
-		}
-	
-		1941.3.1.12 = {
-			owner = COL
-			add_core_of = COL
-		}
-}
-	provinces={ 1064 1149 1177 3707 3806 }
+	provinces={ 1064 1099 1131 1149 1177 1204 1215 1255 3704 3707 3806 3830 3856 6364 6387 6391 6416 6421 8751 8778 8807 8862 8864 8888 10241 10245 10247 10280 10284 10286 10314 10342 10370 10396 }
 
-	local_supplies=0.0 
+	local_supplies=0.0
 }

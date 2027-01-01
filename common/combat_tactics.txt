@@ -207,7 +207,7 @@ tactic_encirclement = {
 	}
 	
 	picture = encircle
-	countered_by = tactic_tactical_withdrawal
+	countered_by = tactic_overwhelming_fire
 
 	attacker = 0.25
 	defender = 0.05
@@ -421,7 +421,7 @@ tactic_blitz = {
 	}
 	
 	picture = blitz
-	countered_by = tactic_tactical_withdrawal
+	countered_by = tactic_elastic_defense
 	
 	attacker_movement_speed = 0.5
 	attacker = 0.15
@@ -443,7 +443,7 @@ tactic_elastic_defense = { #counters blitz
 	}
 	picture = elastic_defence
 	
-	countered_by = tactic_blitz
+	countered_by = tactic_unexpected_thrust
 	
 	attacker_movement_speed = -0.25
 	attacker = -0.15
@@ -872,6 +872,8 @@ tactic_masterful_blitz = { #Improved version of Blitz for Soviets
 	}
 	
 	picture = SOV_tank_desant_blitz
+	
+	countered_by = tactic_backhand_blow
 	
 	attacker_movement_speed = 0.5
 	attacker = 0.25

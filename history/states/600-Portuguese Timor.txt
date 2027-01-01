@@ -1,33 +1,23 @@
-
 state={
 	id=600
 	name="STATE_600"
-	manpower = 455604
-	
-	state_category = pastoral
+	manpower=1
+
+	state_category=wasteland
+	impassable=yes
+	force_link_ownership_to=550
+	impassable_ignored_links={ 512 }
 
 	history={
-		owner = INS
-        add_core_of = COL
-		buildings = {
-			infrastructure = 2
-			10316 ={
-				naval_base = 3
-
-			}
+		owner=INS
+		add_core_of=INS
+		1941.3.1.12={
+			owner=COL
+			add_core_of=COL
 		}
-		1936.1.1.13 = {
-			owner = COL
-			add_core_of = COL
-		}
-	
-		1941.3.1.12 = {
-			owner = COL
-			add_core_of = COL
-		}
-}
+	}
 
-	provinces={ 1163 10304 10316 10332 10879 }
+	provinces={ 1136 1176 1192 3711 3738 3791 6302 6326 8740 8756 8783 10278 10288 10304 10332 10344 10359 }
 
-	local_supplies=0.0 
+	local_supplies=0.0
 }

@@ -115,7 +115,7 @@ technologies = {
 		start_year = 1918
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = 0 }
+			position = { x = 9 y = 0 }
 		}
 
 		ai_will_do = {
@@ -171,7 +171,7 @@ technologies = {
 		start_year = 1934
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -1 y = 2 }
+			position = { x = 6 y = 2 }
 		}
 
 		ai_will_do = {
@@ -230,7 +230,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -1 y = 4 }
+			position = { x = 6 y = 4 }
 		}
 
 		ai_will_do = {
@@ -342,7 +342,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -4 y = 5 }
+			position = { x = 3 y = 5 }
 		}
 
 		ai_will_do = {
@@ -436,7 +436,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -4 y = 8 }
+			position = { x = 3 y = 8 }
 		}
 
 		ai_will_do = {
@@ -514,7 +514,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = -1 y = 8 }
+			position = { x = 6 y = 8 }
 		}
 
 		ai_will_do = {
@@ -628,7 +628,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1936 }
+			position = { x = 9 y = @1936 }
 		}
 
 		ai_will_do = {
@@ -710,7 +710,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = 6 }
+			position = { x = 9 y = 6 }
 		}
 
 		on_research_complete = {
@@ -816,7 +816,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1943 }
+			position = { x = 9 y = @1943 }
 		}
 
 		on_research_complete = {
@@ -896,7 +896,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1945 }
+			position = { x = 9 y = @1945 }
 		}
 
 		ai_will_do = {
@@ -979,7 +979,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 5 y = 2 }
+			position = { x = 12 y = 2 }
 		}
 
 		on_research_complete = {
@@ -1061,11 +1061,6 @@ technologies = {
 			research_cost_coeff = 1
 		}
 
-		path = {
-			leads_to_tech = super_heavy_tank_chassis
-			research_cost_coeff = 1
-		}
-
 		research_cost = 2 ## 2.5
 		start_year = 1940
 
@@ -1075,7 +1070,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 5 y = 6 }
+			position = { x = 12 y = 6 }
 		}
 
 		on_research_complete = {
@@ -1162,7 +1157,7 @@ technologies = {
 
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 5 y = @1943 }
+			position = { x = 12 y = @1943 }
 		}
 
 		on_research_complete = {
@@ -1221,71 +1216,6 @@ technologies = {
 		}
 	}
 
-	super_heavy_tank_chassis = { #Maus
-
-		enable_equipments = {
-			super_heavy_tank_chassis_1
-			super_heavy_tank_destroyer_chassis_1
-			super_heavy_tank_artillery_chassis_1
-			super_heavy_tank_aa_chassis_1
-		}
-
-		enable_subunits = {
-			super_heavy_armor
-		}
-
-		enable_equipment_modules = {
-			tank_super_heavy_cannon
-		}
-
-		research_cost = 2 ## 2.5
-		start_year = 1943
-		folder = {
-			name = nsb_armour_folder
-			position = { x = 8 y = @1943 }
-		}
-
-		on_research_complete = {
-		    hidden_effect = {
-			    if = {
-				    limit = {
-					    ORIGION_is_in_faction_with_allies = yes
-					}
-					every_country = {
-				        limit = {
-					        ORIGION_is_in_faction_with_allies = yes
-					    }
-				        set_technology = { super_heavy_tank_chassis = 1 }
-				    }
-				}
-				if = {
-				    limit = {
-					    ORIGION_is_in_faction_with_axis = yes
-						NOT = { original_tag = JAP }
-					}
-					every_country = {
-				        limit = {
-					        ORIGION_is_in_faction_with_axis = yes
-							NOT = { original_tag = JAP }
-					    }
-				        set_technology = { super_heavy_tank_chassis = 1 }
-				    }
-				}
-			}
-		}
-
-		ai_will_do = {
-			factor = 0 # Hitler cries on the inside
-		}
-
-		categories = {
-			armor
-			mio_cat_tech_all_armor_and_modules
-			cat_heavy_armor
-			mio_cat_tech_heavy_armor_and_modules
-		}
-	}
-
 	armor_tech_1 = {
 		enable_equipment_modules = {
 			tank_welded_armor
@@ -1305,7 +1235,7 @@ technologies = {
 		start_year = 1936
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 3 y = @1935 }
+			position = { x = 15 y = @1935 }
 		}
 
 		ai_will_do = {
@@ -1364,7 +1294,7 @@ technologies = {
 		start_year = 1938
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 3 y = @1938 }
+			position = { x = 15 y = @1938 }
 		}
 
 		ai_will_do = {
@@ -1418,10 +1348,10 @@ technologies = {
 		show_effect_as_desc = yes
 
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 3 y = @1941 }
+			position = { x = 15 y = @1940 }
 		}
 
 		ai_will_do = {
@@ -1464,10 +1394,10 @@ technologies = {
 	armor_tech_4 = {
 
 		research_cost = 1
-		start_year = 1944
+		start_year = 1942
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 3 y = @1944 }
+			position = { x = 15 y = @1942 }
 		}
 
 		on_research_complete = {
@@ -1527,7 +1457,7 @@ technologies = {
 		start_year = 1934
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1935 }
+			position = { x = 0 y = @1935 }
 		}
 
 		ai_will_do = {
@@ -1584,7 +1514,7 @@ technologies = {
 		start_year = 1938
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1938 }
+			position = { x = 0 y = @1938 }
 		}
 
 		ai_will_do = {
@@ -1636,10 +1566,10 @@ technologies = {
 		}
 		show_effect_as_desc = yes
 		research_cost = 1
-		start_year = 1941
+		start_year = 1940
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1941 }
+			position = { x = 0 y = @1940 }
 		}
 
 		ai_will_do = {
@@ -1682,10 +1612,10 @@ technologies = {
 	engine_tech_4 = {
 
 		research_cost = 1
-		start_year = 1944
+		start_year = 1942
 		folder = {
 			name = nsb_armour_folder
-			position = { x = 2 y = @1944 }
+			position = { x = 0 y = @1942 }
 		}
 		on_research_complete = {
 			custom_effect_tooltip = engine_tech_4_tt
