@@ -350,6 +350,26 @@ if = {
 			rear_1_custom_slot = ship_airplane_launcher_2
 		}
 	}
+	create_equipment_variant = {
+		name = "Origion United Kingdom Light Cruiser (Convert)"
+		type = ship_hull_cruiser_2
+		name_group = ENG_CL_HISTORICAL
+		parent_version = 0
+		design_team = mio:ENG_cammell_laird_organization
+		modules = {
+			fixed_ship_battery_slot = ship_light_medium_battery_1
+			fixed_ship_anti_air_slot = empty
+			fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+			fixed_ship_radar_slot = empty
+			fixed_ship_engine_slot = cruiser_ship_engine_2
+			fixed_ship_armor_slot = ship_armor_cruiser_3
+			fixed_ship_secondaries_slot = empty
+			front_1_custom_slot = empty
+			mid_1_custom_slot = empty
+			mid_2_custom_slot = empty
+			rear_1_custom_slot = empty
+		}
+	}
 }
 	if = {
 		limit = {
@@ -379,9 +399,24 @@ if = {
 				fixed_auxiliary_weapon_slot_1 = light_mg_4x
 				engine_type_slot = engine_2_1x
 				special_type_slot_1 = fuel_tanks_small
-				special_type_slot_2 = armor_plate_small
+				special_type_slot_2 = self_sealing_fuel_tanks_small
 			}
 			design_team = mio:ENG_supermarine_organization
+		}
+
+		create_equipment_variant = {
+			name = "Britain Maritime Start"
+			type = large_plane_maritime_patrol_plane_airframe_0
+			modules = {
+				fixed_main_weapon_slot = torpedo_mounting
+				fixed_auxiliary_weapon_slot_1 = torpedo_mounting
+				fixed_auxiliary_weapon_slot_2 = torpedo_mounting
+				engine_type_slot = engine_2_4x
+				special_type_slot_1 = self_sealing_fuel_tanks_large
+				special_type_slot_2 = armor_plate_large
+				special_type_slot_3 = armor_plate_large
+			}
+			design_team = mio:ENG_hawker_organization
 		}
 	}
 

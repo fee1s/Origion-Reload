@@ -212,47 +212,6 @@ on_actions = {
 			}
 			if = {
 				limit = {
-					OR = {
-						TAG = ENG
-						TAG = USA
-						TAG = AST
-						TAG = FRA
-						TAG = CAN
-						TAG = SAF
-					}
-					FROM = { original_tag = GER }
-					FROM = { has_war_with = ROOT }
-					FROM.FROM = { state = 15 }
-				}
-				news_event = news.134
-			}
-			if = {
-				limit = {
-					OR = {
-						TAG = ENG
-						TAG = USA
-					}
-					FROM = { original_tag = GER }
-					FROM = { has_war_with = ROOT }
-					FROM.FROM = { state = 120 }
-				}
-				news_event = news.137
-			}
-			if = {
-				limit = {
-					OR = {
-						# TAG = POL # don't include POL as the event is about Soviet capture of Warsaw
-						TAG = SOV
-					}
-					NOT = { SOV = { has_war_with = POL } }
-					FROM = { original_tag = GER }
-					FROM = { has_war_with = ROOT }
-					FROM.FROM = { state = 9 }
-				}
-				news_event = news.139
-			}
-			if = {
-				limit = {
 					FROM.FROM = {
 						state = 82
 						has_dynamic_modifier = { modifier = international_city }
@@ -345,18 +304,6 @@ on_actions = {
 					}
 				}
 				ORIGION_check_north_africa_fallen = yes
-			}
-			if = {
-				limit = {
-					NOT = { has_global_flag = fall_of_london }
-					FROM.FROM = { state = 120 }
-					120 = {
-						controller = {
-							ORIGION_is_in_faction_with_axis = yes
-						}
-					}
-				}
-				news_event = { id = origion.11 }
 			}
 			if = {
 				limit = {

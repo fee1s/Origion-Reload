@@ -2358,104 +2358,107 @@ news_event = {
 #Hidden event to trigger actual annexation (base event baltic.5)
 
 
-# The Fall of Warsaw (Germany)
+# The Fall of Warsaw
 news_event = {
-	id = news.100
+	id = news.100
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.100.t
 	desc = news.100.d
 	picture = GFX_news_event_germany_victory
 	
 	major = yes
 	
-	
 	immediate = {
-		set_global_flag = fall_of_warsaw_ger
+		set_global_flag = fall_of_warsaw
 	}
-	
 	
 	option = {
 		name = news.100.a
 		trigger = {
 			NOT = {
-				TAG = GER
+				ORIGION_is_in_faction_with_axis = yes
 				TAG = POL
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = POL }
+		trigger = {
+			OR = {
+				TAG = POL
+				ORIGION_is_in_faction_with_allies = yes
+			}
+		}
 	}
 }
 
-# The Fall of Paris (Germany)
+# The Fall of Paris
 news_event = {
-	id = news.101
+	id = news.101
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.101.t
 	desc = news.101.d
 	picture = GFX_news_event_german_soldiers
 	
 	major = yes
 	
-	
 	immediate = {
-		set_global_flag = fall_of_paris_ger
+		set_global_flag = fall_of_paris
 	}
 	
-	
 	option = {
-		name = news.101.a
+		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = GER
-				TAG = FRA
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = FRA }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
 # The Fall of Leningrad
 news_event = {
-	id = news.103
+	id = news.103
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.103.t
 	desc = news.103.d
 	picture = GFX_news_event_soldiers_marching
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_leningrad
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = GER
+				ORIGION_is_in_faction_with_axis = yes
 				TAG = SOV
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.103.c
@@ -2465,32 +2468,31 @@ news_event = {
 
 # The Fall of Kiev
 news_event = {
-	id = news.104
+	id = news.104
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.104.t
 	desc = news.104.d
 	picture = GFX_news_event_kiev_ruins
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_kiev
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = GER
+				ORIGION_is_in_faction_with_axis = yes
 				TAG = SOV
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.103.c
@@ -2500,35 +2502,31 @@ news_event = {
 
 # The Fall of Stalingrad
 news_event = {
-	id = news.105
+	id = news.105
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.105.t
-	desc = {
-		text = news.105.d
-	}
-
+	desc = news.105.d
 	picture = GFX_news_event_soviet_soldiers_ruins
 	
 	major = yes
-	
 	
 	immediate = {
 		set_global_flag = fall_of_stalingrad
 	}
 	
-	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = GER
+				ORIGION_is_in_faction_with_axis = yes
 				TAG = SOV
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.103.c
@@ -2538,32 +2536,31 @@ news_event = {
 
 # The Fall of Moscow
 news_event = {
-	id = news.106
+	id = news.106
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.106.t
 	desc = news.106.d
 	picture = GFX_news_event_soldiers_marching
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_moscow
 	}
-	
 	
 	option = {
 		name = news.106.a
 		trigger = {
 			NOT = {
-				TAG = GER
+				ORIGION_is_in_faction_with_axis = yes
 				TAG = SOV
 			}
 		}
 	}
 	option = {
 		name = news.106.b
-		trigger = { TAG = GER }
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.106.c
@@ -2573,32 +2570,31 @@ news_event = {
 
 # The Fall of Sevastopol
 news_event = {
-	id = news.107
+	id = news.107
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.107.t
 	desc = news.107.d
 	picture = GFX_news_event_kiev_ruins
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_sevastopol
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = GER
+				ORIGION_is_in_faction_with_axis = yes
 				TAG = SOV
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.103.c
@@ -2608,32 +2604,31 @@ news_event = {
 
 # The Fall of Baku
 news_event = {
-	id = news.108
+	id = news.108
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.108.t
 	desc = news.108.d
 	picture = GFX_news_event_kiev_ruins
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_baku
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = GER
+				ORIGION_is_in_faction_with_axis = yes
 				TAG = SOV
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.103.c
@@ -2641,136 +2636,121 @@ news_event = {
 	}
 }
 
-# The Fall of Cairo (Germany)
+# The Fall of Cairo
 news_event = {
-	id = news.109
+	id = news.109
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.109.t
 	desc = news.109.d
 	picture = GFX_news_event_042
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_cairo
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = GER
-				TAG = ENG
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = ENG }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
 # The Fall of Washington
 news_event = {
-	id = news.110
+	id = news.110
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.110.t
 	desc = news.110.d
 	picture = GFX_news_event_soldiers_marching
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_washington
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = GER
-				TAG = USA
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = USA }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
 # The Fall of New York
 news_event = {
-	id = news.111
+	id = news.111
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.111.t
 	desc = news.111.d
 	picture = GFX_news_event_soldiers_marching
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_new_york
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = GER
-				TAG = USA
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = USA }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
-# The Fall of Gibraltar (Для всех, ориджен)
+# The Fall of Gibraltar
 news_event = {
 	id = news.112
+	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.112.t
 	desc = news.112.d
 	picture = GFX_news_event_052
 	
 	major = yes
 	
-	trigger = {
-		113 = { 
-			OR = {
-				is_fully_controlled_by = GER
-				is_fully_controlled_by = ITA
-				is_fully_controlled_by = HUN
-				is_fully_controlled_by = ROM
-				is_fully_controlled_by = BUL
-				is_fully_controlled_by = JAP
-			}
-		}
-		NOT = { has_global_flag = fall_of_gibraltar_ger }
-	}
-	
 	immediate = {
-		set_global_flag = fall_of_gibraltar_ger
+		set_global_flag = fall_of_gibraltar
 		hidden_effect = {
 			every_state = {
 				limit = {
@@ -2836,337 +2816,228 @@ news_event = {
 		}
 	}
 	
-	mean_time_to_happen = {
-		days = 2
-	}
-	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = GER
-				TAG = ENG
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.100.b
-		trigger = { TAG = GER }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = ENG }
-	}
-}
-
-# The Fall of Cairo (Italy)
-news_event = {
-	id = news.113
-	is_triggered_only = yes
-	title = news.109.t
-	desc = news.113.d
-	picture = GFX_news_event_italian_tank_desert
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_cairo_ita
-	}
-	
-	
-	option = {
-		name = news.145.a
-		trigger = {
-			NOT = {
-				TAG = ITA
-				TAG = ENG
-			}
-		}
-	}
-	option = {
-		name = news.113.b
-		trigger = { TAG = ITA }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = ENG }
-	}
-}
-
-# The Fall of Paris (Italy)
-news_event = {
-	id = news.114
-	is_triggered_only = yes
-	title = news.101.t
-	desc = news.114.d
-	picture = GFX_news_event_soldiers_marching
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_paris_ita
-	}
-	
-	
-	option = {
-		name = news.145.a
-		trigger = {
-			NOT = {
-				TAG = ITA
-				TAG = FRA
-			}
-		}
-	}
-	option = {
-		name = news.113.b
-		trigger = { TAG = ITA }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = FRA }
-	}
-}
-
-# The Fall of Gibraltar (Italy)
-news_event = {
-	id = news.116
-	is_triggered_only = yes
-	title = news.112.t
-	desc = news.116.d
-	picture = GFX_news_event_052
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_gibraltar_ita
-	}
-	
-	
-	option = {
-		name = news.145.a
-		trigger = {
-			NOT = {
-				TAG = ITA
-				TAG = ENG
-			}
-		}
-	}
-	option = {
-		name = news.113.b
-		trigger = { TAG = ITA }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = ENG }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
 # The Fall of Singapore
 news_event = {
-	id = news.117
+	id = news.117
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.117.t
 	desc = news.117.d
 	picture = GFX_news_event_038
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_singapore
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = JAP
-				TAG = ENG
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.117.b
-		trigger = { TAG = JAP }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = ENG }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
 # The Fall of Pearl Harbor
 news_event = {
-	id = news.118
+	id = news.118
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.118.t
 	desc = news.118.d
 	picture = GFX_news_event_soldiers_marching
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_pearl_harbor
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = JAP
-				TAG = USA
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.117.b
-		trigger = { TAG = JAP }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = USA }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
 # The Fall of Sydney
 news_event = {
-	id = news.119
+	id = news.119
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.119.t
 	desc = news.119.d
 	picture = GFX_news_event_047
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_sydney
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = JAP
-				TAG = AST
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.117.b
-		trigger = { TAG = JAP }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = AST }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
 # The Fall of Los Angeles
 news_event = {
-	id = news.120
+	id = news.120
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.120.t
 	desc = news.120.d
 	picture = GFX_news_event_soldiers_marching
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_los_angeles
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = JAP
-				TAG = USA
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.117.b
-		trigger = { TAG = JAP }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = USA }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
 # The Fall of Nanjing
 news_event = {
-	id = news.121
+	id = news.121
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.121.t
 	desc = news.121.d
 	picture = GFX_news_event_048
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_nanjing
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = JAP
+				ORIGION_is_in_faction_with_axis = yes
 				TAG = CHI
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.117.b
-		trigger = { TAG = JAP }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = CHI }
+		trigger = {
+			OR = {
+				TAG = CHI
+				ORIGION_is_in_faction_with_allies = yes
+			}
+		}
 	}
 }
 
 # The Fall of Vladivostok
 news_event = {
-	id = news.122
+	id = news.122
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.122.t
 	desc = news.122.d
 	picture = GFX_news_event_050
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_vladivostok
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = JAP
+				ORIGION_is_in_faction_with_axis = yes
 				TAG = SOV
 			}
 		}
 	}
 	option = {
-		name = news.117.b
-		trigger = { TAG = JAP }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.103.c
@@ -3176,324 +3047,215 @@ news_event = {
 
 # The Fall of Hong Kong
 news_event = {
-	id = news.123
+	id = news.123
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.123.t
 	desc = news.123.d
 	picture = GFX_news_event_040
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_hong_kong
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = JAP
-				TAG = ENG
+				ORIGION_is_in_faction_with_axis = yes
+				TAG = CHI
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.117.b
-		trigger = { TAG = JAP }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = ENG }
+		trigger = {
+			OR = {
+				TAG = CHI
+				ORIGION_is_in_faction_with_allies = yes
+			}
+		}
 	}
 }
 
-# The Fall of Manila
-
 # The Fall of Calcutta
 news_event = {
-	id = news.125
+	id = news.125
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.125.t
 	desc = news.125.d
 	picture = GFX_news_event_046
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_calcutta
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = JAP
-				TAG = ENG
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.117.b
-		trigger = { TAG = JAP }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = ENG }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
 # The Fall of New Delhi
 news_event = {
-	id = news.126
+	id = news.126
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.126.t
 	desc = news.126.d
 	picture = GFX_news_event_041
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_new_delhi
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = JAP
-				TAG = ENG
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.117.b
-		trigger = { TAG = JAP }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = ENG }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
 # The Fall of the Panama Canal
 news_event = {
-	id = news.127
+	id = news.127
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.127.t
 	desc = news.127.d
 	picture = GFX_news_event_soldiers_marching
 	
 	major = yes
 	
-	
 	immediate = {
 		set_global_flag = fall_of_panama
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = JAP
-				TAG = USA
+				ORIGION_is_in_faction_with_axis = yes
+				ORIGION_is_in_faction_with_allies = yes
 			}
 		}
 	}
 	option = {
-		name = news.117.b
-		trigger = { TAG = JAP }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = USA }
+		trigger = { ORIGION_is_in_faction_with_allies = yes }
 	}
 }
 
-# The Fall of Berlin (USA)
+# The Fall of Berlin
 news_event = {
-	id = news.128
+	id = news.128
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.128.t
 	desc = news.128.d
 	picture = GFX_news_event_german_reichstag_ruins
 	
 	major = yes
 	
-	
 	immediate = {
-		set_global_flag = fall_of_berlin_usa
+		set_global_flag = fall_of_berlin
 	}
-	
 	
 	option = {
 		name = news.139.a
 		trigger = {
 			NOT = {
-				TAG = USA
-				TAG = GER
+				ORIGION_is_in_faction_with_united_nations = yes
+				ORIGION_is_in_faction_with_axis = yes
 			}
 		}
 	}
 	option = {
-		name = news.128.b
-		trigger = { TAG = USA }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_united_nations = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = GER }
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 }
 
-# The Fall of Berlin (Britain)
+# The Fall of Rome
 news_event = {
-	id = news.129
+	id = news.132
 	is_triggered_only = yes
-	title = news.128.t
-	desc = news.129.d
-	picture = GFX_news_event_054
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_berlin_eng
-	}
-	
-	
-	option = {
-		name = news.139.a
-		trigger = {
-			NOT = {
-				TAG = ENG
-				TAG = GER
-			}
-		}
-	}
-	option = {
-		name = news.129.b
-		trigger = { TAG = ENG }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = GER }
-	}
-}
-
-# The Fall of Berlin (France)
-news_event = {
-	id = news.130
-	is_triggered_only = yes
-	title = news.128.t
-	desc = news.130.d
-	picture = GFX_news_event_german_reichstag_ruins_02
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_berlin_fra
-	}
-	
-	
-	option = {
-		name = news.145.a
-		trigger = {
-			NOT = {
-				TAG = FRA
-				TAG = GER
-			}
-		}
-	}
-	option = {
-		name = news.130.b
-		trigger = { TAG = FRA }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = GER }
-	}
-}
-
-# The Fall of Berlin (Poland)
-news_event = {
-	id = news.131
-	is_triggered_only = yes
-	title = news.128.t
-	desc = news.131.d
-	picture = GFX_news_event_soldiers_marching
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_berlin_pol
-	}
-	
-	
-	option = {
-		name = news.145.a
-		trigger = {
-			NOT = {
-				TAG = POL
-				TAG = GER
-			}
-		}
-	}
-	option = {
-		name = news.131.b
-		trigger = { TAG = POL }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = GER }
-	}
-}
-
-# The Fall of Rome (Allies)
-
-# The Fall of Rome (France)
-news_event = {
-	id = news.133
-	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.132.t
-	desc = news.133.d
-	picture = GFX_news_event_french_parade
+	desc = news.132.d
+	picture = GFX_news_event_057
 	
 	major = yes
 	
-	
 	immediate = {
-		set_global_flag = fall_of_rome_fra
+		set_global_flag = fall_of_rome
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = FRA
-				TAG = ITA
+				ORIGION_is_in_faction_with_united_nations = yes
+				ORIGION_is_in_faction_with_axis = yes
 			}
 		}
 	}
 	option = {
-		name = news.130.b
-		trigger = { TAG = FRA }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_united_nations = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = ITA }
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 }
 
-# The Liberation of Paris (Allies)
+# The Liberation of Paris
 news_event = {
 	id = news.134
 	title = news.134.t
@@ -3501,13 +3263,8 @@ news_event = {
 	picture = GFX_news_event_051
 	
 	major = yes
-	
 	is_triggered_only = yes
-
-	trigger = {
-		NOT = { has_global_flag = liberation_of_paris }
-		has_global_flag = fall_of_france
-	}
+	fire_only_once = yes
 	
 	immediate = {
 		set_global_flag = liberation_of_paris
@@ -3517,73 +3274,56 @@ news_event = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = ENG
-				TAG = USA
-				TAG = AST
-				TAG = FRA
-				TAG = CAN
-				TAG = SAF
-				TAG = GER
+				ORIGION_is_in_faction_with_united_nations = yes
+				ORIGION_is_in_faction_with_axis = yes
 			}
 		}
 	}
 	option = {
-		name = news.145.a
-		trigger = { 
-			OR = {
-				TAG = ENG
-				TAG = USA
-				TAG = AST
-				TAG = FRA
-				TAG = CAN
-				TAG = SAF
-			}
-		}
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_united_nations = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = GER }
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 }
 
-# The Fall of Tokyo (USA)
+# The Fall of Tokyo
 news_event = {
-	id = news.135
+	id = news.135
 	is_triggered_only = yes
+	fire_only_once = yes
 	title = news.135.t
 	desc = news.135.d
 	picture = GFX_news_event_053
 	
 	major = yes
 	
-	
 	immediate = {
-		set_global_flag = fall_of_tokyo_usa
+		set_global_flag = fall_of_tokyo
 	}
-	
 	
 	option = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = USA
-				TAG = JAP
+				ORIGION_is_in_faction_with_united_nations = yes
+				ORIGION_is_in_faction_with_axis = yes
 			}
 		}
 	}
 	option = {
-		name = news.128.b
-		trigger = { TAG = USA }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_united_nations = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = JAP }
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 }
 
-# The Fall of Moscow (Allies)
-
-# The Liberation of London (USA)
+# The Liberation of London
 news_event = {
 	id = news.137
 	title = news.137.t
@@ -3591,11 +3331,8 @@ news_event = {
 	picture = GFX_news_event_061
 	
 	major = yes
-	is_triggered_only = yes 
-	trigger = {
-		NOT = { has_global_flag = liberation_of_london }
-		has_global_flag = fall_of_london_ger
-	}
+	is_triggered_only = yes
+	fire_only_once = yes
 	
 	immediate = {
 		set_global_flag = liberation_of_london
@@ -3605,53 +3342,18 @@ news_event = {
 		name = news.145.a
 		trigger = {
 			NOT = {
-				TAG = USA
-				TAG = GER
+				ORIGION_is_in_faction_with_united_nations = yes
+				ORIGION_is_in_faction_with_axis = yes
 			}
 		}
 	}
 	option = {
-		name = news.128.b
-		trigger = { TAG = USA }
+		name = news.132.b
+		trigger = { ORIGION_is_in_faction_with_united_nations = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = GER }
-	}
-}
-
-# The Fall of Warsaw (USSR)
-news_event = {
-	id = news.138
-	is_triggered_only = yes
-	title = news.100.t
-	desc = news.138.d
-	picture = GFX_news_event_067
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_warsaw_sov
-	}
-	
-	
-	option = {
-		name = news.100.a
-		trigger = {
-			NOT = {
-				TAG = SOV
-				TAG = POL
-			}
-		}
-	}
-	option = {
-		name = news.138.b
-		trigger = { TAG = SOV }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = POL }
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 }
 
@@ -3664,9 +3366,7 @@ news_event = {
 	
 	major = yes
 	is_triggered_only = yes
-	trigger = {
-		NOT = { has_global_flag = liberation_of_warsaw }
-	}
+	fire_only_once = yes
 	
 	immediate = {
 		set_global_flag = liberation_of_warsaw
@@ -3676,350 +3376,18 @@ news_event = {
 		name = news.139.a
 		trigger = {
 			NOT = {
-				TAG = SOV
-				TAG = GER
-			}
-		}
-	}
-	option = {
-		name = news.138.b
-		trigger = { TAG = SOV }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = GER }
-	}
-}
-
-# The Fall of Berlin (USSR)
-news_event = {
-	id = news.140
-	is_triggered_only = yes
-	title = news.128.t
-	desc = news.140.d
-	picture = GFX_news_event_german_reichstag_graffiti_ruins
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_berlin_sov
-	}
-	
-	
-	option = {
-		name = news.140.a
-		trigger = {
-			NOT = {
-				TAG = SOV
-				TAG = GER
-			}
-		}
-	}
-	option = {
-		name = news.140.b
-		trigger = { TAG = SOV }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = GER }
-	}
-}
-
-# The Fall of Rome (USSR)
-news_event = {
-	id = news.141
-	is_triggered_only = yes
-	title = news.132.t
-	desc = news.141.d
-	picture = GFX_news_event_063
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_rome_sov
-	}
-	
-	
-	option = {
-		name = news.140.a
-		trigger = {
-			NOT = {
-				TAG = SOV
-				TAG = ITA
-			}
-		}
-	}
-	option = {
-		name = news.138.b
-		trigger = { TAG = SOV }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = ITA }
-	}
-}
-
-# The Fall of Paris (USSR)
-news_event = {
-	id = news.142
-	is_triggered_only = yes
-	title = news.101.t
-	desc = news.142.d
-	picture = GFX_news_event_064
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_paris_sov
-	}
-	
-	
-	option = {
-		name = news.140.a
-		trigger = {
-			NOT = {
-				TAG = SOV
-				TAG = FRA
-			}
-		}
-	}
-	option = {
-		name = news.138.b
-		trigger = { TAG = SOV }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = FRA }
-	}
-}
-
-# The Liberation of Paris (USSR)
-news_event = {
-	id = news.143
-	is_triggered_only = yes
-	title = news.134.t
-	desc = news.143.d
-	picture = GFX_news_event_073
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = liberation_of_paris_sov
-	}
-	
-	
-	option = {
-		name = news.143.a
-		trigger = {
-			NOT = {
-				TAG = SOV
-				TAG = GER
-			}
-		}
-	}
-	option = {
-		name = news.138.b
-		trigger = { TAG = SOV }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = GER }
-	}
-}
-
-# The Liberation of London (USSR)
-news_event = {
-	id = news.145
-	is_triggered_only = yes
-	title = news.137.t
-	desc = news.145.d
-	picture = GFX_news_event_063
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = liberation_of_london_sov
-	}
-	
-	
-	option = {
-		name = news.145.a
-		trigger = {
-			NOT = {
-				TAG = SOV
-				TAG = GER
-			}
-		}
-	}
-	option = {
-		name = news.138.b
-		trigger = { TAG = SOV }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = GER }
-	}
-}
-
-# The Fall of Tokyo (USSR)
-news_event = {
-	id = news.146
-	is_triggered_only = yes
-	title = news.135.t
-	desc = news.146.d
-	picture = GFX_news_event_072
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_tokyo_sov
-	}
-	
-	
-	option = {
-		name = news.145.a
-		trigger = {
-			NOT = {
-				TAG = SOV
-				TAG = JAP
-			}
-		}
-	}
-	option = {
-		name = news.138.b
-		trigger = { TAG = SOV }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = JAP }
-	}
-}
-
-# The Fall of Leningrad (Finland)
-news_event = {
-	id = news.147
-	is_triggered_only = yes
-	title = news.103.t
-	desc = news.147.d
-	picture = GFX_news_event_056
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_leningrad_fin
-	}
-	
-	
-	option = {
-		name = news.145.a
-		trigger = {
-			NOT = {
-				TAG = FIN
-				TAG = SOV
+				ORIGION_is_in_faction_with_united_nations = yes
+				ORIGION_is_in_faction_with_axis = yes
 			}
 		}
 	}
 	option = {
 		name = news.132.b
-		trigger = { TAG = FIN }
+		trigger = { ORIGION_is_in_faction_with_united_nations = yes }
 	}
 	option = {
 		name = news.100.c
-		trigger = { TAG = SOV }
-	}
-}
-
-# The Fall of Tokyo (China)
-news_event = {
-	id = news.148
-	is_triggered_only = yes
-	title = news.135.t
-	desc = news.148.d
-	picture = GFX_news_event_chinese_soldiers_march
-	
-	major = yes
-	
-	
-	immediate = {
-		set_global_flag = fall_of_tokyo_chi
-	}
-	
-	
-	option = {
-		name = news.145.a
-		trigger = {
-			NOT = {
-				TAG = CHI
-				TAG = JAP
-			}
-		}
-	}
-	option = {
-		name = news.132.b
-		trigger = { TAG = CHI }
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = JAP }
-	}
-}
-
-# The Fall of Gibraltar (Spain)
-news_event = {
-	id = news.149
-	title = news.112.t
-	desc = news.149.d
-	picture = GFX_news_event_052
-	
-	major = yes
-	
-	trigger = {
-		any_other_country = {
-			original_tag = SPR
-			controls_state = 113
-			has_war_with = ENG
-		}
-		113 = { is_owned_by = ENG }
-		NOT = {
-			AND = {
-				has_global_flag = spanish_civil_war
-				NOT = { has_global_flag = scw_over }
-			}
-		}
-		NOT = { has_global_flag = fall_of_gibraltar_spa }
-	}
-	
-	immediate = {
-		set_global_flag = fall_of_gibraltar_spa
-	}
-	
-	mean_time_to_happen = {
-		days = 2
-	}
-	
-	option = {
-		name = news.145.a
-		trigger = {
-			NOT = { original_tag = SPR }
-			NOT = { tag = ENG }
-		}
-	}
-	option = {
-		name = news.132.b
-		trigger = { 
-			original_tag = SPR
-		}
-	}
-	option = {
-		name = news.100.c
-		trigger = { TAG = ENG }
+		trigger = { ORIGION_is_in_faction_with_axis = yes }
 	}
 }
 
@@ -4045,11 +3413,10 @@ news_event = {
 		create_wargoal = {
 			type = take_state_focus
 			target = YUG
-			generator = { 107 }
+			generator = { 104 }
 		}
 	}
 }
-
 # Remilitarization of the Rhineland (Germany Backs Down, Allied Pressure)
 news_event = {
 	id = news.151
@@ -4141,18 +3508,8 @@ news_event = {
 	picture = GFX_news_event_german_inspect_troops
 	
 	major = yes
-
-	trigger = {
-		SOV = {
-			has_defensive_war_with = GER
-			has_opinion_modifier = MR_pact
-		}
-		NOT = { has_global_flag = MR_pact_broken_event_flag }
-	}
-
-	mean_time_to_happen = {
-		days = 2
-	}
+	is_triggered_only = yes
+	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = {
@@ -4221,18 +3578,8 @@ news_event = {
 	picture = GFX_news_event_006
 	
 	major = yes
-
-	trigger = {
-		GER = {
-			has_defensive_war_with = SOV
-			has_opinion_modifier = MR_pact
-		}
-		NOT = { has_global_flag = MR_pact_broken_event_flag }
-	}
-
-	mean_time_to_happen = {
-		days = 2
-	}
+	is_triggered_only = yes
+	fire_only_once = yes
 
 	immediate = {
 		hidden_effect = {

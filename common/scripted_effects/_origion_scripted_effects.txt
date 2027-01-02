@@ -2576,233 +2576,373 @@ ORIGION_update_africa_gui = {
 
 ORIGION_check_city_fall_news = {
 	if = {
-		limit = { FROM.FROM = { state = 2 } }
-		if = {
-			limit = { 2 = { is_controlled_by = FRA } 2 = { is_owned_by = ITA } FRA = { has_war_with = ITA } NOT = { has_global_flag = fall_of_rome_fra } }
-			news_event = { id = news.133 }
+		limit = {
+			NOT = { has_global_flag = horsttool_transfer_in_progress }
+			ROOT = { has_war_with = FROM }
 		}
 		if = {
-			limit = { 2 = { is_controlled_by = SOV } 2 = { is_owned_by = ITA } SOV = { has_war_with = ITA } NOT = { has_global_flag = fall_of_rome_sov } }
-			news_event = { id = news.141 }
+			limit = { FROM.FROM = { state = 2 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_united_nations = yes }
+					2 = { is_owned_by = ITA }
+					NOT = { has_global_flag = fall_of_rome }
+				}
+				set_global_flag = fall_of_rome
+				news_event = { id = news.132 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 9 } }
-		if = {
-			limit = { 9 = { is_controlled_by = SOV } 9 = { is_owned_by = POL } SOV = { has_war_with = POL } NOT = { has_global_flag = fall_of_warsaw_sov } }
-			news_event = { id = news.138 }
+		else_if = {
+			limit = { FROM.FROM = { state = 9 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					9 = { is_owned_by = POL }
+					NOT = { has_global_flag = fall_of_warsaw }
+				}
+				set_global_flag = fall_of_warsaw
+				news_event = { id = news.100 }
+			}
+			else_if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_united_nations = yes }
+					FROM = { ORIGION_is_in_faction_with_axis = yes }
+					NOT = { has_global_flag = liberation_of_warsaw }
+				}
+				set_global_flag = liberation_of_warsaw
+				news_event = { id = news.139 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 15 } }
-		if = {
-			limit = { 15 = { is_controlled_by = GER } 15 = { is_owned_by = FRA } FRA = { has_war_with = GER } NOT = { has_global_flag = fall_of_paris_ger } }
-			news_event = { id = news.101 }
+		else_if = {
+			limit = { FROM.FROM = { state = 15 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					15 = { is_owned_by = FRA }
+					NOT = { has_global_flag = fall_of_paris }
+				}
+				set_global_flag = fall_of_paris
+				news_event = { id = news.101 }
+			}
+			else_if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_united_nations = yes }
+					FROM = { ORIGION_is_in_faction_with_axis = yes }
+					OR = {
+						has_global_flag = fall_of_paris
+						has_global_flag = second_compiegne_signed
+					}
+					NOT = { has_global_flag = liberation_of_paris }
+				}
+				set_global_flag = liberation_of_paris
+				news_event = { id = news.134 }
+			}
 		}
-		if = {
-			limit = { 15 = { is_controlled_by = ITA } 15 = { is_owned_by = FRA } ITA = { has_war_with = FRA } NOT = { has_global_flag = fall_of_paris_ita } }
-			news_event = { id = news.114 }
+		else_if = {
+			limit = { FROM.FROM = { state = 61 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_united_nations = yes }
+					61 = { is_owned_by = GER }
+					NOT = { has_global_flag = fall_of_berlin }
+				}
+				set_global_flag = fall_of_berlin
+				news_event = { id = news.128 }
+			}
 		}
-		if = {
-			limit = { 15 = { is_controlled_by = SOV } 15 = { is_owned_by = FRA } SOV = { has_war_with = FRA } NOT = { has_global_flag = fall_of_paris_sov } }
-			news_event = { id = news.142 }
+		else_if = {
+			limit = { FROM.FROM = { state = 113 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					113 = { is_owned_by = ENG }
+					NOT = { has_global_flag = fall_of_gibraltar }
+				}
+				set_global_flag = fall_of_gibraltar
+				news_event = { id = news.112 }
+			}
 		}
-		if = {
-			limit = { 15 = { is_controlled_by = SOV } 15 = { is_owned_by = GER } NOT = { has_global_flag = liberation_of_paris_sov } has_global_flag = fall_of_france }
-			news_event = { id = news.143 }
+		else_if = {
+			limit = { FROM.FROM = { state = 120 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					120 = { is_owned_by = ENG }
+					NOT = { has_global_flag = fall_of_london }
+				}
+				set_global_flag = fall_of_london
+				news_event = { id = origion.11 }
+			}
+			else_if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_united_nations = yes }
+					FROM = { ORIGION_is_in_faction_with_axis = yes }
+					has_global_flag = fall_of_london
+					NOT = { has_global_flag = liberation_of_london }
+				}
+				set_global_flag = liberation_of_london
+				news_event = { id = news.137 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 61 } }
-		if = {
-			limit = { 61 = { is_controlled_by = USA } 61 = { is_owned_by = GER } USA = { has_war_with = GER } NOT = { has_global_flag = fall_of_berlin_usa } }
-			news_event = { id = news.128 }
+		else_if = {
+			limit = { FROM.FROM = { state = 130 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					130 = { is_owned_by = SOV }
+					NOT = { has_global_flag = fall_of_sevastopol }
+				}
+				set_global_flag = fall_of_sevastopol
+				news_event = { id = news.107 }
+			}
 		}
-		if = {
-			limit = { 61 = { is_controlled_by = ENG } 61 = { is_owned_by = GER } ENG = { has_war_with = GER } NOT = { has_global_flag = fall_of_berlin_eng } }
-			news_event = { id = news.129 }
+		else_if = {
+			limit = { FROM.FROM = { state = 178 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					178 = { is_owned_by = SOV }
+					NOT = { has_global_flag = fall_of_leningrad }
+				}
+				set_global_flag = fall_of_leningrad
+				news_event = { id = news.103 }
+			}
 		}
-		if = {
-			limit = { 61 = { is_controlled_by = FRA } 61 = { is_owned_by = GER } FRA = { has_war_with = GER } NOT = { has_global_flag = fall_of_berlin_fra } }
-			news_event = { id = news.130 }
+		else_if = {
+			limit = { FROM.FROM = { state = 185 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					185 = { is_owned_by = SOV }
+					NOT = { has_global_flag = fall_of_kiev }
+				}
+				set_global_flag = fall_of_kiev
+				news_event = { id = news.104 }
+			}
 		}
-		if = {
-			limit = { 61 = { is_controlled_by = POL } 61 = { is_owned_by = GER } POL = { has_war_with = GER } NOT = { has_global_flag = fall_of_berlin_pol } }
-			news_event = { id = news.131 }
+		else_if = {
+			limit = { FROM.FROM = { state = 200 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					200 = { is_owned_by = SOV }
+					NOT = { has_global_flag = fall_of_stalingrad }
+				}
+				set_global_flag = fall_of_stalingrad
+				news_event = { id = news.105 }
+			}
 		}
-		if = {
-			limit = { 61 = { is_controlled_by = SOV } 61 = { is_owned_by = GER } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_berlin_sov } }
-			news_event = { id = news.140 }
+		else_if = {
+			limit = { FROM.FROM = { state = 202 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					202 = { is_owned_by = SOV }
+					NOT = { has_global_flag = fall_of_moscow }
+				}
+				set_global_flag = fall_of_moscow
+				news_event = { id = news.106 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 113 } }
-		if = {
-			limit = { 113 = { is_controlled_by = ITA } 113 = { is_owned_by = ENG } ITA = { has_war_with = ENG } NOT = { has_global_flag = fall_of_gibraltar_ita } }
-			news_event = { id = news.116 }
+		else_if = {
+			limit = { FROM.FROM = { state = 212 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					212 = { is_owned_by = SOV }
+					NOT = { has_global_flag = fall_of_baku }
+				}
+				set_global_flag = fall_of_baku
+				news_event = { id = news.108 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 120 } }
-		if = {
-			limit = { 120 = { is_controlled_by = SOV } 120 = { is_owned_by = GER } NOT = { has_global_flag = liberation_of_london_sov } has_global_flag = fall_of_london_ger }
-			news_event = { id = news.145 }
+		else_if = {
+			limit = { FROM.FROM = { state = 259 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_united_nations = yes }
+					259 = { is_owned_by = JAP }
+					NOT = { has_global_flag = fall_of_tokyo }
+				}
+				set_global_flag = fall_of_tokyo
+				news_event = { id = news.135 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 130 } }
-		if = {
-			limit = { 130 = { is_controlled_by = GER } 130 = { is_owned_by = SOV } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_sevastopol } }
-			news_event = { id = news.107 }
+		else_if = {
+			limit = { FROM.FROM = { state = 261 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					261 = { is_owned_by = AST }
+					NOT = { has_global_flag = fall_of_sydney }
+				}
+				set_global_flag = fall_of_sydney
+				news_event = { id = news.119 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 178 } }
-		if = {
-			limit = { 178 = { is_controlled_by = GER } 178 = { is_owned_by = SOV } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_leningrad } }
-			news_event = { id = news.103 }
+		else_if = {
+			limit = { FROM.FROM = { state = 282 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					282 = {
+						OR = {
+							is_owned_by = CHI
+							is_owned_by = ENG
+						}
+					}
+					NOT = { has_global_flag = fall_of_hong_kong }
+				}
+				set_global_flag = fall_of_hong_kong
+				news_event = { id = news.123 }
+			}
 		}
-		if = {
-			limit = { 178 = { is_controlled_by = FIN } 178 = { is_owned_by = SOV } SOV = { has_war_with = FIN } NOT = { has_global_flag = fall_of_leningrad_fin } }
-			news_event = { id = news.147 }
+		else_if = {
+			limit = { FROM.FROM = { state = 291 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					291 = { is_owned_by = ENG }
+					NOT = { has_global_flag = fall_of_singapore }
+				}
+				set_global_flag = fall_of_singapore
+				news_event = { id = news.117 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 185 } }
-		if = {
-			limit = { 185 = { is_controlled_by = GER } 185 = { is_owned_by = SOV } SOV = { has_government = communism } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_kiev } }
-			news_event = { id = news.104 }
+		else_if = {
+			limit = { FROM.FROM = { state = 298 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					298 = { is_owned_by = USA }
+					NOT = { has_global_flag = fall_of_new_york }
+				}
+				set_global_flag = fall_of_new_york
+				news_event = { id = news.111 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 200 } }
-		if = {
-			limit = { 200 = { is_controlled_by = GER } 200 = { is_owned_by = SOV } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_stalingrad } }
-			news_event = { id = news.105 }
+		else_if = {
+			limit = { FROM.FROM = { state = 301 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					301 = { is_owned_by = USA }
+					NOT = { has_global_flag = fall_of_washington }
+				}
+				set_global_flag = fall_of_washington
+				news_event = { id = news.110 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 202 } }
-		if = {
-			limit = { 202 = { is_controlled_by = GER } 202 = { is_owned_by = SOV } SOV = { has_war_with = GER } NOT = { has_global_flag = fall_of_moscow } }
-			news_event = { id = news.106 }
+		else_if = {
+			limit = { FROM.FROM = { state = 318 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					318 = { is_owned_by = USA }
+					NOT = { has_global_flag = fall_of_los_angeles }
+				}
+				set_global_flag = fall_of_los_angeles
+				news_event = { id = news.120 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 212 } }
-		if = {
-			limit = { 212 = { is_controlled_by = GER } 212 = { is_owned_by = SOV } GER = { has_war_with = SOV } NOT = { has_global_flag = fall_of_baku } }
-			news_event = { id = news.108 }
+		else_if = {
+			limit = { FROM.FROM = { state = 348 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					348 = { is_owned_by = SOV }
+					NOT = { has_global_flag = fall_of_vladivostok }
+				}
+				set_global_flag = fall_of_vladivostok
+				news_event = { id = news.122 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 259 } }
-		if = {
-			limit = { 259 = { is_controlled_by = USA } 259 = { is_owned_by = JAP } USA = { has_war_with = JAP } NOT = { has_global_flag = fall_of_tokyo_usa } }
-			news_event = { id = news.135 }
+		else_if = {
+			limit = { FROM.FROM = { state = 370 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					370 = {
+						OR = {
+							is_owned_by = RAJ
+							is_owned_by = ENG
+						}
+					}
+					NOT = { has_global_flag = fall_of_calcutta }
+				}
+				set_global_flag = fall_of_calcutta
+				news_event = { id = news.125 }
+			}
 		}
-		if = {
-			limit = { 259 = { is_controlled_by = SOV } 259 = { is_owned_by = JAP } SOV = { has_war_with = JAP } NOT = { has_global_flag = fall_of_tokyo_sov } }
-			news_event = { id = news.146 }
+		else_if = {
+			limit = { FROM.FROM = { state = 378 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					378 = {
+						OR = {
+							is_owned_by = RAJ
+							is_owned_by = ENG
+						}
+					}
+					NOT = { has_global_flag = fall_of_new_delhi }
+				}
+				set_global_flag = fall_of_new_delhi
+				news_event = { id = news.126 }
+			}
 		}
-		if = {
-			limit = { 259 = { is_controlled_by = CHI } 259 = { is_owned_by = JAP } JAP = { has_war_with = CHI } NOT = { has_global_flag = fall_of_tokyo_chi } }
-			news_event = { id = news.148 }
+		else_if = {
+			limit = { FROM.FROM = { state = 385 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					385 = { is_owned_by = ENG }
+					NOT = { has_global_flag = fall_of_cairo }
+				}
+				set_global_flag = fall_of_cairo
+				news_event = { id = news.109 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 261 } }
-		if = {
-			limit = { 261 = { is_controlled_by = JAP } 261 = { is_owned_by = AST } JAP = { has_war_with = AST } NOT = { has_global_flag = fall_of_sydney } }
-			news_event = { id = news.119 }
+		else_if = {
+			limit = { FROM.FROM = { state = 504 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					504 = { is_owned_by = CHI }
+					NOT = { has_global_flag = fall_of_nanjing }
+				}
+				set_global_flag = fall_of_nanjing
+				news_event = { id = news.121 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 282 } }
-		if = {
-			limit = { 282 = { is_controlled_by = JAP } 282 = { is_owned_by = ENG } JAP = { has_war_with = ENG } NOT = { has_global_flag = fall_of_hong_kong } }
-			news_event = { id = news.123 }
+		else_if = {
+			limit = { FROM.FROM = { state = 513 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					513 = { is_owned_by = USA }
+					NOT = { has_global_flag = fall_of_pearl_harbor }
+				}
+				set_global_flag = fall_of_pearl_harbor
+				news_event = { id = news.118 }
+			}
 		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 291 } }
-		if = {
-			limit = { 291 = { is_controlled_by = JAP } 291 = { is_owned_by = ENG } JAP = { has_war_with = ENG } NOT = { has_global_flag = fall_of_singapore } }
-			news_event = { id = news.117 }
-		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 298 } }
-		if = {
-			limit = { 298 = { is_controlled_by = GER } 298 = { is_owned_by = USA } GER = { has_war_with = USA } NOT = { has_global_flag = fall_of_new_york } }
-			news_event = { id = news.111 }
-		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 301 } }
-		if = {
-			limit = { 301 = { is_controlled_by = GER } 301 = { is_owned_by = USA } GER = { has_war_with = USA } NOT = { has_global_flag = fall_of_washington } }
-			news_event = { id = news.110 }
-		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 318 } }
-		if = {
-			limit = { 318 = { is_controlled_by = JAP } 318 = { is_owned_by = USA } JAP = { has_war_with = USA } NOT = { has_global_flag = fall_of_los_angeles } }
-			news_event = { id = news.120 }
-		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 348 } }
-		if = {
-			limit = { 348 = { is_controlled_by = JAP } 348 = { is_owned_by = SOV } JAP = { has_war_with = SOV } NOT = { has_global_flag = fall_of_vladivostok } }
-			news_event = { id = news.122 }
-		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 370 } }
-		if = {
-			limit = { 370 = { is_controlled_by = JAP } 370 = { is_owned_by = ENG } JAP = { has_war_with = ENG } NOT = { has_global_flag = fall_of_calcutta } }
-			news_event = { id = news.125 }
-		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 378 } }
-		if = {
-			limit = { 378 = { is_controlled_by = JAP } 378 = { is_owned_by = ENG } JAP = { has_war_with = ENG } NOT = { has_global_flag = fall_of_new_delhi } }
-			news_event = { id = news.126 }
-		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 385 } }
-		if = {
-			limit = { 385 = { is_controlled_by = GER } 385 = { is_owned_by = ENG } GER = { has_war_with = ENG } NOT = { has_global_flag = fall_of_cairo } }
-			news_event = { id = news.109 }
-		}
-		if = {
-			limit = { 385 = { is_controlled_by = ITA } 385 = { is_owned_by = ENG } ITA = { has_war_with = ENG } NOT = { has_global_flag = fall_of_cairo_ita } }
-			news_event = { id = news.113 }
-		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 504 } }
-		if = {
-			limit = { 504 = { is_controlled_by = JAP } 504 = { is_owned_by = CHI } JAP = { has_war_with = CHI } NOT = { has_global_flag = fall_of_nanjing } }
-			news_event = { id = news.121 }
-		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 513 } }
-		if = {
-			limit = { 513 = { is_controlled_by = JAP } 513 = { is_owned_by = USA } JAP = { has_war_with = USA } NOT = { has_global_flag = fall_of_pearl_harbor } }
-			news_event = { id = news.118 }
-		}
-	}
-	else_if = {
-		limit = { FROM.FROM = { state = 566 } }
-		if = {
-			limit = { 566 = { is_controlled_by = JAP } 566 = { is_owned_by = USA } JAP = { has_war_with = USA } NOT = { has_global_flag = fall_of_panama } }
-			news_event = { id = news.127 }
+		else_if = {
+			limit = { FROM.FROM = { state = 566 } }
+			if = {
+				limit = {
+					ROOT = { ORIGION_is_in_faction_with_axis = yes }
+					566 = {
+						OR = {
+							is_owned_by = USA
+							is_owned_by = ENG
+						}
+					}
+					NOT = { has_global_flag = fall_of_panama }
+				}
+				set_global_flag = fall_of_panama
+				news_event = { id = news.127 }
+			}
 		}
 	}
 }
@@ -2810,15 +2950,20 @@ ORIGION_check_city_fall_news = {
 ORIGION_check_pacific_fall_events = {
 	if = {
 		limit = {
+			NOT = { has_global_flag = horsttool_transfer_in_progress }
 			NOT = { has_global_flag = OST_FRONT_FLAG }
 			NOT = { has_global_flag = NO_ASIA_FLAG }
-			JAP = { exists = yes }
+			JAP = {
+				exists = yes
+				has_war = yes
+			}
 		}
 		if = {
 			limit = {
 				NOT = { has_global_flag = fall_of_okinawa }
 				424 = { is_fully_controlled_by_allies = yes }
 			}
+			set_global_flag = fall_of_okinawa
 			news_event = { id = origion.20 }
 		}
 		if = {
@@ -2826,6 +2971,7 @@ ORIGION_check_pacific_fall_events = {
 				NOT = { has_global_flag = fall_of_iwojima }
 				529 = { is_fully_controlled_by_allies = yes }
 			}
+			set_global_flag = fall_of_iwojima
 			news_event = { id = origion.21 }
 		}
 		if = {
@@ -2835,6 +2981,7 @@ ORIGION_check_pacific_fall_events = {
 				424 = { is_fully_controlled_by_allies = yes }
 				529 = { is_fully_controlled_by_allies = yes }
 			}
+			set_global_flag = operation_downfall
 			news_event = { id = origion.16 }
 		}
 	}
@@ -2843,6 +2990,7 @@ ORIGION_check_pacific_fall_events = {
 ORIGION_check_north_africa_fallen = {
 	if = {
 		limit = {
+			NOT = { has_global_flag = horsttool_transfer_in_progress }
 			NOT = { has_global_flag = north_africa_fallen_flag }
 			NOT = { has_global_flag = OST_FRONT_FLAG }
 			544 = { is_controlled_by_allies = yes }
@@ -2877,6 +3025,7 @@ ORIGION_check_north_africa_fallen = {
 			395 = { is_controlled_by_allies = yes }
 			396 = { is_controlled_by_allies = yes }
 		}
+		set_global_flag = north_africa_fallen_flag
 		news_event = { id = origion.2 }
 	}
 }

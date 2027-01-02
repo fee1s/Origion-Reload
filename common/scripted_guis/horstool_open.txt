@@ -509,6 +509,7 @@ scripted_gui = {
 			award_states_click = {
 
 				owner={
+					set_global_flag = horsttool_transfer_in_progress
 					news_event = { id = news.4006 }
 					for_each_loop={
 						array=ROOT.marked_states
@@ -520,6 +521,7 @@ scripted_gui = {
 						value=state
 						var:state={add_core_of=var:taker}
 					}
+					clr_global_flag = horsttool_transfer_in_progress
 					ROOT = {
 						for_each_scope_loop={
 							array=marked_states

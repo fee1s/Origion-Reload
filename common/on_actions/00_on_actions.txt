@@ -165,6 +165,26 @@ on_actions = {
 					set_country_flag = mefo_bills_removed_through_war
 				}
 			}
+			if = {
+				limit = {
+					ROOT = { original_tag = GER }
+					FROM = { original_tag = SOV }
+					SOV = { has_opinion_modifier = MR_pact }
+					NOT = { has_global_flag = MR_pact_broken_event_flag }
+				}
+				set_global_flag = MR_pact_broken_event_flag
+				news_event = { id = news.153 }
+			}
+			if = {
+				limit = {
+					ROOT = { original_tag = SOV }
+					FROM = { original_tag = GER }
+					GER = { has_opinion_modifier = MR_pact }
+					NOT = { has_global_flag = MR_pact_broken_event_flag }
+				}
+				set_global_flag = MR_pact_broken_event_flag
+				news_event = { id = news.154 }
+			}
 		}
 	}
 }

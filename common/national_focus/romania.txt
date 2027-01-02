@@ -88,7 +88,7 @@
 		y = 1
 		relative_position_id = ROM_preserve_greater_romania
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
 			factor = 1
@@ -125,7 +125,7 @@
 		y = 1
 		relative_position_id = ROM_preserve_greater_romania
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
 			factor = 1
@@ -162,15 +162,15 @@
 	}
 	
 	focus = {
-		id = ROM_the_royal_foundation
-		icon = GFX_focus_research
+		id = ROM_geological_institute
+		icon = GFX_focus_ROM_increased_oil_extraction_efforts
 		prerequisite = { focus = ROM_hunedoara_steel_works }
 		prerequisite = { focus = ROM_expand_ploiesti_oil_production }
 		x = 1
 		y = 1
 		relative_position_id = ROM_hunedoara_steel_works
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
 			factor = 1
@@ -186,23 +186,24 @@
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
+		available_if_capitulated = no
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			add_research_slot = 1
+			custom_effect_tooltip = ROM_great_intro
+			add_to_variable = { ROM_local_resources_factor = 0.1 tooltip = local_resources_factor_tt }
 		}
 	}
 	
 	focus = {
 		id = ROM_trade_treaty_with_germany
 		icon = GFX_focus_chi_mission_to_germany
-		prerequisite = { focus = ROM_the_royal_foundation }
+		prerequisite = { focus = ROM_geological_institute }
 		x = 0
 		y = 1
-		relative_position_id = ROM_the_royal_foundation
+		relative_position_id = ROM_geological_institute
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
 			factor = 9
@@ -215,6 +216,7 @@
 
 		completion_reward = {
 			add_popularity = { ideology = fascism popularity = 0.05 }
+			custom_effect_tooltip = generic_skip_one_line_tt
 			add_tech_bonus = {
 				bonus = 1.0
 				uses = 4
@@ -268,7 +270,7 @@
 		relative_position_id = ROM_trade_treaty_with_germany
 
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
 			factor = 1
@@ -1441,7 +1443,7 @@
 		y = 1
 		relative_position_id = ROM_black_sea_dominance
 
-		cost = 5
+		cost = 10
 
 		ai_will_do = {
 			factor = 1

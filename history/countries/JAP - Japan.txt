@@ -337,6 +337,20 @@ if = {
 		}
 		design_team = mio:JAP_aichi_organization
 	}
+	create_equipment_variant = {
+		name = "Japan Maritime Start"
+		type = large_plane_maritime_patrol_plane_airframe_0
+		modules = {
+			fixed_main_weapon_slot = torpedo_mounting
+			fixed_auxiliary_weapon_slot_1 = torpedo_mounting
+			fixed_auxiliary_weapon_slot_2 = torpedo_mounting
+			engine_type_slot = engine_2_4x
+			special_type_slot_1 = self_sealing_fuel_tanks_large
+			special_type_slot_2 = fuel_tanks_large
+			special_type_slot_3 = armor_plate_large
+		}
+		design_team = mio:JAP_aichi_organization
+	}
 }
 if = {
 	limit = { has_dlc = "Man the Guns"}
@@ -395,6 +409,18 @@ if = {
 			fixed_ship_secondaries_slot = dp_ship_secondaries_2
 			front_1_custom_slot = ship_deck_space
 			mid_1_custom_slot = ship_deck_space
+		}
+	}
+	create_equipment_variant = {
+		name = "Origion Japan Submarine"
+		type = ship_hull_submarine_2
+		name_group = JAP_SS_HISTORICAL
+		parent_version = 0
+		design_team = mio:JAP_sasebo_naval_arsenal_organization
+		modules = {
+			fixed_ship_torpedo_slot = ship_torpedo_sub_2
+			fixed_ship_engine_slot = sub_ship_engine_2
+			rear_1_custom_slot = ship_torpedo_sub_2
 		}
 	}
 }

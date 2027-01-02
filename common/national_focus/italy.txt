@@ -408,25 +408,6 @@ focus_tree = {
 							instant_build = yes
 						}
 					}
-
-					if = {
-						limit = {
-							ROOT = { controls_province = 3570 }
-							any_province_building_level = {
-								province = {
-									id = 3570
-								}
-								building = bunker
-								level < 1
-							}
-						}
-						add_building_construction = {
-							type = bunker
-							level = 3
-							province = 3570
-							instant_build = yes
-						}
-					}
 				}
 			}
 		}
@@ -2736,7 +2717,7 @@ focus_tree = {
 		id = ITA_battle_of_mersa_matruh
 		
 		available = {
-			custom_trigger_tooltip = { tooltip = ITA_battle_of_mersa_matruh_tt NOT = { axis_lost_africa_trigger = yes } OR = { AND = { has_global_flag = fall_of_cairo_ita 385 = { is_controlled_by_allies = yes } } AND = { 397 = { is_controlled_by_allies = yes } has_global_flag = operation_torch_flag } } }
+			custom_trigger_tooltip = { tooltip = ITA_battle_of_mersa_matruh_tt NOT = { axis_lost_africa_trigger = yes } OR = { AND = { has_global_flag = fall_of_cairo 385 = { is_controlled_by_allies = yes } } AND = { 397 = { is_controlled_by_allies = yes } has_global_flag = operation_torch_flag } } }
 		}
 		
 		relative_position_id = ITA_pact_of_steel

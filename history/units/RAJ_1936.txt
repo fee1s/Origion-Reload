@@ -1,17 +1,14 @@
 ﻿division_template = {
-	name = "Infantry Division"
+	name = "Пехота 18W"
 	division_names_group = RAJ_INF_01
-
 	regiments = {
-		infantry = { x = 0 y = 0 }
-		infantry = { x = 0 y = 1 }
-		infantry = { x = 0 y = 2 }
-        infantry = { x = 1 y = 0 }
-		infantry = { x = 1 y = 1 }
-		infantry = { x = 1 y = 2 }
-        infantry = { x = 2 y = 0 }
-		infantry = { x = 2 y = 1 }
-		infantry = { x = 2 y = 2 }
+		infantry = { x = 0 y = 0 } infantry = { x = 1 y = 0 } infantry = { x = 2 y = 0 }
+		infantry = { x = 0 y = 1 } infantry = { x = 1 y = 1 } infantry = { x = 2 y = 1 }
+		infantry = { x = 0 y = 2 } infantry = { x = 1 y = 2 } infantry = { x = 2 y = 2 }
+	}
+	support = {
+		anti_air = { x = 0 y = 0 }
+		military_police = { x = 0 y = 1 }
 	}
 }
 
@@ -23,7 +20,38 @@ instant_effect = {
 			creator = "RAJ"
 		}
 		requested_factories = 1
-		progress = 0.12
-		efficiency = 100
+		progress = 0.1
+		efficiency = 50
+		industrial_manufacturer = mio:RAJ_ishapore_rifle_factory_organization
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "RAJ"
+		}
+		requested_factories = 1
+		progress = 0.4
+		efficiency = 50
+		industrial_manufacturer = mio:ENG_vickers_armstrong_eng_organization
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = train_equipment_1
+			creator = "RAJ"
+		}
+		requested_factories = 1
+		progress = 0.4
+		efficiency = 50
+	}
+
+	add_equipment_production = {
+		equipment = {
+			type = convoy_1
+			creator = "RAJ"
+		}
+		requested_factories = 1
+		progress = 0
 	}
 }

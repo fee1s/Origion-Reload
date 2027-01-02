@@ -1,28 +1,62 @@
 ﻿division_template = {
-	name = "Infantry Division"	# Divisions were reserves assigned to various military districts
-
+	name = "Пехота 18W"
 	division_names_group = AST_INF_01
-
 	regiments = {
-		infantry = { x = 0 y = 0 }
-		infantry = { x = 0 y = 1 }
-		infantry = { x = 0 y = 2 }
-		infantry = { x = 1 y = 0 }
-		infantry = { x = 1 y = 1 }
-		infantry = { x = 1 y = 2 }
-		infantry = { x = 2 y = 0 }
-		infantry = { x = 2 y = 1 }
+		infantry = { x = 0 y = 0 } infantry = { x = 1 y = 0 } infantry = { x = 2 y = 0 }
+		infantry = { x = 0 y = 1 } infantry = { x = 1 y = 1 } infantry = { x = 2 y = 1 }
+		infantry = { x = 0 y = 2 } infantry = { x = 1 y = 2 } infantry = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		anti_air = { x = 0 y = 1 }
+		military_police = { x = 0 y = 2 }
 	}
 }
 
-
-
-units = {
-
+division_template = {
+	name = "Танк 45W Барбаросса"
+	regiments = {
+		medium_tank_destroyer_brigade = { x = 0 y = 0 } medium_tank_destroyer_brigade = { x = 1 y = 0 } medium_armor = { x = 2 y = 0 } mechanized = { x = 3 y = 0 } mechanized = { x = 4 y = 0 }
+		medium_tank_destroyer_brigade = { x = 0 y = 1 } medium_tank_destroyer_brigade = { x = 1 y = 1 } medium_armor = { x = 2 y = 1 } mechanized = { x = 3 y = 1 } mechanized = { x = 4 y = 1 }
+		medium_tank_destroyer_brigade = { x = 0 y = 2 } medium_tank_destroyer_brigade = { x = 1 y = 2 } medium_armor = { x = 2 y = 2 } mechanized = { x = 3 y = 2 } mechanized = { x = 4 y = 2 }
+		medium_tank_destroyer_brigade = { x = 0 y = 3 } medium_sp_anti_air_brigade = { x = 1 y = 3 } medium_armor = { x = 2 y = 3 } mechanized = { x = 3 y = 3 } mechanized = { x = 4 y = 3 }
+		medium_tank_destroyer_brigade = { x = 0 y = 4 } mechanized = { x = 4 y = 4 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		light_tank_recon = { x = 0 y = 1 }
+		flamethrower_brigade = { x = 0 y = 2 }
+		field_hospital = { x = 0 y = 3 }
+		anti_air = { x = 0 y = 4 }
+	}
 }
 
+division_template = {
+	name = "Горнострелки 18W"
+	regiments = {
+		mountaineers = { x = 0 y = 0 } mountaineers = { x = 1 y = 0 } mountaineers = { x = 2 y = 0 }
+		mountaineers = { x = 0 y = 1 } mountaineers = { x = 1 y = 1 } mountaineers = { x = 2 y = 1 }
+		mountaineers = { x = 0 y = 2 } mountaineers = { x = 1 y = 2 } mountaineers = { x = 2 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		anti_air = { x = 0 y = 1 }
+		military_police = { x = 0 y = 2 }
+	}
+}
 
+division_template = {
+	name = "Конверт 46W"
+	regiments = {
+		infantry = { x = 0 y = 0 } infantry = { x = 1 y = 0 } infantry = { x = 2 y = 0 } infantry = { x = 3 y = 0 } infantry = { x = 4 y = 0 }
+		infantry = { x = 0 y = 1 } infantry = { x = 1 y = 1 } infantry = { x = 2 y = 1 } infantry = { x = 3 y = 1 } infantry = { x = 4 y = 1 }
+		infantry = { x = 0 y = 2 } infantry = { x = 1 y = 2 } infantry = { x = 2 y = 2 } infantry = { x = 3 y = 2 } infantry = { x = 4 y = 2 }
+		infantry = { x = 0 y = 3 } infantry = { x = 1 y = 3 } infantry = { x = 2 y = 3 } infantry = { x = 3 y = 3 } infantry = { x = 4 y = 3 }
+	}
+}
 
+units = {
+}
 
 ##### Starting Production #####
 instant_effect = {
@@ -31,47 +65,61 @@ instant_effect = {
 			type = infantry_equipment_1
 			creator = "AST"
 		}
-		requested_factories = 2
-		progress = 0.49
-		efficiency = 100
+		requested_factories = 1
+		progress = 0.1
+		efficiency = 50
 		industrial_manufacturer = mio:AST_lithgow_saf_organization
 	}
+
 	add_equipment_production = {
 		equipment = {
 			type = support_equipment_1
 			creator = "AST"
 		}
 		requested_factories = 1
-		progress = 0.73
-		efficiency = 100
+		progress = 0.3
+		efficiency = 50
 		industrial_manufacturer = mio:AST_lithgow_saf_organization
 	}
+
 	add_equipment_production = {
 		equipment = {
 			type = anti_air_equipment_1
 			creator = "AST"
 		}
 		requested_factories = 1
-		progress = 0.73
-		efficiency = 100
+		progress = 0.1
+		efficiency = 50
 		industrial_manufacturer = mio:generic_artillery_organization
 	}
+
+	add_equipment_production = {
+		equipment = {
+			type = motorized_equipment_1
+			creator = "AST"
+		}
+		requested_factories = 1
+		progress = 0.4
+		efficiency = 50
+		industrial_manufacturer = mio:AST_new_south_wales_rc_organization
+	}
+
 	add_equipment_production = {
 		equipment = {
 			type = train_equipment_1
 			creator = "AST"
 		}
 		requested_factories = 1
-		progress = 0.73
-		efficiency = 100
+		progress = 0.4
+		efficiency = 50
 	}
+
 	add_equipment_production = {
 		equipment = {
 			type = convoy_1
 			creator = "AST"
 		}
 		requested_factories = 2
-		progress = 0.73
-		efficiency = 100
+		progress = 0
 	}
 }
